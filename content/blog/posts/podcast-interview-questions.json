@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "published",
   "title": "100 Podcast Interview Questions by Guest Type (Founders, Authors, Experts)",
   "shortTitle": "100 podcast interview questions by guest type",
   "seoTitle": "100 Podcast Interview Questions by Guest Type (2026)",
@@ -7,8 +7,8 @@
   "dek": "Most question lists sort by category and treat every guest the same. This one starts from who is sitting in the other chair.",
   "topic": "guests",
   "author": "rachel-davis",
-  "publishedAt": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
   "image": {
     "src": "/blog/podcast-interview-questions/header.webp",
     "card": "/blog/podcast-interview-questions/card.webp",
