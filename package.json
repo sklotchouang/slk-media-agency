@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "predev": "node scripts/build-css.mjs",
+    "predev": "node scripts/build-css.mjs && node scripts/build-images.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/build-css.mjs",
+    "prebuild": "node scripts/build-css.mjs && node scripts/build-images.mjs",
     "build": "next build",
     "start": "next start"
   },

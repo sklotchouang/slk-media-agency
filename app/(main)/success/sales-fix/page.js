@@ -96,7 +96,7 @@ const data = {
   ),
   video: {
     src: '/video-testimonials/testimonial-julien.mp4',
-    poster: '/thumbnails/Julien Recoussine - SalesFix.png',
+    poster: '/success/covers/sales-fix.webp',
     aspect: 'ar-45',
   },
   resultChip: { icon: 'fas fa-handshake', text: 'Sales Training Expert' },

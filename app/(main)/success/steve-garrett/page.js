@@ -96,7 +96,7 @@ const data = {
   ),
   video: {
     src: '/video-testimonials/testimonial-steve.mp4',
-    poster: '/thumbnails/Steve Garrett - Corvette Today.png',
+    poster: '/success/covers/steve-garrett.webp',
     aspect: 'ar-169',
   },
   resultChip: { icon: 'fab fa-youtube', text: '13,900 Subscribers (27 Oct 2026)' },
@@ -131,9 +131,9 @@ const data = {
     heading: '3 Clips That Rev Up Engagement',
     text: "From podcast episodes to viral shorts. These clips showcase how we turn Corvette passion into scroll-stopping content that grows Steve's automotive community.",
     clips: [
-      { src: '/success/Top performing content/steve 1.mp4', poster: '/success/Top performing content/thumbnails/steve 1.png', label: 'Steve Garrett top performing clip 1' },
-      { src: '/success/Top performing content/steve 2.mp4', poster: '/success/Top performing content/thumbnails/steve 2.png', label: 'Steve Garrett top performing clip 2' },
-      { src: '/success/Top performing content/steve 3.mp4', poster: '/success/Top performing content/thumbnails/steve 3.png', label: 'Steve Garrett top performing clip 3' },
+      { src: '/success/Top performing content/steve 1.mp4', poster: '/success/covers/steve-garrett-clip-1.webp', label: 'Steve Garrett top performing clip 1' },
+      { src: '/success/Top performing content/steve 2.mp4', poster: '/success/covers/steve-garrett-clip-2.webp', label: 'Steve Garrett top performing clip 2' },
+      { src: '/success/Top performing content/steve 3.mp4', poster: '/success/covers/steve-garrett-clip-3.webp', label: 'Steve Garrett top performing clip 3' },
     ],
   },
 };

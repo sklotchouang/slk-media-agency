@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { cardSrcSet } from '../../../../lib/cardSrcSet';
 import { notFound } from 'next/navigation';
 import { BlogNav, BlogFooter } from '../../../../components/BlogChrome';
 import BlogToc from '../../../../components/BlogToc';
@@ -147,7 +148,7 @@ export default async function BlogPost({ params }) {
               {/* Phones show the hero at 16:9 (blog.css), so they get the 16:9 card image:
                   the wide header cropped to 16:9 cut the cover's headline off (26 Nov 2026). */}
               <picture>
-                {post.image.card ? <source media="(max-width: 600px)" srcSet={post.image.card} width={1280} height={720} /> : null}
+                {post.image.card ? <source media="(max-width: 600px)" srcSet={cardSrcSet(post.image.card) || post.image.card} sizes="92vw" width={1280} height={720} /> : null}
                 <img src={post.image.src} alt={post.image.alt} width={1680} height={720} fetchPriority="high" />
               </picture>
             </figure>
@@ -238,7 +239,7 @@ export default async function BlogPost({ params }) {
                 {related.map((r) => (
                   <article key={r.slug} className="bl-card">
                     <Link href={`/blog/${r.slug}`} className="bl-card-link">
-                      <div className="bl-thumb">{r.image?.card ? <img src={r.image.card} alt="" loading="lazy" width={640} height={360} /> : null}</div>
+                      <div className="bl-thumb">{r.image?.card ? <img src={r.image.card} srcSet={cardSrcSet(r.image.card)} sizes="(max-width: 700px) 92vw, 400px" alt="" loading="lazy" width={640} height={360} /> : null}</div>
                       <div className="bl-card-body">
                         <span className="bl-cat">{topicLabel(r.topic)}</span>
                         <h3>{r.title}</h3>

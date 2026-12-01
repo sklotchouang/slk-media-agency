@@ -187,6 +187,8 @@ export default function PodcastToolkitsPage() {
         </div>
       </nav>
 
+      <main id="main">
+
       {/* Hero */}
       <section className="hero-section tk-hero">
         <HeroAtmosphere />
@@ -344,7 +346,7 @@ export default function PodcastToolkitsPage() {
           <p className="section-subtitle pt-center">Real strategy pages from podcasts we have worked with. Clear, structured, and ready to execute. Client details are blurred for privacy.</p>
           <StrategySampleGallery />
           <div className="video-wrapper pt-video-wrapper">
-            <video controls preload="none" poster="/podcast-toolkits/samples/image-2.png">
+            <video controls preload="none" poster="/podcast-toolkits/samples/image-2.webp">
               <source src="/toolkits/video/video.mp4" type="video/mp4" />
               Your browser does not support the video tag.
             </video>
@@ -362,7 +364,7 @@ export default function PodcastToolkitsPage() {
             {testimonials.map((t) => (
               <figure className="pt-vtest" key={t.name}>
                 <div className={`pt-vtest-video${t.vertical ? ' is-vertical' : ''}`} style={{ aspectRatio: t.ar }}>
-                  <video controls preload="none" poster={`/video-testimonials/poster-${t.video}.webp`} playsInline>
+                  <video controls preload="none" data-poster={`/video-testimonials/poster-${t.video}.webp`} playsInline>
                     <source src={`/video-testimonials/testimonial-${t.video}.mp4`} type="video/mp4" />
                   </video>
                 </div>
@@ -489,6 +491,8 @@ export default function PodcastToolkitsPage() {
       </section>
 
       {/* Footer */}
+      </main>
+
       <footer className="footer-section">
         <div className="grid-pattern-overlay"></div>
         <div className="container">

@@ -96,7 +96,7 @@ const data = {
   ),
   video: {
     src: '/video-testimonials/testimonial-brian.mp4',
-    poster: '/thumbnails/Brian Burton - Blue Collar Closer.png',
+    poster: '/success/covers/brian-burton.webp',
     aspect: 'ar-169',
   },
   resultChip: { icon: 'fab fa-youtube', text: '2,560 Subscribers (27 Oct 2026)' },
@@ -130,9 +130,9 @@ const data = {
     heading: '3 Clips That Became Lead Magnets',
     text: 'These clips consistently generate thousands of views and attract high-quality sales leads. Watch how we transform podcast moments into client acquisition tools.',
     clips: [
-      { src: '/success/Top performing content/brian 1.mp4', poster: '/success/Top performing content/thumbnails/brian 1.png', label: 'Brian Burton top performing clip 1' },
-      { src: '/success/Top performing content/brian 2.mp4', poster: '/success/Top performing content/thumbnails/brian 2.png', label: 'Brian Burton top performing clip 2' },
-      { src: '/success/Top performing content/brian 3.mp4', poster: '/success/Top performing content/thumbnails/brian 3.png', label: 'Brian Burton top performing clip 3' },
+      { src: '/success/Top performing content/brian 1.mp4', poster: '/success/covers/brian-burton-clip-1.webp', label: 'Brian Burton top performing clip 1' },
+      { src: '/success/Top performing content/brian 2.mp4', poster: '/success/covers/brian-burton-clip-2.webp', label: 'Brian Burton top performing clip 2' },
+      { src: '/success/Top performing content/brian 3.mp4', poster: '/success/covers/brian-burton-clip-3.webp', label: 'Brian Burton top performing clip 3' },
     ],
   },
 };

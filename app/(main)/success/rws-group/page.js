@@ -96,7 +96,7 @@ const data = {
   ),
   video: {
     src: '/video-testimonials/testimonial-david.mp4',
-    poster: '/thumbnails/David Hetling - RWS Group.png',
+    poster: '/success/covers/rws-group.webp',
     aspect: 'ar-45',
   },
   resultChip: { icon: 'fas fa-globe', text: 'Global B2B Leader' },

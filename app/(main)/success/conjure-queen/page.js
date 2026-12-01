@@ -98,7 +98,7 @@ const data = {
   ),
   video: {
     src: '/video-testimonials/testimonial-shatavia.mp4',
-    poster: '/thumbnails/Shatavia Green - Conjure Queen.png',
+    poster: '/success/covers/conjure-queen.webp',
     aspect: 'ar-11',
   },
   resultChip: { icon: 'fab fa-youtube', text: '100K+ Subscribers' },
@@ -129,9 +129,9 @@ const data = {
     heading: '3 Clips That Changed Everything',
     text: "See the exact type of content that's driving results for Shatavia. These clips consistently deliver 10K+ views and high engagement.",
     clips: [
-      { src: '/success/Top performing content/conjure queen 1.mp4', label: 'Conjure Queen top performing clip 1' },
-      { src: '/success/Top performing content/conjure queen 2.mp4', label: 'Conjure Queen top performing clip 2' },
-      { src: '/success/Top performing content/conjure queen 3.mp4', label: 'Conjure Queen top performing clip 3' },
+      { src: '/success/Top performing content/conjure queen 1.mp4', poster: '/success/covers/conjure-queen-clip-1.webp', label: 'Conjure Queen top performing clip 1' },
+      { src: '/success/Top performing content/conjure queen 2.mp4', poster: '/success/covers/conjure-queen-clip-2.webp', label: 'Conjure Queen top performing clip 2' },
+      { src: '/success/Top performing content/conjure queen 3.mp4', poster: '/success/covers/conjure-queen-clip-3.webp', label: 'Conjure Queen top performing clip 3' },
     ],
   },
 };

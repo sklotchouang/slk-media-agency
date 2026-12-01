@@ -54,7 +54,7 @@ const SHOWS = [
 ];
 
 function videoHtml(file, label) {
-  return `<video autoplay muted loop playsinline preload="none" poster="${BASE}/thumbnails/${file}.jpg" data-autoplay aria-label="${label}"><source src="${BASE}/${file}.mp4" type="video/mp4"></video>`;
+  return `<video muted loop playsinline preload="none" data-poster="${BASE}/thumbnails/${file}.webp" data-autoplay aria-label="${label}"><source src="${BASE}/${file}.mp4" type="video/mp4"></video>`;
 }
 
 function SoundButton() {
@@ -146,7 +146,7 @@ export default function AudioOnlyPortfolioPage() {
                     <figure className="ao-card" key={clip.file}>
                       <div
                         className={`ao-media ao-media-square${clip.shape === 'vertical' ? ' ao-media-fit' : ''}`}
-                        style={clip.shape === 'vertical' ? { '--ao-poster': `url(${BASE}/thumbnails/${clip.file}.jpg)` } : undefined}
+                        style={clip.shape === 'vertical' ? { '--ao-poster': `url(${BASE}/thumbnails/${clip.file}.webp)` } : undefined}
                         dangerouslySetInnerHTML={{ __html: videoHtml(clip.file, `${group.show}: ${clip.title}`) }}
                       />
                       <SoundButton />

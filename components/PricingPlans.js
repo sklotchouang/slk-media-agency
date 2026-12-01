@@ -27,6 +27,7 @@
 
 import { BOOK_URL, buyLink } from '../lib/checkout';
 import { SOUND_BUTTON } from './soundButton';
+import ClipSoundToggles from './ClipSoundToggles';
 
 // What every plan includes (spec: "Every plan is full service").
 // Samuel, 25 Nov 2026: the old "strategy document before the first clip" is
@@ -143,10 +144,11 @@ function IncludesBand() {
           className="pp-sample-video"
           data-sound-card
           dangerouslySetInnerHTML={{
-            __html: `<video muted loop playsinline preload="none" poster="/portfolio/thumbnails/Clip-6.jpg" data-autoplay aria-label="Sample clip: Brian Burton, Waste No Day Podcast"><source src="/portfolio/Clip-6.mp4" type="video/mp4"></video>${SOUND_BUTTON}`,
+            __html: `<video muted loop playsinline preload="none" poster="/portfolio/thumbnails/grid/Clip-6.webp" data-autoplay aria-label="Sample clip: Brian Burton, Waste No Day Podcast"><source src="/portfolio/Clip-6.mp4" type="video/mp4"></video>${SOUND_BUTTON}`,
           }}
         />
       </figure>
+      <ClipSoundToggles />
       <div className="pp-includes">
         <p className="pp-eyebrow">Plans</p>
         <h2 id="pp-plans-title">You record. We make the clips and post them.</h2>

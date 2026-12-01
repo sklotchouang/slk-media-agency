@@ -96,7 +96,7 @@ const data = {
   ),
   video: {
     src: '/video-testimonials/testimonial-kelly.mp4',
-    poster: '/thumbnails/Kelly Bellaria - Alpine Institute.png',
+    poster: '/success/covers/alpine-institute.webp',
     aspect: 'ar-45',
   },
   resultChip: { icon: 'fas fa-flask', text: 'Biotech Research Leader' },

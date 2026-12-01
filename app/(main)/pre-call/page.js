@@ -12,6 +12,7 @@ export default function PreCallPage() {
     <>
       <a href="#main" className="skip-link">Skip to content</a>
       {/* Navigation */}
+      <link rel="preload" as="image" href="/pre-call-instructions-video/cover.webp" fetchPriority="high" />
       <nav className="navbar">
         <div className="container">
           <div className="logo">
@@ -50,7 +51,7 @@ export default function PreCallPage() {
                 </h2>
                 <div className="pc-step-body">
                   <div className="video-wrapper pc-video">
-                    <video controls poster="/pre-call-instructions-video/thumbnail.webp" playsInline preload="none">
+                    <video controls poster="/pre-call-instructions-video/cover.webp" playsInline preload="none">
                       <source src="/pre-call-instructions-video/precall-instructions-podcasters.mp4" type="video/mp4" />
                       Your browser does not support the video tag.
                     </video>

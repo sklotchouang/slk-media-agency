@@ -22,6 +22,7 @@ export default function TestimonialsPage() {
   return (
     <>
       <a href="#main" className="skip-link">Skip to content</a>
+      <link rel="preload" as="image" href="/video-testimonials/poster-shatavia.webp" fetchPriority="high" />
       <nav className="navbar">
         <div className="container">
           <div className="logo">
@@ -82,7 +83,7 @@ export default function TestimonialsPage() {
 
           <div className="t-feature">
             <div className="t-feature-media video-wrapper ar-169">
-              <video poster="/video-testimonials/poster-brian.webp" preload="none" playsInline controls>
+              <video data-poster="/video-testimonials/poster-brian.webp" preload="none" playsInline controls>
                 <source src="/video-testimonials/testimonial-brian.mp4" type="video/mp4" />
               </video>
               <div className="video-overlay" role="button" tabIndex={0} aria-label="Play Brian Burton's video testimonial">
@@ -105,7 +106,7 @@ export default function TestimonialsPage() {
 
           <div className="t-feature">
             <div className="t-feature-media video-wrapper ar-169">
-              <video poster="/video-testimonials/poster-steve.webp" preload="none" playsInline controls>
+              <video data-poster="/video-testimonials/poster-steve.webp" preload="none" playsInline controls>
                 <source src="/video-testimonials/testimonial-steve.mp4" type="video/mp4" />
               </video>
               <div className="video-overlay" role="button" tabIndex={0} aria-label="Play Steve Garrett's video testimonial">
@@ -128,7 +129,7 @@ export default function TestimonialsPage() {
 
           <div className="t-feature t-feature-vertical">
             <div className="t-feature-media video-wrapper ar-916">
-              <video poster="/video-testimonials/poster-preston.webp" preload="none" playsInline controls>
+              <video data-poster="/video-testimonials/poster-preston.webp" preload="none" playsInline controls>
                 <source src="/video-testimonials/testimonial-preston.mp4" type="video/mp4" />
               </video>
               <div className="video-overlay" role="button" tabIndex={0} aria-label="Play Preston Hurd's video testimonial">
@@ -150,7 +151,7 @@ export default function TestimonialsPage() {
           </div>
           <div className="t-feature">
             <div className="t-feature-media video-wrapper ar-169">
-              <video poster="/video-testimonials/poster-ad-edwards.webp" preload="none" playsInline controls>
+              <video data-poster="/video-testimonials/poster-ad-edwards.webp" preload="none" playsInline controls>
                 <source src="/video-testimonials/testimonial-ad-edwards.mp4" type="video/mp4" />
               </video>
               <div className="video-overlay" role="button" tabIndex={0} aria-label="Play A.D. Edwards' video testimonial">
@@ -172,7 +173,7 @@ export default function TestimonialsPage() {
           </div>
           <div className="t-feature">
             <div className="t-feature-media video-wrapper ar-45">
-              <video poster="/video-testimonials/poster-david.webp" preload="none" playsInline controls>
+              <video data-poster="/video-testimonials/poster-david.webp" preload="none" playsInline controls>
                 <source src="/video-testimonials/testimonial-david.mp4" type="video/mp4" />
               </video>
               <div className="video-overlay" role="button" tabIndex={0} aria-label="Play David Hetling's video testimonial">
@@ -195,7 +196,7 @@ export default function TestimonialsPage() {
 
           <div className="t-feature">
             <div className="t-feature-media video-wrapper ar-45">
-              <video poster="/video-testimonials/poster-kelly.webp" preload="none" playsInline controls>
+              <video data-poster="/video-testimonials/poster-kelly.webp" preload="none" playsInline controls>
                 <source src="/video-testimonials/testimonial-kelly.mp4" type="video/mp4" />
               </video>
               <div className="video-overlay" role="button" tabIndex={0} aria-label="Play Kelly Bellaria's video testimonial">
@@ -218,7 +219,7 @@ export default function TestimonialsPage() {
 
           <div className="t-feature">
             <div className="t-feature-media video-wrapper ar-45">
-              <video poster="/video-testimonials/poster-julien.webp" preload="none" playsInline controls>
+              <video data-poster="/video-testimonials/poster-julien.webp" preload="none" playsInline controls>
                 <source src="/video-testimonials/testimonial-julien.mp4" type="video/mp4" />
               </video>
               <div className="video-overlay" role="button" tabIndex={0} aria-label="Play Julien Recoussine's video testimonial">

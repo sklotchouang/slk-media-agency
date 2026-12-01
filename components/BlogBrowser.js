@@ -6,6 +6,7 @@
 // link from an article breadcrumb opens the right tab.
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
+import { cardSrcSet } from '../lib/cardSrcSet';
 
 function Card({ p, topics }) {
   const label = topics.find((t) => t.id === p.topic)?.label || p.topic;
@@ -13,7 +14,7 @@ function Card({ p, topics }) {
     <article className="bl-card">
       <Link href={`/blog/${p.slug}`} className="bl-card-link">
         <div className="bl-thumb">
-          {p.image?.card ? <img src={p.image.card} alt="" loading="lazy" width={640} height={360} /> : null}
+          {p.image?.card ? <img src={p.image.card} srcSet={cardSrcSet(p.image.card)} sizes="(max-width: 700px) 92vw, 400px" alt="" loading="lazy" width={640} height={360} /> : null}
         </div>
         <div className="bl-card-body">
           <span className="bl-cat">{label}</span>
@@ -99,7 +100,7 @@ export default function BlogBrowser({ posts, topics, perPage = 9 }) {
         <section className="bl-featured" aria-label="Featured article">
           <Link href={`/blog/${featured.slug}`} className="bl-feat-card">
             <div className="bl-feat-img">
-              {featured.image?.card ? <img src={featured.image.card} alt={featured.image.alt || ''} width={1280} height={720} /> : null}
+              {featured.image?.card ? <img src={featured.image.card} srcSet={cardSrcSet(featured.image.card)} sizes="(max-width: 900px) 92vw, 640px" alt={featured.image.alt || ''} width={1280} height={720} fetchPriority="high" /> : null}
             </div>
             <div className="bl-feat-body">
               <div className="bl-pills">

@@ -42,6 +42,8 @@ export default function PodcastMultiplierPage() {
         </div>
       </nav>
 
+      <main id="main">
+
       {/* Section 1: Hero Section */}
       <section className="hero-section">
         <HeroAtmosphere />
@@ -333,7 +335,7 @@ export default function PodcastMultiplierPage() {
           <p className="section-subtitle clips-subtitle">Three clips straight from client episodes. The exact style of content your show gets every week.</p>
           <div className="clip-grid">
             <figure className="clip-card video-wrapper">
-              <video poster="/portfolio/thumbnails/Steve-Before-After.jpg" preload="none" playsInline aria-label="Steve Garrett before and after clip">
+              <video data-poster="/portfolio/thumbnails/home/Steve-Before-After.webp" preload="none" playsInline aria-label="Steve Garrett before and after clip">
                 <source src="/portfolio/Steve-Before-After.mp4" type="video/mp4" />
               </video>
               <div className="video-overlay" role="button" tabIndex={0} aria-label="Play Steve Garrett before and after clip">
@@ -341,7 +343,7 @@ export default function PodcastMultiplierPage() {
               </div>
             </figure>
             <figure className="clip-card video-wrapper">
-              <video poster="/portfolio/thumbnails/Brian-Before-After.jpg" preload="none" playsInline aria-label="Brian Burton before and after clip">
+              <video data-poster="/portfolio/thumbnails/home/Brian-Before-After.webp" preload="none" playsInline aria-label="Brian Burton before and after clip">
                 <source src="/portfolio/Brian-Before-After.mp4" type="video/mp4" />
               </video>
               <div className="video-overlay" role="button" tabIndex={0} aria-label="Play Brian Burton before and after clip">
@@ -349,7 +351,7 @@ export default function PodcastMultiplierPage() {
               </div>
             </figure>
             <figure className="clip-card video-wrapper">
-              <video poster="/portfolio/thumbnails/Clip-8.jpg" preload="none" playsInline aria-label="Client clip example 3">
+              <video data-poster="/portfolio/thumbnails/grid/Clip-8.webp" preload="none" playsInline aria-label="Client clip example 3">
                 <source src="/portfolio/Clip-8.mp4" type="video/mp4" />
               </video>
               <div className="video-overlay" role="button" tabIndex={0} aria-label="Play client clip 3">
@@ -675,6 +677,8 @@ export default function PodcastMultiplierPage() {
       </section>
 
       {/* Footer */}
+      </main>
+
       <footer className="footer-section">
         <div className="grid-pattern-overlay"></div>
         <div className="container">

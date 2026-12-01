@@ -30,3 +30,7 @@
 # stylesheet bundle, written by scripts/build-css.mjs before every dev/build
 /public/build
 /components/cssAssets.json
+
+# small blog covers, written by scripts/build-images.mjs
+/public/blog/*/card-480.webp
+/public/blog/*/card-800.webp

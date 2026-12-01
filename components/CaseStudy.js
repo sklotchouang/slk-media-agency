@@ -191,7 +191,7 @@ export default function CaseStudy({ data }) {
           </div>
           <div className="t-feature">
             <div className={`t-feature-media video-wrapper ${data.video.aspect}`}>
-              <video poster={data.video.poster} preload="none" playsInline controls>
+              <video data-poster={data.video.poster} preload="none" playsInline controls>
                 <source src={data.video.src} type="video/mp4" />
               </video>
               <div className="video-overlay" role="button" tabIndex={0} aria-label={`Play ${data.person.name}'s video testimonial`}>
@@ -271,7 +271,7 @@ export default function CaseStudy({ data }) {
                   className="client-video"
                   data-sound-card
                   dangerouslySetInnerHTML={{
-                    __html: `<video autoplay muted loop playsinline data-autoplay${clip.poster ? ` poster="${clip.poster}"` : ''} aria-label="${clip.label}"><source src="${clip.src}" type="video/mp4"></video>${SOUND_BUTTON}`,
+                    __html: `<video muted loop playsinline preload="none" data-autoplay data-poster="${clip.poster}" aria-label="${clip.label}"><source src="${clip.src}" type="video/mp4"></video>${SOUND_BUTTON}`,
                   }}
                 />
               ))}
