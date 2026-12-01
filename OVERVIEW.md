@@ -187,6 +187,7 @@ Edit `public/styles.css`, `public/podcast-multiplier-styles.css` and `public/pre
 - While `npm run dev` is running, run `node scripts/build-css.mjs` after a change to one of the three CSS files, then reload.
 - Font Awesome 6.4.0 now comes from npm, cut down to the icons named in `app/`, `components/`, `lib/` and `content/`. Nothing on the app pages loads from cdnjs any more (this replaces the cdnjs notes elsewhere in this file). Write icon names in full; a name built from pieces is left out of the font. The standalone HTML pages in `public/` still use cdnjs.
 - The home page has its own small posters: `public/portfolio/thumbnails/home/*.webp` (400px wide) and `public/video-testimonials/poster-*-sm.webp` (480px). Replace them too when a clip changes. The nav logo is `public/images/logo-nav.webp`.
+- `/portfolio` (2026-12-01): covers are `public/portfolio/thumbnails/grid/Clip-N.webp` (replace them too when a clip changes; the page no longer uses the JPGs). No `autoplay`, `preload="none"`: a clip downloads only when it reaches the screen. The first two covers are preloaded; covers after the first four sit in `data-poster`, which `SiteBehaviors` turns into `poster` 600px before the tile shows. The content sits in `<main id="main">`.
 - Accessibility: the sound buttons on the home tiles keep their text for screen readers (visually hidden, never `display: none`). `.hp-stage` and `.hp-marquee` have `role="group"`.
 
 ### `.btn-primary` does not work in the `(main)` group outside `.pricing-footer`

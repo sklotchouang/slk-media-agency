@@ -124,6 +124,31 @@ export default function SiteBehaviors() {
       );
     });
 
+    // ----- Covers further down the page, fetched shortly before they show -----
+    const lateCovers = document.querySelectorAll('video[data-poster]');
+    if (lateCovers.length) {
+      const showCover = (video) => {
+        video.poster = video.dataset.poster;
+        video.removeAttribute('data-poster');
+      };
+      if ('IntersectionObserver' in window) {
+        const coverObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              coverObserver.unobserve(entry.target);
+              showCover(entry.target);
+            });
+          },
+          { rootMargin: '600px 0px' }
+        );
+        lateCovers.forEach((video) => coverObserver.observe(video));
+        cleanups.push(() => coverObserver.disconnect());
+      } else {
+        lateCovers.forEach(showCover);
+      }
+    }
+
     // ----- Preview clips that play only while visible on screen -----
     const autoplayVideos = document.querySelectorAll('video[data-autoplay]');
     if (autoplayVideos.length && 'IntersectionObserver' in window) {

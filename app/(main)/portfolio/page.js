@@ -34,9 +34,19 @@ const clipNumbers = [6, 12, 3, 4, 5, 7, 8, 9, 10, 11, 1, 2];
 // get no sound button. Every other clip carries AAC audio.
 const silentClips = [7, 10];
 
+// Covers made for this grid. No `autoplay` and preload="none" on the videos:
+// SiteBehaviors plays a clip (data-autoplay) once it is on screen, so a visitor
+// only downloads the clips they scroll to, not all 12 (21 MB). Covers after
+// the first four wait in data-poster until the tile is close to the screen.
+const posterFor = (n) => `/portfolio/thumbnails/grid/Clip-${n}.webp`;
+
 export default function PortfolioPage() {
   return (
     <>
+      {/* the first two covers are the largest things on screen, fetch them first */}
+      {clipNumbers.slice(0, 2).map((n) => (
+        <link key={n} rel="preload" as="image" href={posterFor(n)} fetchPriority="high" />
+      ))}
       {/* Navigation */}
       <nav className="navbar">
         <div className="container">
@@ -59,6 +69,7 @@ export default function PortfolioPage() {
         </div>
       </nav>
 
+      <main id="main">
       {/* Portfolio Hero */}
       <section className="portfolio-hero">
         <div className="container">
@@ -71,13 +82,13 @@ export default function PortfolioPage() {
       <section className="portfolio-grid">
         <div className="container">
           <div className="portfolio-items">
-            {clipNumbers.map((clipNumber) => (
+            {clipNumbers.map((clipNumber, index) => (
               <div
                 key={clipNumber}
                 className="portfolio-video"
                 data-sound-card
                 dangerouslySetInnerHTML={{
-                  __html: `<video autoplay muted loop playsinline poster="/portfolio/thumbnails/Clip-${clipNumber}.jpg" data-autoplay aria-label="Portfolio clip ${clipNumber}"><source src="/portfolio/Clip-${clipNumber}.mp4" type="video/mp4"></video>${silentClips.includes(clipNumber) ? '' : SOUND_BUTTON}`,
+                  __html: `<video muted loop playsinline preload="none" ${index < 4 ? 'poster' : 'data-poster'}="${posterFor(clipNumber)}" data-autoplay aria-label="Portfolio clip ${clipNumber}"><source src="/portfolio/Clip-${clipNumber}.mp4" type="video/mp4"></video>${silentClips.includes(clipNumber) ? '' : SOUND_BUTTON}`,
                 }}
               />
             ))}
@@ -91,6 +102,8 @@ export default function PortfolioPage() {
           </div>
         </div>
       </section>
+
+      </main>
 
       {/* Footer */}
       <footer className="footer">
