@@ -1,0 +1,140 @@
+{
+  "status": "draft",
+  "title": "ChatGPT and Claude Prompts for Podcasters: 12 Copy-and-Paste Prompts for Titles, Show Notes and Clips",
+  "shortTitle": "ChatGPT and Claude prompts for podcasters",
+  "seoTitle": "ChatGPT and Claude Prompts for Podcasters (12 Prompts, 2026)",
+  "description": "12 ChatGPT and Claude prompts for podcasters: episode ideas, outline, intro script, titles, show notes, chapters, clips and social posts, each with a check step.",
+  "dek": "Two of the three podcast prompt lists we read were last updated in early 2024. These are built from what OpenAI, Anthropic, Apple and YouTube publish today.",
+  "topic": "ai",
+  "author": "natalie-nicholas",
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "image": {
+    "src": "/blog/chatgpt-prompts-for-podcasters/header.webp",
+    "card": "/blog/chatgpt-prompts-for-podcasters/card.webp",
+    "og": "/blog/chatgpt-prompts-for-podcasters/og.jpg",
+    "alt": "A podcast producer highlights a line on a printed episode transcript while a podcast host points at the same page, at a long table in a library reading room lit by green reading lamps"
+  },
+  "art": {
+    "kicker": "Prompt lists, read 1 Dec 2026",
+    "headline": "ChatGPT and Claude prompts for podcasters",
+    "accent": "for podcasters",
+    "cardTitle": "The prompt lists, dated",
+    "rows": [
+      [
+        "The Podcast Host",
+        "note",
+        "7 prompts, Jan 2024"
+      ],
+      [
+        "Castos",
+        "note",
+        "8 prompts, Feb 2024"
+      ],
+      [
+        "Riverside",
+        "note",
+        "44 prompts, Nov 2026"
+      ]
+    ]
+  },
+  "shortAnswer": {
+    "text": "The best ChatGPT and Claude prompts for podcasters give the AI your real material (the transcript, the guest bio, listener questions), a short voice brief, one task with limits written as numbers, and a step that makes it quote the transcript for every claim. Below are 12 copy-and-paste prompts in that shape, one per weekly job from episode ideas to show notes and clips, plus the one point where OpenAI's and Anthropic's own guides disagree: where the transcript goes in the prompt."
+  },
+  "toolkit": "podcast-ai-prompt-playbook",
+  "toolkitPitch": "This article gives you 12 prompts. The playbook gives you 75, in 8 groups, each with an example output so you can see what good looks like before you run it. It also has the one-page voice brief to fill in once, and a clip rubric card to score the moments the AI suggests.",
+  "faq": [
+    {
+      "q": "What are the best ChatGPT prompts for podcasters?",
+      "a": "Prompts that carry your own material and clear limits. Paste the transcript, the guest bio or real listener questions, add a short voice brief, ask for one job with numbers (8 titles under 70 characters, not \"some short titles\"), and ask the AI to quote the transcript for every claim. OpenAI's ChatGPT help page says prompts should be clear, specific and give enough context."
+    },
+    {
+      "q": "Can ChatGPT write show notes from a podcast transcript?",
+      "a": "Yes, if you paste the transcript and the links. Ask for a short description, 4 to 6 points in the order they were discussed, and only the links you supplied. Then check every name, number and link against the transcript before you publish, because the AI can add details that were never said."
+    },
+    {
+      "q": "Should I put the transcript before or after the instructions?",
+      "a": "OpenAI's API guide says to put instructions at the beginning. Anthropic's guide for Claude says that for long inputs (20k tokens and up), long documents go near the top and the question at the end. The prompts in this article name the task in one line first, put the transcript in tags, and give the full instructions last, which fits both."
+    },
+    {
+      "q": "Can ChatGPT write a podcast script?",
+      "a": "It can draft one, but most interview shows only need a spoken intro, a guest introduction and an outro. Tell the AI the host will read it out loud, ask for sentences of 15 words or fewer with no lists, and give a word count. Read it aloud before you record."
+    },
+    {
+      "q": "Can ChatGPT find clips in a podcast episode?",
+      "a": "From a timestamped transcript it can suggest moments and quote their first and last sentences. Treat that as a shortlist. A transcript cannot show a laugh, a pause or a face, and those often decide which clip works, so watch each moment before you cut it."
+    },
+    {
+      "q": "Do I have to disclose that I used ChatGPT for show notes or titles?",
+      "a": "Apple's AI rule covers AI-generated audio and video, and YouTube names AI help with a script or outline as exempt from its label. Disclosure matters when an AI voice or AI video reaches your audience. Our guide to AI disclosure for podcasts sets out each platform's rule."
+    },
+    {
+      "q": "Is Claude or ChatGPT better for podcasters?",
+      "a": "The prompts in this article use nothing that only one app has, so use the one you already pay for. Check that your whole transcript fits in one message; if it does not, split it into halves and run the prompt on each half."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI Help Center: Prompt engineering best practices for ChatGPT",
+      "url": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+      "note": "\"Ensure your prompts are clear, specific, and provide enough context\"; iterative refinement: \"Start with an initial prompt, review the response, and refine the prompt based on the output.\" No date shown (\"Updated: last month\"). Read on 1 December 2026"
+    },
+    {
+      "label": "OpenAI Help Center: Best practices for prompt engineering with the OpenAI API",
+      "url": "https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api",
+      "note": "\"Put instructions at the beginning of the prompt and use ### or \"\"\" to separate the instruction and context\"; be specific about context, outcome, length, format and style; reduce fluffy descriptions; say what to do instead of what not to do. No date shown (\"Updated: last month\"). Read on 1 December 2026"
+    },
+    {
+      "label": "Claude Docs: Prompting best practices",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "note": "\"Brilliant but new employee\"; add the reason behind an instruction (text-to-speech ellipses example); examples steer format, tone and structure, three to five suggested; XML tags; for inputs of 20k tokens and up, put long documents near the top and the query at the end, which Anthropic says can improve quality by up to 30 percent in its tests. Read on 1 December 2026"
+    },
+    {
+      "label": "Apple Podcasts for Creators: Present your podcast",
+      "url": "https://podcasters.apple.com/support/867-featured-present-your-podcast",
+      "note": "Episode titles: lead with the most eye-catching, important information; no need to include the show name and upload date; unique titles with a consistent layout; episode numbers go in the RSS tags. Read on 1 December 2026"
+    },
+    {
+      "label": "Apple Podcasts for Creators: How to set the order of podcast episodes",
+      "url": "https://podcasters.apple.com/864-best-practices-for-episode-numbering",
+      "note": "\"Do not include episode or season numbers in the episode title.\" Read on 1 December 2026"
+    },
+    {
+      "label": "YouTube Help: Edit video settings",
+      "url": "https://support.google.com/youtube/answer/57404",
+      "note": "\"Video titles have a character limit of 100 characters\"; \"Video descriptions have a character limit of 5,000 characters\". Read on 1 December 2026"
+    },
+    {
+      "label": "Apple Podcasts for Creators: Content Requirements",
+      "url": "https://podcasters.apple.com/support/891-content-and-subscription-guidelines",
+      "note": "Section 1.11: \"Creators using AI to generate audio or video content, including synthetic voices, AI-generated hosts or on-screen personas, or AI-synthesized replicas of real individuals must prominently disclose this to audiences in the content and metadata for each episode and show.\" Read on 1 December 2026"
+    },
+    {
+      "label": "YouTube Help: Disclosing use of GenAI content",
+      "url": "https://support.google.com/youtube/answer/14328491",
+      "note": "Listed as not needing disclosure: \"Production assistance, like using generative AI tools to create or improve a video outline, script, thumbnail, title, or infographic\", \"Idea generation\", \"Caption creation\". Read on 1 December 2026"
+    },
+    {
+      "label": "The Podcast Host: 7 of the Best ChatGPT Prompts for Podcasters",
+      "url": "https://www.thepodcasthost.com/planning/chatgpt-prompts-podcasters/",
+      "note": "Seven prompts (titles, guests, bios, news, ideas, misconceptions, questions); warns the bot \"sometimes hallucinates and cites sources that don't exist\". By Katie Paterson, last updated 31 January 2024. Read on 1 December 2026"
+    },
+    {
+      "label": "Castos: AI In Podcasting: 8 ChatGPT Prompts to Create Better Podcast Content",
+      "url": "https://castos.com/chatgpt-prompts",
+      "note": "Eight prompts promised, six written out in the text; \"Make sure to proofread anything the AI produces before you publish it to the world.\" By Craig Hewitt, updated 19 February 2024. Read on 1 December 2026"
+    },
+    {
+      "label": "Riverside: 44 AI & ChatGPT Prompts for Podcasters",
+      "url": "https://riverside.com/blog/ai-chatgpt-prompts-for-podcasters",
+      "note": "44 prompts in nine groups, many pointing to Riverside's own AI agents; \"Always go back and rewrite them in your voice\". By Stephen Robles, last updated 27 November 2026. Read on 1 December 2026"
+    }
+  ],
+  "neuron": {
+    "query": "12ce922712941773",
+    "keyword": "chatgpt prompts for podcasters",
+    "score": 78,
+    "bestCompetitor": "IamKhanPhD 58",
+    "scoredAt": "2026-12-01"
+  }
+}

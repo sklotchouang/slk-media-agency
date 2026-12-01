@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="size" content="1600x820"><link rel="stylesheet" href="../_base.css"><style>
+.cols{display:flex;gap:18px;margin-top:34px}
+.c{flex:1;padding:26px 26px}
+.c .who{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7cc6f5;margin-bottom:12px}
+.c h3{font-size:26px;font-weight:800;margin-bottom:18px}
+.blk{border-radius:12px;padding:12px 16px;font-size:18px;font-weight:600;margin-bottom:8px}
+.ins{background:rgba(76,178,240,.16);border:1px solid rgba(76,178,240,.45);color:#cfe9fb}
+.dat{background:rgba(255,255,255,.05);border:1px dashed rgba(255,255,255,.25);color:#b6bac3;padding:26px 16px}
+.c p{font-size:17px;color:#b6bac3;line-height:1.45;margin-top:14px}
+.hot{border-color:rgba(95,212,154,.5);background:rgba(95,212,154,.06)}
+.hot .who{color:#5fd49a}
+</style></head><body style="width:1600px;height:820px"><div class="bg"></div><div class="frame">
+<div class="kick">Where does the transcript go?</div>
+<h1>Two guides, two orders, <span class="ac">one order that fits both</span></h1>
+<div class="cols">
+<div class="c card"><div class="who">OpenAI API guide</div><h3>Instructions first</h3><div class="blk ins">Instructions</div><div class="blk ins">### or """</div><div class="blk dat">Transcript</div><p>"Put instructions at the beginning of the prompt and use ### or """ to separate the instruction and context."</p></div>
+<div class="c card"><div class="who">Anthropic guide</div><h3>Long material first</h3><div class="blk dat">Transcript</div><div class="blk ins">Question and instructions</div><p>Put long documents "near the top of your prompt, above your query, instructions, and examples." It says this matters for inputs of 20k tokens and more.</p></div>
+<div class="c card hot"><div class="who">This article</div><h3>One line, material, full task</h3><div class="blk ins">One-line task</div><div class="blk dat">Transcript in tags</div><div class="blk ins">Full instructions</div><p>The job is named before the material and spelled out after it. Our layout, built to satisfy both guides. Neither vendor tested it.</p></div>
+</div>
+<div class="foot"><span>Quotes from <b>OpenAI Help Center</b> and <b>Claude Docs, Prompting best practices</b>, read 1 Dec 2026.</span><span>SLK Media Agency</span></div>
+</div></body></html>

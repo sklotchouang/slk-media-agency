@@ -1,0 +1,178 @@
+<p>Type "write show notes for my podcast" into ChatGPT and you get show notes for a podcast. Not yours. The AI does not know your listener, your guest or what was actually said, so it fills the gaps with guesses. A better prompt carries the right material and the right limits. This article gives you 12 copy-and-paste prompts for the jobs a host does every week: episode ideas, outlines, guest research, intro scripts, titles, show notes, chapters, clips, social posts and a newsletter. Each one is built from what OpenAI and Anthropic say in their own prompting guides, and from what Apple Podcasts and YouTube say about titles. We read every source on 1 December 2026. The prompts are plain text, so you can paste them into ChatGPT, Claude or Gemini.</p>
+
+<h2 id="what-makes-a-good-prompt">What makes a good ChatGPT prompt for podcasters?</h2>
+<p>A good prompt gives the AI three things it cannot guess: who the show is for, the real material from the episode, and exactly what to hand back. OpenAI's ChatGPT help page says to "ensure your prompts are clear, specific, and provide enough context for the model to understand what you are asking." Its API guide adds: "Be specific, descriptive and as detailed as possible about the desired context, outcome, length, format, style, etc."</p>
+<p>Anthropic's guide for Claude says the same thing in plainer words. It asks you to think of Claude "as a brilliant but new employee who lacks context on your norms and workflows." It also offers a test: show the prompt to a colleague with little context, and if they would be confused, so will Claude.</p>
+<p>So every prompt below has the same five parts.</p>
+<figure>
+<a href="/blog/chatgpt-prompts-for-podcasters/prompt-anatomy.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/chatgpt-prompts-for-podcasters/prompt-anatomy.webp" alt="The five parts of every prompt in this article: a voice brief written once, the material such as the transcript inside clear tags, one task per prompt, format and limits given as numbers, and a check step that asks the AI to quote the transcript and mark anything it is unsure of" width="1600" height="900" loading="lazy"></a>
+<figcaption>Voice brief, material, task, format, check. Parts 3 and 4 follow OpenAI's and Anthropic's prompting guides.</figcaption>
+</figure>
+<p>The check step matters most. The AI will write with confidence about things it made up. Asking it to quote the transcript for every claim turns a hidden error into one you can see.</p>
+
+<h2 id="where-the-transcript-goes">Where should the transcript go in the prompt?</h2>
+<p>Here the two vendors give different advice. OpenAI's API guide says: "Put instructions at the beginning of the prompt and use ### or """ to separate the instruction and context." Anthropic's guide says the opposite for long inputs: "Place your long documents and inputs near the top of your prompt, above your query, instructions, and examples." The guide aims this at large inputs, of 20,000 tokens and up. Long interview transcripts can reach that size. Anthropic says queries at the end "can improve response quality by up to 30 percent in tests". That is Anthropic's own figure, and the guide does not publish the test.</p>
+<figure>
+<a href="/blog/chatgpt-prompts-for-podcasters/instruction-order.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/chatgpt-prompts-for-podcasters/instruction-order.webp" alt="Three prompt layouts compared. OpenAI's API guide puts instructions first, then a separator, then the transcript. Anthropic's guide puts the long transcript first and the question and instructions after it. This article uses a one-line task, then the transcript in tags, then the full instructions" width="1600" height="820" loading="lazy"></a>
+<figcaption>Two vendor guides, two orders. The third layout is ours, built to satisfy both. Neither vendor tested it.</figcaption>
+</figure>
+<p>The prompts in this article use a layout that satisfies both. A one-line task comes first, so the job is named before the material. The transcript comes next, wrapped in tags such as &lt;transcript&gt; and &lt;/transcript&gt;. Anthropic's guide recommends XML tags because they help Claude "parse complex prompts unambiguously". The full instructions come last, closest to where the AI starts writing. The tags also act as the separator OpenAI's guide asks for, because they mark where the material starts and stops.</p>
+<figure>
+<a href="/blog/chatgpt-prompts-for-podcasters/anthropic-long-context.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/chatgpt-prompts-for-podcasters/anthropic-long-context.webp" alt="Screenshot of Anthropic's Prompting best practices page in the Claude docs, at the long context prompting section that says to put long-form data at the top of the prompt" width="800" height="500" loading="lazy"></a>
+<figcaption>Anthropic's guide on long inputs: material first, question last. Captured 1 December 2026.</figcaption>
+</figure>
+
+<h2 id="voice-brief">How do you make ChatGPT sound like your show?</h2>
+<p>Give it a voice brief. That is a short block of text you write once and paste at the top of every prompt. Generic output comes from generic input. Anthropic's guide says examples are "one of the most reliable ways to steer Claude's output format, tone, and structure", and suggests three to five of them. The fastest way to get a voice brief is to let the AI draft it from your own episodes, then fix what it got wrong.</p>
+<h3 id="prompt-1">Prompt 1: build your voice brief</h3>
+<blockquote>
+<p>Task: write a voice brief for my podcast from the two transcripts below.</p>
+<p>&lt;transcript_1&gt; [paste a full episode transcript] &lt;/transcript_1&gt;</p>
+<p>&lt;transcript_2&gt; [paste a second, different episode] &lt;/transcript_2&gt;</p>
+<p>Instructions: Write a voice brief of 200 words or less with these five headings: Who listens (their job, their problem, what they already know). How the host talks (sentence length, humour, how formal). Words and phrases the host uses often (quote 5 from the transcripts). Words to avoid (anything the host never says, plus corporate filler). Three example sentences in the host's voice, copied word for word from the transcripts. If a heading cannot be filled from the transcripts, write "unknown" instead of guessing.</p>
+</blockquote>
+<p>Read the result and correct it. You know your listener better than two transcripts do. Then save it. In every prompt below, "[voice brief]" means paste this block.</p>
+
+<h2 id="episode-ideas-outline">What prompts help with podcast ideas and an episode outline?</h2>
+<p>Ideas are where AI is most generic, because it has nothing real to work from. So feed it something real: questions listeners asked, comments under your clips, or the questions you get on sales calls. The idea list then comes from your audience, not from the AI's guess at your niche.</p>
+<h3 id="prompt-2">Prompt 2: episode ideas from real questions</h3>
+<blockquote>
+<p>Task: suggest podcast episode ideas based on the listener questions below.</p>
+<p>[voice brief]</p>
+<p>&lt;questions&gt; [paste 10 to 30 real questions or comments from listeners, clients or social media] &lt;/questions&gt;</p>
+<p>Instructions: Group the questions by the problem behind them. For each group, suggest one episode idea: a working title, the one question the episode answers, and which of the pasted questions it comes from (quote them). Give 6 ideas. Leave out any idea that is not backed by at least two of the pasted questions.</p>
+</blockquote>
+<h3 id="prompt-3">Prompt 3: create an episode outline</h3>
+<blockquote>
+<p>Task: create an episode outline for a solo or interview episode.</p>
+<p>[voice brief]</p>
+<p>&lt;notes&gt; [paste the episode idea, the key points you want to make, any story you plan to tell, and the episode length in minutes] &lt;/notes&gt;</p>
+<p>Instructions: Write an outline with a cold open (one line of what the listener will get), 3 to 5 segments with a minutes estimate for each that adds up to the episode length, and a close with one action the listener can take this week. Under each segment, list the points from my notes it covers. Do not add facts or statistics I did not give you. Where a segment needs an example and my notes have none, write "[your example here]".</p>
+</blockquote>
+<p>The last line of that prompt does the most work. An outline full of invented examples sounds fine until you say one of them out loud on the mic.</p>
+
+<h2 id="guest-research">What is a good ChatGPT prompt for guest research?</h2>
+<p>Paste the guest's bio, About page and a few recent posts. Do not ask the AI to "research" a person from memory. The Podcast Host's prompt list, last updated 31 January 2024, warns that ChatGPT "sometimes hallucinates and cites sources that don't exist, so you need to research to verify its suggestions." Working only from material you paste keeps every fact traceable.</p>
+<h3 id="prompt-4">Prompt 4: guest research brief</h3>
+<blockquote>
+<p>Task: write a one-page research brief on my next podcast guest.</p>
+<p>[voice brief]</p>
+<p>&lt;guest_material&gt; [paste the guest's bio, About page, LinkedIn summary and 2 or 3 recent posts or articles] &lt;/guest_material&gt;</p>
+<p>Instructions: Use only the material above. Give: a two-sentence intro I can read on air, their three strongest topics for my listeners, two stories they have told in public that my listeners would want to hear (quote where each comes from), and one view they hold that my listeners might disagree with. After each fact, write the source in brackets. If something is not in the material, leave it out.</p>
+</blockquote>
+<p>For the questions themselves, start from a list built for the guest type. Our <a href="/blog/podcast-interview-questions">100 podcast interview questions by guest type</a> sorts them for founders, authors, experts, coaches and creators. Paste the brief and ten of those questions into the AI and ask it to adapt them to this guest.</p>
+
+<h2 id="intro-outro-script">How do you write a podcast script for an intro and outro?</h2>
+<p>Most interview shows do not need a full podcast script. They need a tight intro, a guest introduction and an outro that asks for one thing. Ask the AI to write for the ear: short sentences, no lists, nothing hard to say out loud. Anthropic's guide shows why the reason matters. It says giving the reason behind an instruction helps, and its own example is a response that "will be read aloud by a text-to-speech engine, so never use ellipses". Your reason is that a person will read it into a microphone.</p>
+<h3 id="prompt-5">Prompt 5: intro and outro script</h3>
+<blockquote>
+<p>Task: write the spoken intro and outro for this episode.</p>
+<p>[voice brief]</p>
+<p>&lt;episode&gt; [paste the outline or the guest brief, and the one action you want listeners to take, such as follow the show or visit a page] &lt;/episode&gt;</p>
+<p>Instructions: The host will read this out loud, so write sentences of 15 words or fewer that are easy to say, with no lists, brackets or abbreviations. Intro: 60 to 80 words, starting with what the listener gets from this episode, not with the show name. Outro: 40 to 60 words with one call to action only. Give two versions of each. Mark any word that is hard to pronounce.</p>
+</blockquote>
+
+<h2 id="titles-descriptions">What prompts write podcast titles and descriptions?</h2>
+<p>A title prompt should carry the platform rules, so the AI does not have to guess them. Apple's "Present your podcast" page says to "lead with your most eye-catching, important information", such as a trending topic, a big-name guest or an interesting preview. It says "don't worry about including your show's name and upload date in your title". It asks for unique titles with "a consistent layout". Apple's episode-order page says: "Do not include episode or season numbers in the episode title." Those go in the metadata fields or RSS tags. If you also post the episode on YouTube, its help page says "video titles have a character limit of 100 characters" and "video descriptions have a character limit of 5,000 characters".</p>
+<figure>
+<a href="/blog/chatgpt-prompts-for-podcasters/title-rules.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/chatgpt-prompts-for-podcasters/title-rules.webp" alt="Rules to paste into a title prompt. Apple Podcasts: leave out episode and season numbers, leave out the show name and upload date, lead with the most eye-catching information, and keep titles unique with one consistent layout. YouTube: titles up to 100 characters, descriptions up to 5,000 characters, so ask the AI for a character count" width="1600" height="820" loading="lazy"></a>
+<figcaption>The title rules from Apple Podcasts for Creators and YouTube Help, read 1 December 2026.</figcaption>
+</figure>
+<figure>
+<a href="/blog/chatgpt-prompts-for-podcasters/apple-present-your-podcast.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/chatgpt-prompts-for-podcasters/apple-present-your-podcast.webp" alt="Screenshot of the Apple Podcasts for Creators page Present your podcast, at the section Write episode titles that hook listeners" width="800" height="500" loading="lazy"></a>
+<figcaption>Apple's advice on episode titles, on its Present your podcast page. Captured 1 December 2026.</figcaption>
+</figure>
+<h3 id="prompt-6">Prompt 6: episode titles</h3>
+<blockquote>
+<p>Task: write episode titles for the transcript below.</p>
+<p>[voice brief]</p>
+<p>&lt;transcript&gt; [paste the transcript] &lt;/transcript&gt;</p>
+<p>Instructions: Write 8 title options. Rules: lead with the most specific, surprising point or the guest's name if they are well known. Do not include the show name, the date, or an episode or season number. Keep each under 70 characters so it fits on podcast apps and well inside YouTube's 100-character limit. Write the character count after each title. Every title must describe something that is really said in the transcript: quote the line it comes from under each title. Use the same layout for all 8 (for example "[Topic]: [Promise]") so they fit my archive.</p>
+</blockquote>
+<p>The 70-character line is our working limit, not a platform rule. The Apple pages we read give no title length. The quoted line under each title is the useful part: it stops the AI from promising something the episode never delivers.</p>
+<h3 id="prompt-7">Prompt 7: episode description and show notes</h3>
+<blockquote>
+<p>Task: write the episode description and show notes for this episode.</p>
+<p>[voice brief]</p>
+<p>&lt;transcript&gt; [paste the transcript] &lt;/transcript&gt;</p>
+<p>&lt;links&gt; [paste the guest's links and any resource mentioned in the episode] &lt;/links&gt;</p>
+<p>Instructions: Part 1, the description: 2 or 3 sentences, under 300 characters, that say who the episode is for and what they will learn. Do not start with "In this episode". Part 2, the show notes: 4 to 6 short points covering what was discussed, in the order it was discussed, each one tied to a line in the transcript; then the guest's links and the resources, using only the links I pasted. If a resource is mentioned in the transcript but has no link above, list it as "[link needed: name]".</p>
+</blockquote>
+<p>Apple's AI rule covers audio and video, and YouTube names AI help with a script or outline as exempt from its label. We set out the rules in <a href="/blog/podcast-ai-disclosure">Do you need to disclose AI in your podcast?</a></p>
+
+<h2 id="transcript-prompts">What can you do with a podcast transcript and AI?</h2>
+<p>The transcript is where AI helps the most, because everything it writes can be checked against it. Three jobs come straight out of it: chapter markers, clip moments and social posts.</p>
+<h3 id="prompt-8">Prompt 8: chapter markers</h3>
+<blockquote>
+<p>Task: suggest chapter markers for this episode.</p>
+<p>&lt;transcript&gt; [paste a transcript that includes timestamps] &lt;/transcript&gt;</p>
+<p>Instructions: Suggest 5 to 8 chapters. For each: the timestamp copied exactly from the transcript, a chapter title of 6 words or fewer, and the first 8 words spoken at that point, quoted exactly. Use only timestamps that appear in the transcript. Never estimate one.</p>
+</blockquote>
+<p>Quoting the first words lets you find each chapter in your editor in seconds. If the AI quotes words that are not in the transcript, the timestamp is wrong too.</p>
+<h3 id="prompt-9">Prompt 9: clip moments</h3>
+<blockquote>
+<p>Task: find moments in this episode that could work as short vertical clips.</p>
+<p>[voice brief]</p>
+<p>&lt;transcript&gt; [paste the transcript with timestamps] &lt;/transcript&gt;</p>
+<p>Instructions: Find 8 moments of 30 to 90 seconds that make sense to someone who has not heard the episode. For each: start and end timestamp, the first and last sentence quoted exactly, a hook line of 10 words or fewer for the top of the clip, and one sentence on why a stranger would keep watching. Skip any moment that depends on something said earlier in the episode, unless the clip can include it.</p>
+</blockquote>
+<p>Treat the result as a shortlist, not a cut list. A transcript cannot show a laugh, a pause or a face, and those often decide which clip works. We went through the common faults in <a href="/blog/why-ai-clipping-tools-pick-the-wrong-moments">Why AI clipping tools pick the wrong moments</a>.</p>
+<h3 id="prompt-10">Prompt 10: social posts per platform</h3>
+<blockquote>
+<p>Task: write social posts that promote this episode.</p>
+<p>[voice brief]</p>
+<p>&lt;transcript&gt; [paste the transcript] &lt;/transcript&gt;</p>
+<p>Instructions: Write one LinkedIn post of 150 to 250 words built around the single most useful idea in the episode, one Instagram caption of 60 words or less, and three short posts for X or Threads of 250 characters or less, each built on a different quote. Quote the guest exactly; never put words in their mouth. Do not use hashtags in the LinkedIn post. End each post with where to listen, written as "[link]".</p>
+</blockquote>
+<h3 id="prompt-11">Prompt 11: newsletter or blog post</h3>
+<blockquote>
+<p>Task: turn this episode into a short newsletter for my listeners.</p>
+<p>[voice brief]</p>
+<p>&lt;transcript&gt; [paste the transcript] &lt;/transcript&gt;</p>
+<p>Instructions: Write 300 to 400 words. Open with the most practical idea from the episode, not with "This week on the show". Give the listener one thing they can do today, taken from what the guest said. Include one exact quote from the guest. End with a single line inviting them to listen to the full episode. Use only what is in the transcript.</p>
+</blockquote>
+
+<h2 id="do-prompts-work">Do ChatGPT prompts for podcasters actually work?</h2>
+<p>They give you a first draft. Every prompt list we read says to check that draft before it goes out. Castos's page tells readers to "proofread anything the AI produces before you publish it to the world." Riverside's list, updated 27 November 2026, says to "always go back and rewrite them in your voice". OpenAI's own ChatGPT page builds the review into the method: "Start with an initial prompt, review the response, and refine the prompt based on the output."</p>
+<figure>
+<a href="/blog/chatgpt-prompts-for-podcasters/openai-chatgpt-best-practices.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/chatgpt-prompts-for-podcasters/openai-chatgpt-best-practices.webp" alt="Screenshot of the OpenAI Help Center article Prompt engineering best practices for ChatGPT, at the section on iterative refinement" width="800" height="500" loading="lazy"></a>
+<figcaption>OpenAI's ChatGPT prompting page: review the answer, then refine the prompt. Captured 1 December 2026.</figcaption>
+</figure>
+<p>Here is how three published prompt lists compare, with the date each one shows.</p>
+<div class="bl-table">
+<table>
+<thead><tr><th>Page</th><th>Prompts</th><th>What they cover</th><th>What it says about checking</th><th>Date shown</th></tr></thead>
+<tbody>
+<tr><td>The Podcast Host, "7 of the Best ChatGPT Prompts for Podcasters"</td><td>7</td><td>Titles, finding guests, guest bios, news stories, episode ideas, misconceptions, interview questions</td><td>AI "sometimes hallucinates and cites sources that don't exist"</td><td>Last updated 31 Jan 2024</td></tr>
+<tr><td>Castos, "8 ChatGPT Prompts to Create Better Podcast Content"</td><td>8 promised, 6 written out in the text</td><td>Guest research and questions, topics and outlines, content from a transcript, tone</td><td>"Proofread anything the AI produces"</td><td>Updated 19 Feb 2024</td></tr>
+<tr><td>Riverside, "44 AI and ChatGPT Prompts for Podcasters"</td><td>44</td><td>Nine groups, from naming to sponsor pitches. Many prompts point to Riverside's own AI agents</td><td>"Rewrite them in your voice"</td><td>Last updated 27 Nov 2026</td></tr>
+<tr><td>This article</td><td>12</td><td>One prompt per weekly job, each with a voice brief, the material in tags, limits as numbers and a check step</td><td>Built into every prompt, plus prompt 12</td><td>1 Dec 2026</td></tr>
+</tbody>
+</table>
+</div>
+<p class="bl-note">All three external pages read on 1 December 2026. Riverside's title on the page uses an ampersand: "44 AI &amp; ChatGPT Prompts for Podcasters".</p>
+<figure>
+<a href="/blog/chatgpt-prompts-for-podcasters/podcast-host-2024-prompts.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/chatgpt-prompts-for-podcasters/podcast-host-2024-prompts.webp" alt="Screenshot of The Podcast Host article 7 of the Best ChatGPT Prompts for Podcasters, showing its last update date of January 2024" width="800" height="500" loading="lazy"></a>
+<figcaption>The Podcast Host's prompt list, last updated 31 January 2024. Captured 1 December 2026.</figcaption>
+</figure>
+<p>When a prompt gives poor output, change one thing and run it again. Add an example of what good looks like, cut the task in two, or give a number where you wrote a word like "short". OpenAI's API guide says the same: "Reduce 'fluffy' and imprecise descriptions", and "instead of just saying what not to do, say what to do instead."</p>
+
+<h2 id="check-prompt">What should you check before you publish AI output?</h2>
+<p>Run one last prompt on every draft. Run it in a new chat, so the check starts from the transcript and the draft alone, not from the conversation that wrote the draft.</p>
+<h3 id="prompt-12">Prompt 12: check a draft against the transcript</h3>
+<blockquote>
+<p>Task: check the draft below against the episode transcript.</p>
+<p>&lt;transcript&gt; [paste the transcript] &lt;/transcript&gt;</p>
+<p>&lt;draft&gt; [paste the titles, show notes, posts or newsletter] &lt;/draft&gt;</p>
+<p>Instructions: List every name, number, quote, timestamp and claim in the draft. For each one, quote the line in the transcript that supports it, or write "NOT FOUND". Then list any name that is spelled differently from the transcript. Do not rewrite the draft.</p>
+</blockquote>
+<p>Then read the "NOT FOUND" lines yourself. Also check what the AI cannot: that guest names are spelled the way the guest spells them (transcripts often get names wrong), that every link opens, and that nothing in the draft would surprise the guest.</p>
+<figure>
+<a href="/blog/chatgpt-prompts-for-podcasters/episode-workflow.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/chatgpt-prompts-for-podcasters/episode-workflow.webp" alt="The 12 prompts in the order a host uses them: once, the voice brief; before recording, episode ideas, outline, guest research brief and intro and outro script; after recording, titles, description and show notes, chapter markers, clip moments, social posts and newsletter; before publishing, the check against the transcript" width="1600" height="760" loading="lazy"></a>
+<figcaption>Where each prompt fits in one episode week. Prompt numbers match the article.</figcaption>
+</figure>
+
+<h2 id="chatgpt-or-claude">Should podcasters use ChatGPT or Claude?</h2>
+<p>These prompts are plain text and use nothing that only one app has. Pick the one you already pay for, then make sure the whole transcript fits. A long episode transcript is a lot of text. If your plan cuts it off or asks you to shorten it, split the transcript into halves and run the prompt on each half. Plan limits and model names change often, so check them on the vendor's own pricing page before you rely on them.</p>
+<p>One more thing is worth knowing. Some results for this search are tools that generate a full AI podcast from a prompt, such as Wondercraft and NotebookLM. That is a different job. The prompts here are for hosts who record their own show and want help with the work around it. If an AI voice ever reads part of your episode, the disclosure rules in our <a href="/blog/podcast-ai-disclosure">AI disclosure guide</a> apply.</p>
+<p class="bl-note">Prompts written by SLK Media Agency for this article. Quotes from OpenAI, Anthropic, Apple, YouTube, The Podcast Host, Castos and Riverside are from their own pages as read on 1 December 2026. Vendors update these pages without notice, and the OpenAI pages show only "Updated: last month", no calendar date.</p>

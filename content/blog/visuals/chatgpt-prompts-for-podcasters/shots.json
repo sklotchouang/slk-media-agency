@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "name": "anthropic-long-context",
+    "width": 1280,
+    "height": 800,
+    "find": "Put long-form data at the top"
+  },
+  {
+    "url": "https://podcasters.apple.com/support/867-featured-present-your-podcast",
+    "name": "apple-present-your-podcast",
+    "width": 1280,
+    "height": 800,
+    "find": "Write episode titles that hook listeners"
+  },
+  {
+    "url": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+    "name": "openai-chatgpt-best-practices",
+    "width": 1280,
+    "height": 800,
+    "find": "Iterative refinement"
+  },
+  {
+    "url": "https://www.thepodcasthost.com/planning/chatgpt-prompts-podcasters/",
+    "name": "podcast-host-2024-prompts",
+    "width": 1280,
+    "height": 800,
+    "find": "Last update on"
+  }
+]
