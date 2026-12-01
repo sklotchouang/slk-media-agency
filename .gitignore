@@ -26,3 +26,7 @@
 
 # critique-loop screenshots (working artifacts)
 /shots
+
+# stylesheet bundle, written by scripts/build-css.mjs before every dev/build
+/public/build
+/components/cssAssets.json

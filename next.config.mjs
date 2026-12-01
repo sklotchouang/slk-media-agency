@@ -14,6 +14,16 @@
  */
 
 const nextConfig = {
+  async headers() {
+    // File names in /build carry a content hash, so browsers may keep them.
+    return [
+      {
+        source: '/build/:file*',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
+      },
+    ];
+  },
+
   async redirects() {
     return [
       // Main pages

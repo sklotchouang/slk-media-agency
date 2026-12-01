@@ -20,7 +20,7 @@ export default function PodcastToolkitsThankYouPage() {
       <nav className="navbar fixed-nav">
         <div className="container">
           <div className="logo">
-            <Link href="/" aria-label="SLK Media Agency, home"><img src="/images/SLK Media Agency LOGO. 500x500 - CROPPED.png" alt="SLK Media Agency" className="logo-image" /></Link>
+            <Link href="/" aria-label="SLK Media Agency, home"><img src="/images/logo-nav.webp" alt="SLK Media Agency" className="logo-image" /></Link>
           </div>
         </div>
       </nav>

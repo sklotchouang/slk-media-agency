@@ -48,14 +48,14 @@ const STRMEET = 'https://link.slkmediaagency.com/strmeet';
 
 // Vertical client clips from public/portfolio, all 9:16.
 const WALL = [
-  { src: '/portfolio/Clip-4.mp4', poster: '/portfolio/thumbnails/Clip-4.jpg' },
-  { src: '/portfolio/Clip-5.mp4', poster: '/portfolio/thumbnails/Clip-5.jpg' },
-  { src: '/portfolio/Clip-6.mp4', poster: '/portfolio/thumbnails/Clip-6.jpg' },
-  { src: '/portfolio/Brian-Before-After.mp4', poster: '/portfolio/thumbnails/Brian-Before-After.jpg' },
-  { src: '/portfolio/Steve-Before-After.mp4', poster: '/portfolio/thumbnails/Steve-Before-After.jpg' },
-  { src: '/portfolio/Clip-1.mp4', poster: '/portfolio/thumbnails/Clip-1.jpg' },
-  { src: '/portfolio/Clip-2.mp4', poster: '/portfolio/thumbnails/Clip-2.jpg' },
-  { src: '/portfolio/Clip-3.mp4', poster: '/portfolio/thumbnails/Clip-3.jpg' },
+  { src: '/portfolio/Clip-4.mp4', poster: '/portfolio/thumbnails/home/Clip-4.webp' },
+  { src: '/portfolio/Clip-5.mp4', poster: '/portfolio/thumbnails/home/Clip-5.webp' },
+  { src: '/portfolio/Clip-6.mp4', poster: '/portfolio/thumbnails/home/Clip-6.webp' },
+  { src: '/portfolio/Brian-Before-After.mp4', poster: '/portfolio/thumbnails/home/Brian-Before-After.webp' },
+  { src: '/portfolio/Steve-Before-After.mp4', poster: '/portfolio/thumbnails/home/Steve-Before-After.webp' },
+  { src: '/portfolio/Clip-1.mp4', poster: '/portfolio/thumbnails/home/Clip-1.webp' },
+  { src: '/portfolio/Clip-2.mp4', poster: '/portfolio/thumbnails/home/Clip-2.webp' },
+  { src: '/portfolio/Clip-3.mp4', poster: '/portfolio/thumbnails/home/Clip-3.webp' },
 ];
 
 // React drops the `muted` attribute in server HTML, which blocks autoplay, so
@@ -98,7 +98,7 @@ export default function HomePage() {
       <nav className="navbar">
         <div className="container">
           <div className="logo">
-            <Link href="/" aria-label="SLK Media Agency, home"><img src="/images/SLK Media Agency LOGO. 500x500 - CROPPED.png" alt="SLK Media Agency" className="logo-image" width={120} height={45} /></Link>
+            <Link href="/" aria-label="SLK Media Agency, home"><img src="/images/logo-nav.webp" alt="SLK Media Agency" className="logo-image" width={120} height={45} /></Link>
           </div>
           <button className="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-controls="primary-nav" aria-expanded="false">
             <span></span>
@@ -136,16 +136,16 @@ export default function HomePage() {
                 <span className="hp-chip">You own every clip</span>
               </div>
             </div>
-            <div className="hp-stage" aria-label="Client clips playing on phones">
-              <div className="hp-phone hp-phone-b"><Clip className="hp-phone-in" src="/portfolio/Clip-2.mp4" poster="/portfolio/thumbnails/Clip-2.jpg" /></div>
-              <div className="hp-phone hp-phone-c"><Clip className="hp-phone-in" src="/portfolio/Clip-3.mp4" poster="/portfolio/thumbnails/Clip-3.jpg" /></div>
-              <div className="hp-phone hp-phone-a"><Clip className="hp-phone-in" src="/portfolio/Clip-1.mp4" poster="/portfolio/thumbnails/Clip-1.jpg" label="Client clip, edited by SLK Media Agency" /></div>
+            <div className="hp-stage" role="group" aria-label="Client clips playing on phones">
+              <div className="hp-phone hp-phone-b"><Clip className="hp-phone-in" src="/portfolio/Clip-2.mp4" poster="/portfolio/thumbnails/home/Clip-2.webp" /></div>
+              <div className="hp-phone hp-phone-c"><Clip className="hp-phone-in" src="/portfolio/Clip-3.mp4" poster="/portfolio/thumbnails/home/Clip-3.webp" /></div>
+              <div className="hp-phone hp-phone-a"><Clip className="hp-phone-in" src="/portfolio/Clip-1.mp4" poster="/portfolio/thumbnails/home/Clip-1.webp" label="Client clip, edited by SLK Media Agency" /></div>
               <div className="hp-toast hp-toast-1"><i aria-hidden="true">▶</i>New clip posted to TikTok</div>
               <div className="hp-toast hp-toast-2"><i aria-hidden="true">✓</i>Weekly report ready</div>
               <div className="hp-toast hp-toast-3"><i aria-hidden="true">✎</i>Captions and thumbnail done</div>
             </div>
           </div>
-          <div className="hp-marquee" aria-label="Wall of client clips">
+          <div className="hp-marquee" role="group" aria-label="Wall of client clips">
             <div className="hp-track">
               {WALL.map((clip) => <Clip key={clip.src} className="hp-tile" src={clip.src} poster={clip.poster} />)}
               {WALL.map((clip) => <Clip key={`${clip.src}-2`} className="hp-tile" src={clip.src} poster={clip.poster} />)}
@@ -186,7 +186,7 @@ export default function HomePage() {
               <li><div><h3>You get a report</h3><p>Which clips got the most views and engagement, which platforms did best, and what we post next.</p></div></li>
             </ol>
             <figure className="hp-ba">
-              <Clip className="hp-ba-frame" src="/portfolio/Steve-Before-After.mp4" poster="/portfolio/thumbnails/Steve-Before-After.jpg" label="Before and after edit, Corvette Today" />
+              <Clip className="hp-ba-frame" src="/portfolio/Steve-Before-After.mp4" poster="/portfolio/thumbnails/home/Steve-Before-After.webp" label="Before and after edit, Corvette Today" />
               <figcaption><span>Raw episode</span><span>Finished clip</span></figcaption>
               <p className="hp-note">Corvette Today, Steve Garrett</p>
             </figure>
@@ -253,35 +253,35 @@ export default function HomePage() {
                 className="client-video ar-11"
                 dangerouslySetInnerHTML={{
                   __html:
-                    '<video poster="/video-testimonials/poster-shatavia.webp" controls muted playsinline preload="none"><source src="/video-testimonials/testimonial-shatavia.mp4" type="video/mp4"></video><div class="video-overlay"><p class="client-name">Shatavia Green</p><p class="video-description">Conjure Queen</p></div>',
+                    '<video poster="/video-testimonials/poster-shatavia-sm.webp" controls muted playsinline preload="none"><source src="/video-testimonials/testimonial-shatavia.mp4" type="video/mp4"></video><div class="video-overlay"><p class="client-name">Shatavia Green</p><p class="video-description">Conjure Queen</p></div>',
                 }}
               />
               <div
                 className="client-video ar-169"
                 dangerouslySetInnerHTML={{
                   __html:
-                    '<video poster="/video-testimonials/poster-brian.webp" controls muted playsinline preload="none"><source src="/video-testimonials/testimonial-brian.mp4" type="video/mp4"></video><div class="video-overlay"><p class="client-name">Brian Burton</p><p class="video-description">Waste No Day Podcast</p></div>',
+                    '<video poster="/video-testimonials/poster-brian-sm.webp" controls muted playsinline preload="none"><source src="/video-testimonials/testimonial-brian.mp4" type="video/mp4"></video><div class="video-overlay"><p class="client-name">Brian Burton</p><p class="video-description">Waste No Day Podcast</p></div>',
                 }}
               />
               <div
                 className="client-video ar-169"
                 dangerouslySetInnerHTML={{
                   __html:
-                    '<video poster="/video-testimonials/poster-steve.webp" controls muted playsinline preload="none"><source src="/video-testimonials/testimonial-steve.mp4" type="video/mp4"></video><div class="video-overlay"><p class="client-name">Steve Garrett</p><p class="video-description">Corvette Today Podcast</p></div>',
+                    '<video poster="/video-testimonials/poster-steve-sm.webp" controls muted playsinline preload="none"><source src="/video-testimonials/testimonial-steve.mp4" type="video/mp4"></video><div class="video-overlay"><p class="client-name">Steve Garrett</p><p class="video-description">Corvette Today Podcast</p></div>',
                 }}
               />
               <div
                 className="client-video ar-169"
                 dangerouslySetInnerHTML={{
                   __html:
-                    '<video poster="/video-testimonials/poster-ad-edwards.webp" controls muted playsinline preload="none"><source src="/video-testimonials/testimonial-ad-edwards.mp4" type="video/mp4"></video><div class="video-overlay"><p class="client-name">A.D. Edwards</p><p class="video-description">Ingleside Reviews Podcast</p></div>',
+                    '<video poster="/video-testimonials/poster-ad-edwards-sm.webp" controls muted playsinline preload="none"><source src="/video-testimonials/testimonial-ad-edwards.mp4" type="video/mp4"></video><div class="video-overlay"><p class="client-name">A.D. Edwards</p><p class="video-description">Ingleside Reviews Podcast</p></div>',
                 }}
               />
               <div
                 className="client-video ar-916"
                 dangerouslySetInnerHTML={{
                   __html:
-                    '<video poster="/video-testimonials/poster-preston.webp" controls muted playsinline preload="none"><source src="/video-testimonials/testimonial-preston.mp4" type="video/mp4"></video><div class="video-overlay"><p class="client-name">Preston Hurd</p><p class="video-description">The Filtered Brew Podcast</p></div>',
+                    '<video poster="/video-testimonials/poster-preston-sm.webp" controls muted playsinline preload="none"><source src="/video-testimonials/testimonial-preston.mp4" type="video/mp4"></video><div class="video-overlay"><p class="client-name">Preston Hurd</p><p class="video-description">The Filtered Brew Podcast</p></div>',
                 }}
               />
             </div>
@@ -434,10 +434,10 @@ export default function HomePage() {
               <p className="hp-sub">Book a strategy call with Samuel LK, our founder. He looks at your show, tells you which plan fits or whether a cheaper tool makes more sense for now, and answers every question. If we&apos;re not the right fit, he&apos;ll say so.</p>
               <div className="hp-cta-row"><a href={STRMEET} className="primary-cta hp-btn-shine" target="_blank" rel="noopener">Book a strategy call</a></div>
             </div>
-            <div className="hp-mini-wall" aria-hidden="true">
-              <Clip className="hp-mini" src="/portfolio/Clip-5.mp4" poster="/portfolio/thumbnails/Clip-5.jpg" />
-              <Clip className="hp-mini" src="/portfolio/Brian-Before-After.mp4" poster="/portfolio/thumbnails/Brian-Before-After.jpg" />
-              <Clip className="hp-mini" src="/portfolio/Clip-6.mp4" poster="/portfolio/thumbnails/Clip-6.jpg" />
+            <div className="hp-mini-wall">
+              <Clip className="hp-mini" src="/portfolio/Clip-5.mp4" poster="/portfolio/thumbnails/home/Clip-5.webp" />
+              <Clip className="hp-mini" src="/portfolio/Brian-Before-After.mp4" poster="/portfolio/thumbnails/home/Brian-Before-After.webp" />
+              <Clip className="hp-mini" src="/portfolio/Clip-6.mp4" poster="/portfolio/thumbnails/home/Clip-6.webp" />
             </div>
           </div>
         </div>

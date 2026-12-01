@@ -1,5 +1,6 @@
 import SiteBehaviors from '../../components/SiteBehaviors';
 import MotionLayer from '../../components/MotionLayer';
+import cssAssets from '../../components/cssAssets.json';
 import { fontClassNames } from '../../components/fonts';
 
 export const metadata = {
@@ -35,13 +36,8 @@ export default function MainLayout({ children }) {
   return (
     <html lang="en" className={fontClassNames}>
       <head>
-        <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossOrigin="anonymous" />
-        <link rel="stylesheet" href="/styles.css" />
-        <link rel="stylesheet" href="/premium.css" />
-        <link
-          rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-        />
+        {/* styles.css, premium.css and the icons, joined by scripts/build-css.mjs */}
+        <link rel="stylesheet" href={cssAssets.main} />
       </head>
       <body>
         {children}

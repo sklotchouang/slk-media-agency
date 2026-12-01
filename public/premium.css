@@ -3533,7 +3533,13 @@ html[data-motion="on"] .price-anchor-go .pt-price-now {
 .home-v3 .hp-tile .ao-sound-label,
 .home-v3 .hp-phone-in .ao-sound-label,
 .home-v3 .hp-mini .ao-sound-label {
-  display: none;
+  /* hidden on screen, still read out as the button name */
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .ao-page .ao-card figcaption {
