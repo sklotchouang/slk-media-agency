@@ -1,0 +1,136 @@
+{
+  "status": "draft",
+  "title": "Podcast Growth Audit: 24 Checks Built on Apple, Spotify and YouTube's Own Metrics (2026 Checklist)",
+  "shortTitle": "Podcast growth audit checklist",
+  "seoTitle": "Podcast Growth Audit: 2026 Checklist (24 Checks)",
+  "description": "A podcast growth audit in 24 yes or no checks across goal, reach, retention, packaging, promotion and workflow, using Apple, Spotify and YouTube's own metric definitions.",
+  "dek": "One written audit guide still sends you to Google Podcasts. Two newer ones quote no platform's definitions at all. This one quotes each platform's own rules.",
+  "topic": "growth",
+  "author": "claire-peter",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "image": {
+    "src": "/blog/podcast-growth-audit/header.webp",
+    "card": "/blog/podcast-growth-audit/card.webp",
+    "og": "/blog/podcast-growth-audit/og.jpg",
+    "alt": "A podcast host pins a sticky note into one of six columns of notes on a cork board in his garage podcast studio, lit by late afternoon sun through the half-open door"
+  },
+  "art": {
+    "kicker": "Platform rules, read 2 Dec 2026",
+    "headline": "Podcast growth audit: 24 checks",
+    "accent": "24 checks",
+    "cardTitle": "What counts as staying",
+    "rows": [
+      [
+        "Apple",
+        "note",
+        "20 min or 40%"
+      ],
+      [
+        "Spotify",
+        "note",
+        "95% in 7 days"
+      ],
+      [
+        "YouTube",
+        "note",
+        "past 30 seconds"
+      ]
+    ]
+  },
+  "shortAnswer": {
+    "text": "A podcast growth audit is a fixed set of checks that finds the one part of your show holding growth back: the goal, reach, retention, packaging, promotion or workflow. Below are 24 yes or no checks across those six areas, each tied to a metric as Apple, Spotify or YouTube define it, and a chart that tells you which area to fix first."
+  },
+  "toolkit": "podcast-growth-audit-workbook",
+  "toolkitPitch": "This article gives you 24 checks to run once. The workbook gives you 49 yes or no checks across 8 areas, a score for each area that names the one to fix first, a 30-day plan page and a day-30 re-score, so the second audit can be compared with the first.",
+  "faq": [
+    {
+      "q": "What is a podcast growth audit?",
+      "a": "A fixed list of checks you run on your own show to find what holds growth back. It covers the goal, reach, retention, packaging, promotion and workflow, and ends with one area to fix first, not a long list of changes."
+    },
+    {
+      "q": "How do I audit my own podcast?",
+      "a": "Open your host's analytics, Apple Podcasts Connect, Spotify for Creators and YouTube Studio. Take your last 10 episodes, answer the 24 yes or no checks in this article, count the yes answers per area, and start with the area that has the fewest."
+    },
+    {
+      "q": "Which podcast metrics matter most in an audit?",
+      "a": "The number that proves your goal comes first. After that: first-week downloads on your host, new versus returning audience on Spotify, Engaged Listeners on Apple (at least 20 minutes or 40% of an episode), Spotify completion rate (95% of an episode in its first 7 days), and Spotify's conversion rate from impressions to plays."
+    },
+    {
+      "q": "How often should I audit my podcast?",
+      "a": "Once a quarter for the full audit. Between audits, read only your goal number and each new episode's first-week downloads. Run an extra audit after a big change, such as a new format, a move to video, or three flat months."
+    },
+    {
+      "q": "Why are my Apple and Spotify numbers so different?",
+      "a": "They count different things. Apple counts a listener after more than zero seconds of play, and an engaged listener after 20 minutes or 40% of an episode. Spotify counts a play after 30 seconds, and a completion at 95% of an episode. Compare each episode only with your other episodes on the same platform."
+    },
+    {
+      "q": "How long does it take to see podcast growth after an audit?",
+      "a": "No primary source gives a fixed time. Give each fix 30 days, then read the same numbers again and look for direction. If the number moved the right way, keep the change and move to the next weakest area."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Podcasts for Creators: Listener analytics",
+      "url": "https://podcasters.apple.com/support/5392-listener-analytics",
+      "note": "Listeners: people who \"played or watched more than zero seconds of the episode\"; Engaged Listeners: \"Total number of people who listened to or watched at least 20 minutes or 40% of an episode\"; Average Consumption: \"how much of the episode users played per device\". Read on 2 December 2026"
+    },
+    {
+      "label": "Spotify for Creators: Analytics glossary",
+      "url": "https://support.spotify.com/us/creators/article/analytics-glossary/",
+      "note": "Definitions of New audience, Returning audience, Completion rate (at least 95% of an episode, first 7 days), Episode completion quartiles, Retention rate, Impressions, Conversion rate, Clicks and Plays (from clicks). Read on 2 December 2026"
+    },
+    {
+      "label": "YouTube Help: Measure key moments for audience retention",
+      "url": "https://support.google.com/youtube/answer/9314415",
+      "note": "\"Intro tells you what percentage of your audience still watched your video after the first 30 seconds\"; dips mean \"viewers are abandoning or skipping at that specific part of your video\". Read on 2 December 2026"
+    },
+    {
+      "label": "Apple Podcasts for Creators: Show Cover",
+      "url": "https://podcasters.apple.com/support/5514-show-cover-template",
+      "note": "Standard size 3000 x 3000 pixels; 1400 x 1400 to 3000 x 3000 accepted in the RSS feed; PNG or JPG; \"Show Covers cannot contain transparency\"; keep the title readable at small sizes. Read on 2 December 2026"
+    },
+    {
+      "label": "Apple Podcasts for Creators: Present your podcast",
+      "url": "https://podcasters.apple.com/support/867-featured-present-your-podcast",
+      "note": "Show description \"should tell listeners what kind of content you talk about and explain how people can benefit from listening\"; include keywords; episode titles \"Lead with your most eye-catching, important information\" and keep a consistent layout. Read on 2 December 2026"
+    },
+    {
+      "label": "Apple Podcasts for Creators: How to set the order of podcast episodes",
+      "url": "https://podcasters.apple.com/864-best-practices-for-episode-numbering",
+      "note": "\"Do not include episode or season numbers in the episode title.\" Read on 2 December 2026"
+    },
+    {
+      "label": "Buzzsprout: Podcast stats",
+      "url": "https://www.buzzsprout.com/stats",
+      "note": "November 2026 top apps: Apple Podcasts 34.5%, Spotify 28.1%, Web Browser 8.7%; 111,005 active podcasts. Covers shows hosted on Buzzsprout only. Read on 2 December 2026"
+    },
+    {
+      "label": "The Podcast Host: How to Do a Podcast Audit Yourself to Gain More Listeners",
+      "url": "https://www.thepodcasthost.com/?p=25674",
+      "note": "By Stephanie Fuccio, last updated 23 August 2021. Quick audit check 3 asks whether you \"check your podcast consumption data on Spotify, Google Podcast, etc\". Read on 2 December 2026"
+    },
+    {
+      "label": "TechCrunch: Google pushes Podcasts users in US to move to YouTube Music by April 2",
+      "url": "https://techcrunch.com/2024/03/29/google-pushes-podcasts-users-in-u-s-to-move-to-youtube-music-by-april-2/",
+      "note": "By Sarah Perez, 29 March 2024: \"users in the U.S. will only be able to use the Podcasts app through the end of March 2024.\" Read on 2 December 2026"
+    },
+    {
+      "label": "Come Alive: How to audit your podcast",
+      "url": "https://comealivecreative.com/how-to-audit-your-podcast/",
+      "note": "By Jeff Large, 3 July 2025. Four steps; links to no platform help page or metric definition. Read on 2 December 2026"
+    },
+    {
+      "label": "We Edit Podcasts: How to Run a Year-End Podcast Audit",
+      "url": "https://weeditpodcasts.com/how-to-run-a-year-end-podcast-audit-and-set-your-show-up-for-2026/",
+      "note": "By Jennay Horn, 4 December 2025. Names completion rate and audience growth rate without defining them. Read on 2 December 2026"
+    }
+  ],
+  "neuron": {
+    "query": "df317a1a9d5cfca0",
+    "keyword": "podcast growth audit",
+    "score": 89,
+    "bestCompetitor": "Come Alive 71 (tied with We Edit Podcasts 71)",
+    "scoredAt": "2026-12-02"
+  }
+}

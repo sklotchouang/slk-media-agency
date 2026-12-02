@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://support.spotify.com/us/creators/article/analytics-glossary/",
+    "name": "spotify-analytics-glossary",
+    "width": 1280,
+    "height": 800,
+    "find": "Average completion rate"
+  },
+  {
+    "url": "https://podcasters.apple.com/support/5392-listener-analytics",
+    "name": "apple-listener-analytics",
+    "width": 1280,
+    "height": 800,
+    "find": "Engaged Listeners"
+  },
+  {
+    "url": "https://support.google.com/youtube/answer/9314415",
+    "name": "youtube-retention",
+    "width": 1280,
+    "height": 800,
+    "find": "first 30 seconds"
+  },
+  {
+    "url": "https://podcasters.apple.com/support/5514-show-cover-template",
+    "name": "apple-show-cover",
+    "width": 1280,
+    "height": 800,
+    "find": "Specifications"
+  }
+]
