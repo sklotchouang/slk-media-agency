@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://podcasters.apple.com/support/891-content-and-subscription-guidelines",
+    "name": "apple-ai-rule",
+    "width": 1280,
+    "height": 800,
+    "find": "must prominently disclose"
+  },
+  {
+    "url": "https://support.google.com/youtube/answer/14328491",
+    "name": "youtube-ai-exempt-list",
+    "width": 1280,
+    "height": 800,
+    "find": "Caption creation"
+  },
+  {
+    "url": "https://support.google.com/youtube/answer/1311392",
+    "name": "youtube-reused-content",
+    "width": 1280,
+    "height": 800,
+    "find": "Reused content refers to channels"
+  },
+  {
+    "url": "https://newsroom.spotify.com/2026-05-19/podcast-verification-trust-creators-listeners/",
+    "name": "spotify-impersonation",
+    "width": 1280,
+    "height": 800,
+    "find": "AI voice cloning"
+  },
+  {
+    "url": "https://podcasters.apple.com/support/5316-transcripts-on-apple-podcasts",
+    "name": "apple-transcripts",
+    "width": 1280,
+    "height": 800,
+    "find": "automatically generates transcripts"
+  }
+]

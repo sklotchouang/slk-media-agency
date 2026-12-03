@@ -1,0 +1,170 @@
+{
+  "status": "draft",
+  "title": "AI for Podcasters in 2026: What Works, What Breaks, and the Rules on Each Platform",
+  "shortTitle": "AI for podcasters in 2026",
+  "seoTitle": "AI for Podcasters 2026: Tools, Limits and Platform Rules",
+  "description": "AI for podcasters in 2026: which AI tools help with transcripts, show notes, clips and audio, where they break, and what Apple, YouTube, Spotify and Acast require.",
+  "dek": "Most pages on this search sell a tool. This one maps each podcast job to what AI does well, what it gets wrong, and the platform rule that applies, quoted from each platform's own page.",
+  "topic": "ai",
+  "author": "rachel-davis",
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "image": {
+    "src": "/blog/ai-for-podcasters/header.webp",
+    "card": "/blog/ai-for-podcasters/card.webp",
+    "og": "/blog/ai-for-podcasters/og.jpg",
+    "alt": "A podcast host with a silver bob speaks into a microphone at a standing desk in a brick loft studio while her audio engineer listens and adjusts a fader on a small mixing console"
+  },
+  "art": {
+    "kicker": "Platform rules, read 3 Dec 2026",
+    "headline": "AI for podcasters in 2026",
+    "accent": "in 2026",
+    "cardTitle": "Does it need a label?",
+    "rows": [
+      [
+        "Show notes, titles",
+        "note",
+        "No label"
+      ],
+      [
+        "Audio cleanup",
+        "note",
+        "No label"
+      ],
+      [
+        "AI voice or AI host",
+        "note",
+        "Apple label"
+      ]
+    ]
+  },
+  "shortAnswer": {
+    "text": "AI works well for podcasters on jobs that start from the transcript, such as transcripts, show notes, titles and audio cleanup, and needs a human check on clip picks and anything factual. A label is required mainly when AI makes audio or video your audience hears or sees, such as a synthetic voice. The table below maps six podcast jobs to the tools, the usual failure and the platform rule, and one section shows where YouTube's and Apple's rules read differently on a clone of your own voice."
+  },
+  "toolkit": "podcast-ai-prompt-playbook",
+  "toolkitPitch": "This guide shows where AI helps and where it needs a check. The playbook is the hands-on part: a one-page voice brief you fill in once, 75 prompts in 8 groups with an example output for each, and a clip rubric card to score the moments an AI tool suggests.",
+  "faq": [
+    {
+      "q": "What can AI do for podcasters?",
+      "a": "AI can transcribe episodes, draft show notes, titles and chapter markers from the transcript, suggest clip moments, and clean up audio by cutting silence and reducing noise. It can also generate voices and dub episodes into other languages, which is the use most platform rules cover. Every factual claim and every clip pick still needs a human check."
+    },
+    {
+      "q": "What are the best AI tools for podcasters?",
+      "a": "Pick by job. For transcripts, your host or Apple Podcasts may already make one. For audio cleanup, tools such as Descript, Adobe Podcast or Auphonic. For writing, ChatGPT or Claude working from your transcript. For voice and dubbing, tools such as ElevenLabs, with a disclosure. Start with the job that takes you the most hours."
+    },
+    {
+      "q": "Do podcasters need to disclose AI use?",
+      "a": "Apple Podcasts rule 1.11 requires a disclosure in the content and metadata of each episode and the show when AI generates audio or video, including synthetic voices and AI hosts. YouTube does not ask for a label on AI help with scripts, titles, captions or audio repair. Acast exempts AI captions and editing help such as reducing silence or enhancing audio quality. Spotify has no label rule but removes shows that impersonate another creator."
+    },
+    {
+      "q": "Can I clone my own voice for my podcast?",
+      "a": "YouTube lists cloning your own voice for voice-overs or dubs as needing no label. Apple's rule 1.11 names synthetic voices and states no exception for your own, so we read it as requiring a disclosure on Apple Podcasts. If the same audio goes to both platforms, label it. Never clone another person's voice without written permission."
+    },
+    {
+      "q": "How many podcasters use AI?",
+      "a": "In RSS.com's Podcaster Insights Survey of 195 podcasters in Q2 2026, 28% said they use AI regularly and another 28% said they are experimenting with it. The most common uses were transcripts (35%), show notes and descriptions (33%) and research and brainstorming (32%). The Podcast Host found 42% of 600+ podcasters using AI in a survey last updated in August 2023."
+    },
+    {
+      "q": "Do listeners mind AI voices in podcasts?",
+      "a": "Many say they do. In Sounds Profitable's Podcast Landscape 2025, 47% of US adults who have consumed a podcast said they would be less likely to keep listening to a favorite show that featured AI-generated voices in the content or the advertising, including 28% much less likely. 21% said more likely."
+    },
+    {
+      "q": "Can AI-made podcast clips be monetized on YouTube?",
+      "a": "Clips of your own show can be, if the channel adds original value. YouTube's monetization policies name AI-generated content made with generic or unoriginal templates as a risk, and the reused content rule covers material repurposed without significant original commentary or changes. A stream of near-identical AI-cut clips is where channels run into trouble."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Podcasts for Creators: Apple Podcasts Content Requirements",
+      "url": "https://podcasters.apple.com/support/891-content-and-subscription-guidelines",
+      "note": "Rule 1.11 Artificial Intelligence (AI) Generated Content and rule 1.12 Misleading Use of AI. No date on the page; footer 2026. Read on 3 December 2026"
+    },
+    {
+      "label": "Apple Podcasts for Creators: Transcripts on Apple Podcasts",
+      "url": "https://podcasters.apple.com/support/5316-transcripts-on-apple-podcasts",
+      "note": "Automatic transcripts after publishing, RSS transcript tag, quality standards, cross-talk and loud music, dynamically inserted audio. No date on the page. Read on 3 December 2026"
+    },
+    {
+      "label": "YouTube Help: Disclosing use of altered or synthetic content",
+      "url": "https://support.google.com/youtube/answer/14328491",
+      "note": "When realistic AI content needs a label, and the list of uses that do not, including production assistance, caption creation, voice or audio repair, idea generation and cloning one's own voice for voice-overs or dubs. No date on the page. Read on 3 December 2026"
+    },
+    {
+      "label": "YouTube Help: YouTube channel monetization policies",
+      "url": "https://support.google.com/youtube/answer/1311392",
+      "note": "Notice dated 15 July 2025 renaming repetitious content to inauthentic content; Generic or Repetitive Content section on AI-generated template content; Reused content section. Read on 3 December 2026"
+    },
+    {
+      "label": "Acast: Use of AI in podcasting",
+      "url": "https://learn.acast.com/en/articles/9528133-use-of-ai-in-podcasting",
+      "note": "Material portion and realistic content disclosure rules, exempt examples (captions, silence reduction, audio enhancement), ban on misleading use. Dated 3 June 2026. Read on 3 December 2026"
+    },
+    {
+      "label": "Spotify: Platform Rules",
+      "url": "https://www.spotify.com/us/safetyandprivacy/platform-rules/",
+      "note": "Impersonation and manipulated or synthetic media presented as true. No AI label rule. No date on the page. Read on 3 December 2026"
+    },
+    {
+      "label": "Spotify Newsroom: Building a More Trusted Podcast Experience for Creators and Listeners",
+      "url": "https://newsroom.spotify.com/2026-05-19/podcast-verification-trust-creators-listeners/",
+      "note": "Removal of shows that impersonate a creator or host's likeness, including through AI voice cloning; Verified by Spotify criteria. Published 19 May 2026. Read on 3 December 2026"
+    },
+    {
+      "label": "EU AI Act, Article 50: Transparency obligations (AI Act Explorer)",
+      "url": "https://artificialintelligenceact.eu/article/50/",
+      "note": "Paragraph 4 on deep fakes and the creative-work limit; applies from 2 August 2026. Read on 3 December 2026"
+    },
+    {
+      "label": "RSS.com: Podcaster Insights Survey",
+      "url": "https://rss.com/blog/?p=23559",
+      "note": "195 respondents in Q2 2026; 28% use AI regularly, 28% experimenting; uses: transcripts 35%, show notes or descriptions 33%, research or brainstorming 32%, art 24%, editing or production 22%, social clips or repurposing 21%. The base for the AI questions is not stated. Page dated 12 November 2026. Read on 3 December 2026"
+    },
+    {
+      "label": "The Podcast Host: Podcasters using AI survey",
+      "url": "https://www.thepodcasthost.com/business-of-podcasting/podcasters-using-ai/",
+      "note": "600+ podcasters; 42% use AI; among AI users: topic ideas 49%, script drafts 43%, research 42%, show notes 30%. Last updated 2 August 2023. Read on 3 December 2026"
+    },
+    {
+      "label": "The Podcast Host: 7 of the Best ChatGPT Prompts for Podcasters",
+      "url": "https://www.thepodcasthost.com/planning/chatgpt-prompts-podcasters/",
+      "note": "\"The bot sometimes hallucinates and cites sources that don't exist\". Last updated 31 January 2024. Read on 3 December 2026"
+    },
+    {
+      "label": "Choppity Help Center: Why did the AI miss a moment I expected?",
+      "url": "https://choppity.featurebase.app/help/articles/3181556-why-did-the-ai-miss-a-moment-i-expected-to",
+      "note": "\"AI clip picking is smart, but it is not mind-reading.\" No date on the page. Read on 3 December 2026"
+    },
+    {
+      "label": "Sounds Profitable (Tom Webster): How Do Humans Feel About AI Voices In Podcasting?",
+      "url": "https://soundsprofitable.com/article/how-do-humans-feel-about-ai-voices-in-podcasting/",
+      "note": "Podcast Landscape 2025: 47% less likely (28% much less likely), 21% more likely to keep listening to a favorite show with AI voices. Published 24 September 2025. Read on 3 December 2026"
+    },
+    {
+      "label": "Podnews: More new AI-generated podcasts than human ones",
+      "url": "https://podnews.net/update/ai-slop-overtakes-humans",
+      "note": "One 24-hour window of the Podcast Index New Feeds Report: 45.7% potentially produced by AI, 44.6% likely legitimate. Published 15 April 2026. Read on 3 December 2026"
+    },
+    {
+      "label": "Radio Ink: Edison's Evolving Ear finds limits to AI acceptance in audio",
+      "url": "https://radioink.com/?p=100016",
+      "note": "About a quarter of first-year listeners and one in five long-term listeners say they have tried a podcast narrated by an AI voice; no sample given. Published 28 January 2026. Read on 3 December 2026"
+    },
+    {
+      "label": "ElevenLabs: Podcasts use case page",
+      "url": "https://elevenlabs.io/use-cases/podcasts",
+      "note": "Professional Voice Cloning, AI dubbing in 29 languages, text to speech in 32 languages. Read on 3 December 2026"
+    },
+    {
+      "label": "Descript Help: Understanding your legacy and sunset plan",
+      "url": "https://help.descript.com/hc/en-us/articles/40471885821325-Questions-and-concerns-we-ve-heard-from-the-customer-community",
+      "note": "AI credits draw down when AI-powered features are used; transcription time no longer tracked or debited; plan migration from 17 November 2025. Read on 3 December 2026"
+    }
+  ],
+  "neuron": {
+    "query": "1552545063018c22",
+    "keyword": "ai for podcasters",
+    "score": 73,
+    "bestCompetitor": "Podigee 67",
+    "scoredAt": "2026-12-03"
+  }
+}

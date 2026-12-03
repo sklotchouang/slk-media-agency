@@ -1,0 +1,114 @@
+<p>Search "AI for podcasters" and most of what comes back is selling something: a tool that turns a PDF into an AI podcast, or a podcast editor with AI features. This guide is for hosts who record their own show and want AI to take work off their plate without hurting the show. It covers what AI does well for a podcaster in 2026, where it breaks, and what Apple Podcasts, YouTube, Spotify, Acast and the EU AI Act say about it. We read every platform page on 3 December 2026 and quote them directly. Each section links to a longer guide on this blog for the details.</p>
+
+<h2 id="what-can-ai-do">What can AI do for podcasters in 2026?</h2>
+<p>AI is good at work that starts from your transcript: transcription, show notes, titles, chapter markers and a first list of clip moments. It is also good at audio cleanup, such as cutting silence and repairing noise. It is weakest where judgement matters: picking which moment a stranger will watch, and saying anything true that was not in the episode. A synthetic voice is the one use that changes what listeners hear, and it is the one most platform rules are written about.</p>
+<figure>
+<a href="/blog/ai-for-podcasters/task-map.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-for-podcasters/task-map.webp" alt="AI for podcasters job by job. Transcripts: use, but fix names. Show notes and titles: use, check every claim. Ideas and research: draft only, feed it real listener questions. Clip picking: draft only, watch every pick. Audio cleanup: use, no label needed on YouTube or Acast. AI voice or AI host: label it, Apple requires a disclosure" width="1600" height="980" loading="lazy"></a>
+<figcaption>Six podcast jobs, what AI tools do well at each, what breaks, and the check that catches it.</figcaption>
+</figure>
+<p>Here is the same map with tools named, the rule that applies and where to read more. Tool names are examples, not recommendations.</p>
+<div class="bl-table">
+<table>
+<thead><tr><th>Job</th><th>Example AI tools</th><th>What goes wrong</th><th>Platform rule</th><th>Read next</th></tr></thead>
+<tbody>
+<tr><td>Transcription</td><td>Apple Podcasts auto transcripts, Descript</td><td>Cross-talk and loud music are harder to transcribe (Apple); names come out wrong</td><td>None. Apple makes one, and you can supply your own</td><td>This guide, below</td></tr>
+<tr><td>Show notes, titles, scripts</td><td>ChatGPT, Claude</td><td>Details nobody said; text that fits any show</td><td>No label on YouTube's exempt list (outline, script, title)</td><td><a href="/blog/chatgpt-prompts-for-podcasters">12 prompts for podcasters</a></td></tr>
+<tr><td>Clip picking</td><td>Riverside Magic Clips, Opus Clip, Choppity</td><td>Stories that need setup lose to weaker stand-alone lines</td><td>YouTube's reused and inauthentic content rules decide money</td><td><a href="/blog/why-ai-clipping-tools-pick-the-wrong-moments">Why AI clipping tools pick the wrong moments</a></td></tr>
+<tr><td>Audio cleanup</td><td>Adobe Podcast Enhance Speech, Auphonic, Descript</td><td>Rarely a rule issue; listen to the result</td><td>Exempt on YouTube and Acast</td><td>This guide, below</td></tr>
+<tr><td>AI voice, dubbing, voice cloning</td><td>ElevenLabs</td><td>Listeners react; cloning someone else is impersonation</td><td>Apple 1.11 disclosure; Spotify removes impersonation; EU Art. 50 for deep fakes</td><td><a href="/blog/podcast-ai-disclosure">AI disclosure rules for podcasts</a></td></tr>
+<tr><td>Full AI-generated shows</td><td>NotebookLM, Wondercraft</td><td>A crowded feed; listeners check if a show is real</td><td>Apple 1.11 for every episode and the show</td><td>This guide, below</td></tr>
+</tbody>
+</table>
+</div>
+<p class="bl-note">Table built from the platform and vendor pages listed under Sources, read 3 December 2026.</p>
+
+<h2 id="how-many-use-ai">How many podcasters use AI tools?</h2>
+<p>About half, if you trust the newest survey. RSS.com's Podcaster Insights Survey, dated 12 November 2026 on the page, asked 195 podcasters in the second quarter of 2026. It found that "28% of respondents said they use AI regularly, and another 28% said they are experimenting with AI." Transcripts led the list of uses at 35%, then show notes and descriptions at 33%, then research and brainstorming at 32%. Social clips and repurposing came last of the six, at 21%.</p>
+<figure>
+<a href="/blog/ai-for-podcasters/adoption.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-for-podcasters/adoption.webp" alt="What podcasters use AI for, from the RSS.com Podcaster Insights Survey of Q2 2026: transcripts 35%, show notes and descriptions 33%, research and brainstorming 32%, cover or episode art 24%, editing and production 22%, social clips and repurposing 21%. 56% use or are trying AI. The Podcast Host's 2023 survey of 600+ podcasters found 42% using AI" width="1600" height="860" loading="lazy"></a>
+<figcaption>Two surveys of podcasters, three years apart, with different samples. Neither is a random sample.</figcaption>
+</figure>
+<p>An older survey by The Podcast Host, last updated 2 August 2023, asked more than 600 podcasters. 42% said they use AI to make their podcast. Of those, 49% used it for topic ideas, 43% for script drafts and 30% for show notes. Those shares are of the AI users only, not of all 600. The two surveys asked different people different questions, so the gap between 42% and 56% is a hint, not a measured trend.</p>
+
+<h2 id="where-ai-breaks">Where does AI break in a podcast workflow?</h2>
+<p>In four places, and each one has a fix.</p>
+<h3 id="transcripts">Transcripts carry errors into everything else</h3>
+<p>Apple says it "automatically generates transcripts after a new episode is published." Its own page lists the limits: episodes with cross-talk or loud music may be harder to transcribe, and "files that do not meet standards will not be displayed." You can supply your own transcript through the RSS transcript tag, or download Apple's, edit it and link the new file in your feed. If you use dynamic ad insertion, Apple "will not display the segments of the audio that have changed since the original transcription."</p>
+<figure>
+<a href="/blog/ai-for-podcasters/apple-transcripts.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-for-podcasters/apple-transcripts.webp" alt="Screenshot of the Apple Podcasts for Creators page Transcripts on Apple Podcasts, at the passage on automatically generated transcripts" width="800" height="500" loading="lazy"></a>
+<figcaption>Apple's transcripts page for creators. Captured 3 December 2026.</figcaption>
+</figure>
+<p>Fix the transcript first. Every AI draft after it, from show notes to clip picks, copies its mistakes. A guest's name spelled wrong in the transcript turns up spelled wrong in the title, the notes and the captions.</p>
+<h3 id="made-up-details">Text tools add things nobody said</h3>
+<p>The Podcast Host's prompt guide warns that ChatGPT "sometimes hallucinates and cites sources that don't exist." For a podcaster the risk is a show note that credits the guest with a number they never gave. The fix is to give the AI only your transcript and your links, and to check every name, number and quote against the transcript before you publish. Our <a href="/blog/chatgpt-prompts-for-podcasters">prompt guide for podcasters</a> builds that check into each prompt.</p>
+<h3 id="clip-picks">Clip tools pick the wrong moments</h3>
+<p>Choppity, a clip tool, says it plainly on its own help page: "AI clip picking is smart, but it is not mind-reading." It adds that "a moment you love might rank lower if it lacks a clean hook, context, or energy." In practice, a strong story that needs ten seconds of setup can lose to a weaker line that stands alone. Treat the AI's picks as a shortlist and watch each one. We list the seven common faults and the fix for each in <a href="/blog/why-ai-clipping-tools-pick-the-wrong-moments">Why AI clipping tools pick the wrong moments</a>.</p>
+<h3 id="ai-voices">AI voices cost listener trust</h3>
+<p>Sounds Profitable's Podcast Landscape 2025 asked US adults who have ever consumed a podcast how they would react if a favorite show featured AI-generated voices in the content or the advertising. 47% said they would be less likely to keep listening, including 28% who said much less likely. 21% said more likely. That is a stated reaction, not measured behaviour, but it is a large group to risk.</p>
+
+<h2 id="platform-rules">Which AI uses need a disclosure on each platform?</h2>
+<p>The rule of thumb across the pages we read: AI that helps you write or clean up needs no label, AI audio or video your audience hears or sees does, and AI used to mislead is banned.</p>
+<figure>
+<a href="/blog/ai-for-podcasters/rule-triggers.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-for-podcasters/rule-triggers.webp" alt="Three groups of AI uses. No label: outline, script, title, captions, silence cuts, audio repair and ideas, on YouTube's and Acast's exempt lists. Label needed: synthetic voice or AI host under Apple rule 1.11, a material portion made by AI on Acast, realistic scenes on YouTube, deep fakes under EU AI Act Article 50. Banned or removed: fake news or altered clips, cloning another host's voice without permission on Spotify, and mass-made template content on YouTube" width="1600" height="900" loading="lazy"></a>
+<figcaption>Which of your AI uses trigger a rule, from the Apple, YouTube, Acast, Spotify and EU pages read 3 December 2026. Not legal advice.</figcaption>
+</figure>
+<p>Apple has the widest rule. Section 1.11 of its Content Requirements says creators "using AI to generate audio or video content", including synthetic voices, AI-generated hosts and AI replicas of real people, "must prominently disclose this to audiences in the content and metadata for each episode and show." Section 1.12 bans using AI "to mislead or deceptively portray real-life events."</p>
+<figure>
+<a href="/blog/ai-for-podcasters/apple-ai-rule.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-for-podcasters/apple-ai-rule.webp" alt="Screenshot of the Apple Podcasts Content Requirements page at section 1.11, Artificial Intelligence (AI) Generated Content" width="800" height="500" loading="lazy"></a>
+<figcaption>Apple's rule 1.11 on AI-generated content. Captured 3 December 2026.</figcaption>
+</figure>
+<p>YouTube asks for a label when content looks real, such as making "a real person appear to say or do something they didn't do." Its list of uses that need no label includes "production assistance, like using generative AI tools to create or improve a video outline, script, thumbnail, title, or infographic," caption creation, voice or audio repair, and idea generation.</p>
+<figure>
+<a href="/blog/ai-for-podcasters/youtube-ai-exempt-list.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-for-podcasters/youtube-ai-exempt-list.webp" alt="Screenshot of the YouTube Help page on disclosing altered or synthetic content, at the list of uses creators do not have to disclose, including caption creation" width="800" height="500" loading="lazy"></a>
+<figcaption>YouTube's list of AI uses that need no label. Captured 3 December 2026.</figcaption>
+</figure>
+<p>Here is a point the rule pages do not settle between them. YouTube's exempt list also includes "cloning one's own voice to create voice overs or dubs." Apple's rule 1.11 names synthetic voices and states no exception for your own, so we read it as covering a clone of your own voice too. On that reading, a host who dubs an episode with their own cloned voice needs no label on YouTube but does need one on Apple Podcasts. If the same audio goes to both, label it.</p>
+<p>Acast, in a page dated 3 June 2026, asks creators to disclose in the file and metadata when AI generates "a material portion" of a podcast. It exempts AI captions and "production or editing assistance provided by AI, such as reducing silence or enhancing audio quality." Spotify's Platform Rules have no AI label rule. They ban impersonation and synthetic media "purported to be true." The full side-by-side table, with what each platform exempts, is in our guide <a href="/blog/podcast-ai-disclosure">Do you need to disclose AI in your podcast?</a></p>
+
+<h2 id="youtube-money">Can AI-made podcast clips earn money on YouTube?</h2>
+<p>Yes, if the channel adds something of its own. YouTube's channel monetization policies carry a notice dated 15 July 2025: a "minor update" that renamed the "repetitious content" policy to "inauthentic content." The current page lists "AI-generated content made with generic or unoriginal templates" under generic or repetitive content. Its reused content section covers channels that repurpose material "without adding significant original commentary, substantive modifications, or educational or entertainment value."</p>
+<figure>
+<a href="/blog/ai-for-podcasters/youtube-reused-content.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-for-podcasters/youtube-reused-content.webp" alt="Screenshot of the YouTube channel monetization policies page at the Reused content section" width="800" height="500" loading="lazy"></a>
+<figcaption>YouTube's reused content rule. Captured 3 December 2026.</figcaption>
+</figure>
+<p>Clips of your own show are your own content. The risk grows when a channel posts a stream of near-identical AI-cut clips with the same template and nothing added. We walk through each case in <a href="/blog/does-youtube-monetize-podcast-clips">Does YouTube monetize podcast clips?</a></p>
+
+<h2 id="voice-cloning">Can you use an AI voice or a voice clone on your podcast?</h2>
+<p>You can use your own, with a label on Apple. You cannot use someone else's without permission. On 19 May 2026 Spotify said it "will remove podcast shows and content that impersonate another creator or host's likeness without permission," and named "AI voice cloning" as one method.</p>
+<figure>
+<a href="/blog/ai-for-podcasters/spotify-impersonation.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-for-podcasters/spotify-impersonation.webp" alt="Screenshot of the Spotify Newsroom post of 19 May 2026 on podcast verification, at the passage on removing shows that impersonate a creator, including through AI voice cloning" width="800" height="500" loading="lazy"></a>
+<figcaption>Spotify's May 2026 announcement on AI impersonation. Captured 3 December 2026.</figcaption>
+</figure>
+<p>The tools are easy to reach. ElevenLabs' podcast page offers Professional Voice Cloning, AI dubbing in 29 languages and text to speech in 32. Permission is on you: get written permission before you clone or dub any voice that is not yours.</p>
+<p>In the EU, Article 50 of the AI Act applies from 2 August 2026. Paragraph 4 says deployers of an AI system that makes audio or video "constituting a deep fake" must "disclose that the content has been artificially generated or manipulated." A cloned voice of a real person fits that closely. Whether an invented AI host voice counts is not settled in the sources we read. This is not legal advice.</p>
+
+<h2 id="ai-generated-podcasts">What do AI podcast generators mean for human hosts?</h2>
+<p>More competition in new feeds, and a reason to show listeners you are real. Podnews reported on 15 April 2026 that, in one 24-hour window of the Podcast Index New Feeds Report, 45.7% of new shows were "potentially produced by AI" and 44.6% were "likely legitimate." That is one window, not a yearly figure. Radio Ink, reporting on Edison Research's Evolving Ear on 28 January 2026, wrote that "roughly one quarter of first-year listeners and one in five long-term listeners say they have tried a podcast narrated by an AI voice." The article does not give the sample.</p>
+<p>Spotify's answer is a badge. Verified by Spotify for podcasts looks at "sustained listener activity," "good standing with Spotify's platform policies" and "verified audience authenticity." A host-led show with a real audience is the kind of show those criteria describe.</p>
+
+<h2 id="which-ai-tools">Which AI tools for podcasters should you try first?</h2>
+<p>Pick by job, not by tool list. Most AI tools for podcasters fall into four groups, and each group solves a different part of the podcast workflow.</p>
+<ol>
+<li><strong>Transcription.</strong> Your podcast host or editor may already make a transcript. Apple Podcasts generates transcripts automatically after an episode is published. A transcript also helps accessibility, because listeners can read along or search an episode.</li>
+<li><strong>AI audio editing and audio cleanup.</strong> This group covers post-production work such as noise reduction, filler word removal, silence cuts and levelling. Descript, Adobe Podcast and Auphonic are examples of tools in it. YouTube lists voice or audio repair as needing no label, and Acast does the same for reducing silence or enhancing audio quality.</li>
+<li><strong>Writing tools.</strong> ChatGPT or Claude for show notes, titles, a newsletter and social posts for repurposing, drafted from your transcript.</li>
+<li><strong>AI voice tools.</strong> Text to speech, voice-over and dubbing into multiple languages. These change what the audience hears, so they carry the label rules above.</li>
+</ol>
+<p>Start with the job that takes you the most hours each week, and time it for one episode before and after. An AI podcast generator, the tool that will create a podcast from a PDF or web pages, is a different product for a different goal. It does not help a host who records their own conversations.</p>
+
+<h2 id="where-to-start">Where should a podcaster start with AI?</h2>
+<p>Start with the transcript and end with a person. Run these five steps on every episode.</p>
+<figure>
+<a href="/blog/ai-for-podcasters/human-check.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-for-podcasters/human-check.webp" alt="Five steps: fix the transcript, draft titles, notes, chapters and a clip shortlist from it, check every claim against the transcript, watch each clip pick, and check whether a disclosure label is needed" width="1600" height="760" loading="lazy"></a>
+<figcaption>AI drafts, a person signs off. The order matters: transcript errors spread to every later step.</figcaption>
+</figure>
+<ol>
+<li><strong>Fix the transcript.</strong> Correct guest names, company names and jargon. Upload your own file if your host supports the RSS transcript tag.</li>
+<li><strong>Draft from it.</strong> Ask ChatGPT or Claude for titles, show notes, chapters and a clip shortlist, using only the transcript and the links you paste.</li>
+<li><strong>Check every claim.</strong> Each name, number and quote should trace to a line in the transcript. Cut anything that does not.</li>
+<li><strong>Watch the clips.</strong> A transcript cannot show a laugh, a pause or a face. Watch each pick before you cut it.</li>
+<li><strong>Check the label.</strong> If AI made audio or video your audience will hear or see, add the disclosure Apple and Acast ask for, and set YouTube's label when it looks real.</li>
+</ol>
+<p>Watch the cost too. Descript's help page on its plans says AI credits "draw down whenever you use AI-powered features", while transcription time is no longer tracked or debited. Credit-based plans make heavy AI use a monthly cost, so check your plan before you build a weekly habit on one feature.</p>
+<p>If you want to know whether AI time is going to the right part of the show at all, run our <a href="/blog/podcast-growth-audit">podcast growth audit</a> first. It points to the one area holding growth back, which is often not the one AI tools are sold for.</p>
+<p class="bl-note">Written by SLK Media Agency. Quotes from Apple, YouTube, Spotify, Acast, the EU AI Act, RSS.com, The Podcast Host, Sounds Profitable, Podnews, Radio Ink, Choppity, ElevenLabs and Descript are from their own pages as read on 3 December 2026. Platforms change these pages without notice. Not legal advice.</p>
