@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "published",
   "title": "ChatGPT and Claude Prompts for Podcasters: 12 Copy-and-Paste Prompts for Titles, Show Notes and Clips",
   "shortTitle": "ChatGPT and Claude prompts for podcasters",
   "seoTitle": "ChatGPT and Claude Prompts for Podcasters (12 Prompts, 2026)",
@@ -7,8 +7,8 @@
   "dek": "Two of the three podcast prompt lists we read were last updated in early 2024. These are built from what OpenAI, Anthropic, Apple and YouTube publish today.",
   "topic": "ai",
   "author": "natalie-nicholas",
-  "publishedAt": "2026-12-01",
-  "updatedAt": "2026-12-01",
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
   "image": {
     "src": "/blog/chatgpt-prompts-for-podcasters/header.webp",
     "card": "/blog/chatgpt-prompts-for-podcasters/card.webp",
