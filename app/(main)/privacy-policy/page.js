@@ -85,6 +85,7 @@ export default function PrivacyPolicyPage() {
             <div className="policy-section">
               <h2>3. Cookies and Tracking Technologies</h2>
               <p>We use cookies and similar technologies to track activity on our site and store certain information. Cookies are small data files stored on your device that may include an anonymous unique identifier.</p>
+              <p>With your consent (the Accept button in the cookie banner), we use Google Analytics to count visits and see which pages are read. It sets cookies and sends usage data to Google. If you click Reject, Google Analytics does not load. To change your choice, clear this site's data in your browser and the banner will ask again.</p>
               <p>You can configure your browser to refuse cookies or alert you when cookies are being sent. Disabling cookies may affect the functionality of our Service.</p>
             </div>
 

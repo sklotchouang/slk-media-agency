@@ -1,5 +1,6 @@
 import SiteBehaviors from '../../components/SiteBehaviors';
 import MotionLayer from '../../components/MotionLayer';
+import CookieConsent from '../../components/CookieConsent';
 import cssAssets from '../../components/cssAssets.json';
 import { fontClassNames } from '../../components/fonts';
 
@@ -43,6 +44,7 @@ export default function MainLayout({ children }) {
         {children}
         <SiteBehaviors />
         <MotionLayer />
+        <CookieConsent />
         {/* re:tune chat widget. See OVERVIEW.md section 12 before changing this line.
             Plain async tag on purpose, not next/script: re:tune reads its own chat id
             from document.currentScript.src, which is null when a script is injected

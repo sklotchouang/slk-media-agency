@@ -710,6 +710,10 @@ One cosmetic leftover: a dead document called `05 Next steps, links and contact.
 
 ---
 
+## 12a. Visitor analytics and the cookie banner (added 3 December 2026)
+
+`components/CookieConsent.js` is rendered in both layouts. It shows a cookie banner (Accept / Reject) and loads Google Analytics 4 ONLY after Accept; the choice is kept in localStorage (`slk-cookie-choice`) for 180 days. `GA_ID` at the top of the file is the GA4 measurement id; while it is empty the banner does not show and nothing loads. Page changes inside the site are counted by GA4's enhanced measurement (history events), so the component sends no manual page_view. The privacy policy (section 3) names Google Analytics. The numbers are read back on Samuel's PC by `D:\CLAUDE CODE\website-analytics` (the Website station in the command centre), together with Google Search Console.
+
 ## 13. Maintaining this document (standing rule)
 
 This file is the handoff contract. It must stay accurate so a junior developer can pick up the project without asking questions.
