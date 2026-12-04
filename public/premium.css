@@ -3946,6 +3946,16 @@ html[data-motion="on"] .price-anchor-go .pt-price-now {
 .home-v3 .hp-calc input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 .home-v3 .hp-calc-out { margin: 0; font-size: 1rem; color: #f5f6f8; font-variant-numeric: tabular-nums; }
 .home-v3 .hp-calc-out strong { color: #7cc6f5; font-size: 1.4rem; }
+.home-v3 .hp-calc-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+.home-v3 .hp-calc-pair .hp-calc { align-content: start; }
+.home-v3 .hp-calc .hp-note { margin: 0; }
+.home-v3 .hp-calc-cta { padding: 9px 18px; font-size: 0.9rem; }
+@media (max-width: 860px) { .home-v3 .hp-calc-pair { grid-template-columns: minmax(0, 1fr); } }
+/* Sticky bar: quiet pricing link beside the call button */
+.sticky-cta-actions { display: flex; align-items: center; gap: 16px; flex-shrink: 0; }
+.sticky-plans-link { color: #e6e8ec; font-size: 0.9rem; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.sticky-plans-link:hover { color: #7cc6f5; }
+@media (max-width: 480px) { .sticky-cta-actions { gap: 12px; margin-right: 56px; } } /* clear the chat bubble */
 
 /* How it works */
 .home-v3 .hp-how-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: 40px; align-items: start; }

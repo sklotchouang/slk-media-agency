@@ -4,6 +4,7 @@ import { SOUND_BUTTON } from '../../components/soundButton';
 import HeroAtmosphere from '../../components/HeroAtmosphere';
 import ClipChecklist from '../../components/ClipChecklist';
 import ClipCostCalculator from '../../components/ClipCostCalculator';
+import ArchiveClipCalculator from '../../components/ArchiveClipCalculator';
 
 export const metadata = {
   title: 'Done-for-You Podcast Clips, Posted and Reported | SLK Media Agency',
@@ -108,6 +109,7 @@ export default function HomePage() {
           <ul className="nav-menu" id="primary-nav">
             <li><Link href="/portfolio">Portfolio</Link></li>
             <li><a href="#process">Process</a></li>
+            <li><Link href="/pricing">Pricing</Link></li>
             <li><a href="#testimonials">Testimonials</a></li>
             <li><a href="#faq">FAQ</a></li>
             <li><a href="/blog">Blog</a></li>
@@ -128,6 +130,7 @@ export default function HomePage() {
               <p className="hp-sub">We pick the moments that show what you know, edit them with captions and a custom thumbnail, post them on LinkedIn, YouTube, Instagram, TikTok and Facebook, and send you a report on how each one did. You record the show. We handle everything after.</p>
               <div className="hp-cta-row">
                 <a href={STRMEET} className="primary-cta hp-btn-shine" target="_blank" rel="noopener">Book a strategy call</a>
+                <Link href="/pricing" className="secondary-cta">See plans from $597</Link>
                 <Link href="/portfolio" className="secondary-cta">See clips we&apos;ve made</Link>
               </div>
               <div className="hp-chips">
@@ -168,7 +171,10 @@ export default function HomePage() {
             </div>
             <ClipChecklist />
           </div>
-          <ClipCostCalculator />
+          <div className="hp-calc-pair">
+            <ClipCostCalculator />
+            <ArchiveClipCalculator />
+          </div>
         </div>
       </section>
 
@@ -432,7 +438,7 @@ export default function HomePage() {
             <div className="hp-final-copy">
               <h2 className="hp-headline">You record once. <span className="hp-shine">We handle everything after.</span></h2>
               <p className="hp-sub">Book a strategy call with Samuel LK, our founder. He looks at your show, tells you which plan fits or whether a cheaper tool makes more sense for now, and answers every question. If we&apos;re not the right fit, he&apos;ll say so.</p>
-              <div className="hp-cta-row"><a href={STRMEET} className="primary-cta hp-btn-shine" target="_blank" rel="noopener">Book a strategy call</a></div>
+              <div className="hp-cta-row"><a href={STRMEET} className="primary-cta hp-btn-shine" target="_blank" rel="noopener">Book a strategy call</a><Link href="/pricing" className="secondary-cta">See plans from $597</Link></div>
             </div>
             <div className="hp-mini-wall">
               <Clip className="hp-mini" src="/portfolio/Clip-5.mp4" poster="/portfolio/thumbnails/home/Clip-5.webp" />
@@ -482,7 +488,10 @@ export default function HomePage() {
       <div className="sticky-cta">
         <div className="container">
           <p>Month to month. First clips 3 to 5 business days after onboarding.</p>
-          <a href={STRMEET} className="primary-cta" target="_blank" rel="noopener">Book a strategy call</a>
+          <div className="sticky-cta-actions">
+            <Link href="/pricing" className="sticky-plans-link">See plans</Link>
+            <a href={STRMEET} className="primary-cta" target="_blank" rel="noopener">Book a strategy call</a>
+          </div>
         </div>
       </div>
       <ClipSoundToggles />
