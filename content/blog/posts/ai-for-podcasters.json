@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "published",
   "title": "AI for Podcasters in 2026: What Works, What Breaks, and the Rules on Each Platform",
   "shortTitle": "AI for podcasters in 2026",
   "seoTitle": "AI for Podcasters 2026: Tools, Limits and Platform Rules",
@@ -7,8 +7,8 @@
   "dek": "Most pages on this search sell a tool. This one maps each podcast job to what AI does well, what it gets wrong, and the platform rule that applies, quoted from each platform's own page.",
   "topic": "ai",
   "author": "rachel-davis",
-  "publishedAt": "2026-12-03",
-  "updatedAt": "2026-12-03",
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
   "image": {
     "src": "/blog/ai-for-podcasters/header.webp",
     "card": "/blog/ai-for-podcasters/card.webp",
