@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://www.choppity.com/pricing",
+    "name": "choppity-pricing",
+    "width": 1280,
+    "height": 800,
+    "find": "AI video analysis"
+  },
+  {
+    "url": "https://www.opus.pro/pricing",
+    "name": "opusclip-pricing",
+    "width": 1280,
+    "height": 800,
+    "find": "Watermark-free video export"
+  },
+  {
+    "url": "https://www.peopleperhour.com/hire-freelancers/video/video-editing",
+    "name": "peopleperhour-video-editing",
+    "width": 1280,
+    "height": 800,
+    "find": "Hire a freelancer for Video Editing"
+  },
+  {
+    "url": "https://vidpros.com/clipping-agency/",
+    "name": "vidpros-clipping-agency",
+    "width": 1280,
+    "height": 800,
+    "find": "Short-form means up to 60 seconds"
+  },
+  {
+    "url": "https://www.trueframe.xyz/podcast-clipping-service",
+    "name": "trueframe-agency-pricing",
+    "width": 1280,
+    "height": 800,
+    "find": "There is no useful single average"
+  }
+]

@@ -1,0 +1,140 @@
+{
+  "status": "draft",
+  "title": "Podcast Clipping Service: Agency vs AI Tool vs Freelancer, With What Each Costs",
+  "shortTitle": "Podcast clipping service: agency vs AI tool vs freelancer",
+  "seoTitle": "Podcast Clipping Service: Agency vs AI Tool vs Freelancer",
+  "description": "Podcast clipping service prices compared: AI clip tools, freelancers and podcast clipping agencies, with what each costs and which jobs each leaves to you.",
+  "dek": "Page one of Google sells you a tool or an agency. This page puts all three routes side by side, with prices read on each vendor's own page and the hours nobody puts on the price tag.",
+  "topic": "clips",
+  "author": "natalie-nicholas",
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "image": {
+    "src": "/blog/podcast-clipping-service/header.webp",
+    "card": "/blog/podcast-clipping-service/card.webp",
+    "og": "/blog/podcast-clipping-service/og.jpg",
+    "alt": "A podcast host and a young video editor stand in a bright agency office and choose between rows of printed video stills pinned to a wall"
+  },
+  "art": {
+    "kicker": "Vendor pricing pages, read 4 Dec 2026",
+    "headline": "Podcast clipping service: what each route costs",
+    "accent": "what each route costs",
+    "cardTitle": "Three routes, three bills",
+    "rows": [
+      [
+        "AI tool",
+        "note",
+        "From $15 a month"
+      ],
+      [
+        "Freelancer",
+        "note",
+        "18 to 60 euros an hour"
+      ],
+      [
+        "Done for you",
+        "note",
+        "$597 to $990 a month"
+      ]
+    ]
+  },
+  "shortAnswer": {
+    "text": "On the providers' own pages on 4 December 2026, AI clip tools cost $15 to $35 a month, freelance video editors listed 18 to 60 euros an hour, per-clip services $8 to $15 a clip, and done-for-you plans $597 (SLK Media Agency's own) to $990 a month (Castos). The cheaper the route, the more of the work stays with you. Below is a dated price table, a chart of which of the seven clipping jobs each route leaves on your desk, and one editor's hour-by-hour log."
+  },
+  "toolkit": "clip-formula",
+  "toolkitPitch": "If this page points you to the AI tool route, the kit makes your review hours count: keep, fix or bin every clip your tool hands you, with fix cards for OpusClip, Descript, Riverside and Vizard and three printable worksheets.",
+  "faq": [
+    {
+      "q": "How much does a podcast clipping service cost?",
+      "a": "On the pages we read on 4 December 2026: AI clip tools ran from $15 a month (OpusClip Starter) to $35 a month (the higher of Descript Creator's two listed prices). Freelance video editors on the first page of PeoplePerHour listed 18 to 60 euros an hour, and the per-clip service EditBuddy lists $8 to $15 a clip. Done-for-you plans were $597 a month (SLK Media Agency, the agency behind this blog) and $990 a month (Castos's clip add-on)."
+    },
+    {
+      "q": "Is a podcast clipping service worth it?",
+      "a": "It depends on your hours. Add the fee to the hours a route leaves with you, times what an hour of your time is worth. If you have the hours and like editing, an AI tool is usually the cheapest route. If your hours are worth more than an agency fee, paying for the whole job is cheaper in total."
+    },
+    {
+      "q": "Is there a free podcast clipping service?",
+      "a": "AI tools have free plans with limits. OpusClip's free plan adds a watermark to its animated caption templates and keeps files for 3 days. Choppity's free plan gives 45 minutes of AI video analysis with no exports. Descript's free plan includes 60 minutes of media a month with limited clip tools."
+    },
+    {
+      "q": "What is the difference between a podcast clipping agency and an AI clip tool?",
+      "a": "An AI clip tool suggests moments and adds captions, and you check, fix and post each clip yourself. A podcast clipping agency takes over the editing and, depending on the plan, picking the moments, captions, thumbnails, posting and reporting. Some agency services also use AI, so ask who makes the final pick."
+    },
+    {
+      "q": "How many clips should you get from one podcast episode?",
+      "a": "The packages we read offer 4 clips per episode (Castos) and 5 clips per episode (SLK Media Agency). Trueframe's page says most episodes produce five to eight highlight clips. Whatever the number, ask how the moments are chosen."
+    },
+    {
+      "q": "Can you make clips from an audio-only podcast?",
+      "a": "Yes. Without video, a clip pairs the audio with captions over a still image or a moving waveform, often called an audiogram. Burn the captions in, so the clip still reads with the sound off."
+    },
+    {
+      "q": "Do podcast clipping services post the clips for you?",
+      "a": "Some do. Trueframe's page says one specialist provider's clip packages leave posting with the client. SLK Media Agency's plans include posting every clip on your platforms. OpusClip lists a social media scheduler on its Pro and Business plans, but you still set it up."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpusClip: Pricing",
+      "url": "https://www.opus.pro/pricing",
+      "note": "Free, Starter $15/mo, Pro $29/mo, Business custom; free plan caption templates with watermark, storage expires after 3 days; social media scheduler on Pro and Business. No yearly prices or credit counts shown. Read on 4 December 2026"
+    },
+    {
+      "label": "Descript: Pricing",
+      "url": "https://www.descript.com/pricing",
+      "note": "Hobbyist $16 and $24, Creator $24 and $35 per person a month; the page does not label which figure is annual, but says annual billing saves up to 35%. Free plan 60 minutes of media. Hobbyist 10 hours of media a month and Create Clips. Read on 4 December 2026"
+    },
+    {
+      "label": "Riverside: Pricing",
+      "url": "https://riverside.com/pricing",
+      "note": "Pro $29 a month billed monthly, $24 a month billed yearly ($288), with Magic clips and show notes. The page showed a notice that it may not be up to date. Read on 4 December 2026"
+    },
+    {
+      "label": "Choppity: Pricing",
+      "url": "https://www.choppity.com/pricing",
+      "note": "Free 45 minutes of AI video analysis, no exports; Starter $24 a month or $16.80 billed yearly, 3 hours of AI video analysis; Creator $32 a month, 5 hours. The FAQ gives different upload figures. Read on 4 December 2026"
+    },
+    {
+      "label": "PeoplePerHour: Hire a freelancer for Video Editing",
+      "url": "https://www.peopleperhour.com/hire-freelancers/video/video-editing",
+      "note": "First results page of 59: freelancer hourly rates from 18 to 60 euros. General video editing, not podcast clips only. Read on 4 December 2026"
+    },
+    {
+      "label": "EditBuddy: Best Podcast Clipping Service in 2026",
+      "url": "https://editbuddy.app/blog/best-podcast-clipping-service",
+      "note": "EditBuddy's own price: $15 per clip, $8 per clip for 10 or more; AI scores each segment, then a human editor reviews and finalizes; includes animated captions, 9:16 formatting, B-roll and music. Page dated May 2026. Read on 4 December 2026"
+    },
+    {
+      "label": "Vidpros: The Podcast Clipping Agency Playbook",
+      "url": "https://vidpros.com/clipping-agency/",
+      "note": "Written for podcast clip resale agency owners. Starter $1,000 a month for 20 to 40 short-form outputs; short-form means up to 60 seconds; posting and captions not listed. Page dated 28 November 2026. Read on 4 December 2026"
+    },
+    {
+      "label": "Castos: Short video clips service",
+      "url": "https://castos.com/services/short-clips/",
+      "note": "Castos Productions add-on titled AI-Powered Short Video Clips: $990 a month, 4 short video clips per episode, captioning, 3-day turnaround. The page does not say how many episodes the price covers or who picks the moments. Read on 4 December 2026"
+    },
+    {
+      "label": "Trueframe: Podcast Clipping Agency: Pricing & Examples",
+      "url": "https://www.trueframe.xyz/podcast-clipping-service",
+      "note": "\"There is no useful single average because buyers use the same label for different products.\" One specialist provider's clip packages \"leave posting with the client.\" Says most episodes produce five to eight highlight clips. No page date shown. Read on 4 December 2026"
+    },
+    {
+      "label": "SLK Media Agency: Pricing",
+      "url": "https://slkmediaagency.com/pricing",
+      "note": "1-Episode Plan $597 a month, for shows that release one episode a month: 5 clips, captions, hashtags and calls to action, a custom thumbnail per clip, every clip posted, monthly reporting, month to month, you own every clip. Read on 4 December 2026"
+    },
+    {
+      "label": "Wei Zhang on DEV Community: I Turned a 2-Hour Podcast into 20 Short Clips",
+      "url": "https://dev.to/weizhang_dev/i-turned-a-2-hour-podcast-into-20-short-clips-heres-the-full-workflow-and-where-ai-actually-156b",
+      "note": "One editor's account of one job: about 5.5 hours AI-assisted against about 14.5 hours fully manual, by step; 30 AI suggestions, about 20 fine; framing fixed on about 6 of 20 clips. Posted on 26 March (year not shown on the page). Read on 4 December 2026"
+    }
+  ],
+  "neuron": {
+    "query": "86f594c8821be385",
+    "keyword": "podcast clipping service",
+    "score": 82,
+    "bestCompetitor": "HeyGen (heygen.com/tool/ai-podcast-clip) 80",
+    "scoredAt": "2026-12-04"
+  }
+}
