@@ -191,7 +191,10 @@ export default async function BlogPost({ params }) {
                 <div className="bl-cta-title">Rather not check every clip yourself?</div>
                 <div className="bl-cta-sub">SLK Media Agency edits, captions and posts your clips by hand, every week.</div>
               </div>
-              <a href="https://link.slkmediaagency.com/strmeet" className="bl-btn" target="_blank" rel="noopener">Book Strategy Call</a>
+              <div className="bl-kit-ctas">
+                <a href="https://link.slkmediaagency.com/strmeet" className="bl-btn" target="_blank" rel="noopener">Book Strategy Call</a>
+                <Link href="/pricing" className="bl-textlink">See plans and pricing</Link>
+              </div>
             </div>
 
             {post.faq?.length ? (
@@ -259,7 +262,10 @@ export default async function BlogPost({ params }) {
                 <h2>Want us to make the clips for you?</h2>
                 <p>Book a call and we will show you what your episodes could look like as clips.</p>
               </div>
-              <a href="https://link.slkmediaagency.com/strmeet" className="bl-btn" target="_blank" rel="noopener">Book Strategy Call</a>
+              <div className="bl-kit-ctas">
+                <a href="https://link.slkmediaagency.com/strmeet" className="bl-btn" target="_blank" rel="noopener">Book Strategy Call</a>
+                <Link href="/pricing" className="bl-textlink">See plans and pricing</Link>
+              </div>
             </div>
           </div>
         </section>

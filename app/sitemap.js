@@ -6,6 +6,7 @@ import { getPosts, SITE } from '../lib/blog';
 const PAGES = [
   ['/', 'weekly', 1.0],
   ['/podcast-multiplier', 'monthly', 0.9],
+  ['/podcast-toolkits', 'monthly', 0.8],
   ['/pricing', 'monthly', 0.9],
   ['/portfolio', 'monthly', 0.8],
   ['/testimonials', 'monthly', 0.8],
