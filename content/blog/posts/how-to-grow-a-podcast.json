@@ -1,0 +1,146 @@
+{
+  "status": "draft",
+  "title": "How to Grow a Podcast in 2026: Find the Stage That Loses Listeners, Then Fix It",
+  "shortTitle": "How to grow a podcast in 2026",
+  "seoTitle": "How to Grow a Podcast in 2026: A Diagnostic Guide",
+  "description": "How to grow a podcast in 2026: find which of four stages loses listeners, using Apple, Spotify and YouTube's own numbers, then use the moves that fix that stage.",
+  "dek": "The top guides give you 10, 15 or 19 growth ideas. None of them tells you which one your show needs. This guide starts with the numbers each platform already gives you.",
+  "topic": "growth",
+  "author": "claire-peter",
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "image": {
+    "src": "/blog/how-to-grow-a-podcast/header.webp",
+    "card": "/blog/how-to-grow-a-podcast/card.webp",
+    "og": "/blog/how-to-grow-a-podcast/og.jpg",
+    "alt": "A podcast host in a coral shirt records a short video clip on a phone tripod in a sunny rooftop garden while her producer kneels beside her holding a reflector"
+  },
+  "art": {
+    "kicker": "Platform metrics, read 4 Dec 2026",
+    "headline": "How to grow a podcast in 2026",
+    "accent": "in 2026",
+    "cardTitle": "Where growth leaks",
+    "rows": [
+      [
+        "Found",
+        "note",
+        "Impressions"
+      ],
+      [
+        "Picked",
+        "note",
+        "Conversion rate"
+      ],
+      [
+        "Came back",
+        "note",
+        "Retention rate"
+      ]
+    ]
+  },
+  "shortAnswer": {
+    "text": "To grow a podcast, find the one stage where you lose the most people (getting found, getting picked, being played through, or coming back) and fix that stage before you add any new promotion. Below is a table that names the Apple, Spotify and YouTube number for each stage, a chart of growth moves sorted by stage, and a 30-day cycle to test one change at a time."
+  },
+  "toolkit": "podcast-growth-audit-workbook",
+  "toolkitPitch": "This guide shows you how to find the stage where your podcast loses people. The workbook turns that into a routine: 49 yes or no checks across 8 areas, a score for each area that names the one to fix first, a 30-day plan page and a day-30 re-score, so you can see whether the change worked.",
+  "faq": [
+    {
+      "q": "What is the best way to grow a podcast audience?",
+      "a": "There is no single best tactic for every show. First find the stage that loses the most people: being found, being picked, being played through, or coming back. Then use the moves for that stage. For the found stage, Spotify's own guide backs being heard on another podcast with a quote from Goalhanger's Tony Pastor."
+    },
+    {
+      "q": "How do I get more listeners on my podcast fast?",
+      "a": "Guest on podcasts your ideal listeners already hear, trade promos with a show of a similar size, and set your show up as a podcast on YouTube. Before you do, check that your cover, titles and first episode convert the people who see them, or the new traffic will not stay."
+    },
+    {
+      "q": "How long does it take to grow a podcast?",
+      "a": "No primary source gives a fixed timeline. Work in 30-day cycles: change one thing, wait 30 days, then read the same numbers again and look for direction. Shows with a sharp focus tend to grow more steadily, according to Spotify's creator guide."
+    },
+    {
+      "q": "Can you grow a podcast without social media?",
+      "a": "Yes. Guesting on other podcasts, cross-promotion with similar shows, an email list, episode pages for search and an Apple Podcasts feature request all work without a posting schedule. Social media is one channel, not the whole plan."
+    },
+    {
+      "q": "Which podcast numbers show whether my show is growing?",
+      "a": "On Spotify: Impressions, New audience, Conversion rate, Completion rate and Retention rate. On Apple: Engaged Listeners (at least 20 minutes or 40% of an episode) and Followers. On YouTube: audience retention, especially the first 30 seconds. On your host: first-week downloads per episode."
+    },
+    {
+      "q": "Should I focus on Apple Podcasts or Spotify?",
+      "a": "Both, plus YouTube if you record video. On Buzzsprout-hosted shows in November 2026, Apple Podcasts made up 34.5% of downloads and Spotify 28.1%. Your own split is in your host's analytics, so check it before you decide where to promote."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Spotify for Creators: Audience conversion metrics",
+      "url": "https://creators.spotify.com/resources/grow/audience-conversion-metrics",
+      "note": "Splits growth into reach, interest and consumption; example of \"a strong reach, but lower conversion from reach to interest\"; advises \"building in a quick hook\" early in each episode. Read on 4 December 2026"
+    },
+    {
+      "label": "Spotify for Creators: Analytics glossary",
+      "url": "https://support.spotify.com/us/creators/article/analytics-glossary/",
+      "note": "Definitions of Impressions, Conversion rate (\"The percentage of impressions that led to plays on Spotify.\"), New audience, Completion rate (95%, first 7 days), Retention rate and Plays (at least 30 seconds). Read on 4 December 2026"
+    },
+    {
+      "label": "Apple Podcasts for Creators: Listener analytics",
+      "url": "https://podcasters.apple.com/support/5392-listener-analytics",
+      "note": "Engaged Listeners: \"Total number of people who listened to or watched at least 20 minutes or 40% of an episode.\" Followers: \"The total number of people following your show.\" Read on 4 December 2026"
+    },
+    {
+      "label": "Spotify for Creators: How to grow your podcast audience",
+      "url": "https://creators.spotify.com/resources/grow-audience",
+      "note": "Quotes Tony Pastor (Goalhanger): \"The best way to discover a podcast is on another podcast\"; Lenny Rachitsky on email as \"possibly the most powerful owned channel out there\"; \"The most consistently growing shows tend to be the ones with the sharpest focus\"; clips \"must be 90 seconds or less\"; SEO and AEO advice. Read on 4 December 2026"
+    },
+    {
+      "label": "Spotify for Creators: Building your audience",
+      "url": "https://support.spotify.com/us/creators/article/building-your-audience/",
+      "note": "Sections \"Optimize your podcast\" and \"Share your podcast\": publish often, comments and polls, a best place to start and host recommendations, a chosen episode preview. Read on 4 December 2026"
+    },
+    {
+      "label": "Apple Podcasts for Creators: Optimize your request for promotion",
+      "url": "https://podcasters.apple.com/support/1993-optimize-your-request-for-promotion",
+      "note": "\"Your feed must be live on Apple Podcasts in order to submit a feature request.\" \"Requests must be submitted two weeks in advance of the desired featured date.\" A feature \"should not be your only plan.\" Read on 4 December 2026"
+    },
+    {
+      "label": "YouTube Help: Podcast discovery tips",
+      "url": "https://support.google.com/youtube/answer/12950577?hl=en",
+      "note": "\"Create a public podcast in Studio for each podcast show on your channel\"; avoid mixing clips, other shows or other channels' uploads; \"Use the same name of your podcast show as your podcast title\"; \"Add a detailed description to your podcast.\" Read on 4 December 2026"
+    },
+    {
+      "label": "YouTube Help: Measure key moments for audience retention",
+      "url": "https://support.google.com/youtube/answer/9314415?hl=en",
+      "note": "\"Intro tells you what percentage of your audience still watched your video after the first 30 seconds.\" \"Dips mean that viewers are abandoning or skipping at that specific part of your video.\" Read on 4 December 2026"
+    },
+    {
+      "label": "Edison Research: The Infinite Dial 2026 (press release on Podnews)",
+      "url": "https://podnews.net/press-release/infinite-dial-us-2026",
+      "note": "Release of 13 March 2026: 80% of Americans 12+ have ever listened to or watched a podcast, 58% in the last month, 45% in the last week, 57% have both listened to and watched. Read on 4 December 2026"
+    },
+    {
+      "label": "Edison Research: The Podcast Consumer 2026 (press release on Podnews)",
+      "url": "https://podnews.net/press-release/podcast-consumer-2026",
+      "note": "Release of 4 June 2026: \"82% of weekly podcast consumers actively watching video compared to 78% listening to audio only\" (Edison Podcast Metrics, Q3 2025). Read on 4 December 2026"
+    },
+    {
+      "label": "Buzzsprout: Podcast stats",
+      "url": "https://www.buzzsprout.com/stats",
+      "note": "November 2026 top apps: Apple Podcasts 34.5%, Spotify 28.1%, Web Browser 8.7%, Buzzsprout Embed Player 4.0%. Covers Buzzsprout-hosted shows only. Read on 4 December 2026"
+    },
+    {
+      "label": "Riverside: How to Grow Your Podcast Audience Organically",
+      "url": "https://riverside.com/blog/how-to-grow-your-podcast",
+      "note": "By Abel Grunfeld, last updated 18 April 2025. 10 steps plus 5 bonus techniques; links to no platform help page. Read on 4 December 2026"
+    },
+    {
+      "label": "Buzzsprout: Podcast Marketing: Unique Ideas for Growing Your Audience in 2026",
+      "url": "https://www.buzzsprout.com/blog/podcast-marketing",
+      "note": "By Megan Nelson, 11 January 2026. 19 ideas, including QR codes and a bingo card; no method to find which stage is weak. Read on 4 December 2026"
+    }
+  ],
+  "neuron": {
+    "query": "a568d75823a9d7e2",
+    "keyword": "how to grow a podcast",
+    "score": 83,
+    "bestCompetitor": "Spotify for Creators (creators.spotify.com/resources/grow-audience) 78",
+    "scoredAt": "2026-12-04"
+  }
+}

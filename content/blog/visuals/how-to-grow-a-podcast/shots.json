@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://creators.spotify.com/resources/grow/audience-conversion-metrics",
+    "name": "spotify-conversion-funnel",
+    "width": 1280,
+    "height": 800,
+    "find": "lower conversion from reach to interest"
+  },
+  {
+    "url": "https://podcasters.apple.com/support/1993-optimize-your-request-for-promotion",
+    "name": "apple-feature-request",
+    "width": 1280,
+    "height": 800,
+    "find": "two weeks in advance"
+  },
+  {
+    "url": "https://support.google.com/youtube/answer/12950577?hl=en",
+    "name": "youtube-discovery-tips",
+    "width": 1280,
+    "height": 800,
+    "find": "Use the same name of your podcast show"
+  },
+  {
+    "url": "https://support.spotify.com/us/creators/article/building-your-audience/",
+    "name": "spotify-building-audience",
+    "width": 1280,
+    "height": 800,
+    "find": "Optimize your podcast"
+  }
+]
