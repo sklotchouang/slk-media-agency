@@ -7,15 +7,15 @@ import ClipCostCalculator from '../../components/ClipCostCalculator';
 import ArchiveClipCalculator from '../../components/ArchiveClipCalculator';
 
 export const metadata = {
-  title: 'Done-for-You Podcast Clips, Posted and Reported | SLK Media Agency',
+  title: 'Done-for-You Podcast Clips and Posting | SLK Media Agency',
   description:
-    'Your episodes already hold a month of content. SLK Media Agency picks the best moments, edits them into short clips, posts them on LinkedIn, YouTube, Instagram, TikTok and Facebook, and reports on how each one did.',
+    'We pick the best moments from your podcast, edit them into clips, post them on LinkedIn, YouTube, Instagram, TikTok and Facebook, and report the results.',
   robots: { index: true, follow: true },
   alternates: { canonical: '/' },
   openGraph: {
     type: 'website',
     siteName: 'SLK Media Agency',
-    title: 'Done-for-You Podcast Clips, Posted and Reported | SLK Media Agency',
+    title: 'Done-for-You Podcast Clips and Posting | SLK Media Agency',
     description:
       'Your episodes already hold a month of content. We cut it, post it and report on it. You record the show. We handle everything after.',
     url: '/',
@@ -23,7 +23,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Done-for-You Podcast Clips, Posted and Reported | SLK Media Agency',
+    title: 'Done-for-You Podcast Clips and Posting | SLK Media Agency',
     description:
       'Your episodes already hold a month of content. We cut it, post it and report on it.',
     images: ['/og-image.jpg'],

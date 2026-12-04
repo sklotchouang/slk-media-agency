@@ -127,5 +127,5 @@ const data = {
 };
 
 export default function RwsGroupCaseStudy() {
-  return <CaseStudy data={data} />;
+  return <CaseStudy data={data} meta={metadata} />;
 }

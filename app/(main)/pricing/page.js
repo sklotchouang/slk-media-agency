@@ -42,7 +42,7 @@ const LIVE_NAMES = LIVE_PLANS.join(' and ');
 // trimmed. No guarantee anywhere (Samuel). Prices and checkouts unchanged.
 
 const DESCRIPTION =
-  'SLK Media Agency pricing, per episode: 1-Episode Plan at $597 a month (1 episode, 5 clips), 2-Episode Plan at $997 a month (2 episodes, 10 clips) or 4-Episode Plan at $1,597 a month (4 episodes, 20 clips). Every plan includes a thumbnail for every clip, captions, posting on every platform and a project manager. Add-ons and a plan calculator.';
+  'Podcast clip plans priced per episode, from $597 a month. Every plan: captioned clips with thumbnails, posting on every platform and a project manager.';
 
 const SHARE_DESCRIPTION =
   'Your podcast content team: we pick the moments, edit the clips, design the thumbnails, write the captions, post everywhere and report back. From $597 a month for 1 episode and 5 clips.';

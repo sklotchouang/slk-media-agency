@@ -127,5 +127,5 @@ const data = {
 };
 
 export default function AlpineInstituteCaseStudy() {
-  return <CaseStudy data={data} />;
+  return <CaseStudy data={data} meta={metadata} />;
 }

@@ -137,5 +137,5 @@ const data = {
 };
 
 export default function ConjureQueenCaseStudy() {
-  return <CaseStudy data={data} />;
+  return <CaseStudy data={data} meta={metadata} />;
 }

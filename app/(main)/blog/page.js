@@ -4,7 +4,7 @@ import BlogBrowser from '../../../components/BlogBrowser';
 import { getPosts, getAuthor, TOPICS, POSTS_PER_PAGE, SITE, formatDate, toolkitStats } from '../../../lib/blog';
 import './blog.css';
 
-const TITLE = 'Podcast Growth Blog: Clips, AI and Audience Guides | SLK Media Agency';
+const TITLE = 'Podcast Blog: Clips, AI and Growth | SLK Media Agency';
 const DESCRIPTION =
   'Practical guides for podcasters on clips, distribution, AI tools, guests and sponsors, from the team at SLK Media Agency that edits podcast clips every week.';
 

@@ -1,9 +1,10 @@
 import Link from 'next/link';
+import PageSchema, { collectionSchema } from '../../../components/PageSchema';
 
 export const metadata = {
-  title: 'Client Testimonials: What Our Happy Clients Said | SLK Media Agency',
+  title: 'Client Testimonials: Podcasters on SLK Media Agency',
   description:
-    "Hear directly from podcasters and brands (Conjure Queen, RWS Group, Corvette Today, Waste No Day and more) on working with SLK Media Agency's done-for-you content system.",
+    'Podcasters and brands such as Conjure Queen, RWS Group, Corvette Today and Waste No Day on working with SLK Media Agency, on video and in their own words.',
   robots: { index: true, follow: true },
   alternates: { canonical: '/testimonials' },
   openGraph: {
@@ -21,6 +22,7 @@ export const metadata = {
 export default function TestimonialsPage() {
   return (
     <>
+      <PageSchema data={collectionSchema(metadata)} />
       <a href="#main" className="skip-link">Skip to content</a>
       <link rel="preload" as="image" href="/video-testimonials/poster-shatavia.webp" fetchPriority="high" />
       <nav className="navbar">

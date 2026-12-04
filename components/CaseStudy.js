@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import ClipSoundToggles from './ClipSoundToggles';
 import { SOUND_BUTTON } from './soundButton';
+import PageSchema, { caseStudySchema } from './PageSchema';
 
 /**
  * Shared template for every client case study page. Each page under
@@ -8,9 +9,10 @@ import { SOUND_BUTTON } from './soundButton';
  * case studies stay perfectly uniform with the main site's design: same
  * navbar, same dark theme, same buttons, same footer.
  */
-export default function CaseStudy({ data }) {
+export default function CaseStudy({ data, meta }) {
   return (
     <>
+      {meta ? <PageSchema data={caseStudySchema(meta)} /> : null}
       <a href="#main" className="skip-link">Skip to content</a>
       {/* Navigation */}
       <nav className="navbar">

@@ -138,5 +138,5 @@ const data = {
 };
 
 export default function BrianBurtonCaseStudy() {
-  return <CaseStudy data={data} />;
+  return <CaseStudy data={data} meta={metadata} />;
 }

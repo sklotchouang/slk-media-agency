@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import PageSchema, { collectionSchema } from '../../../../components/PageSchema';
 
 export const metadata = {
   title: 'Client Success Stories | SLK Media Agency',
@@ -109,6 +110,7 @@ const whyCards = [
 export default function CaseStudiesPage() {
   return (
     <>
+      <PageSchema data={collectionSchema(metadata, caseStudies.map((c) => ({ name: `${c.show}: ${c.name}`, href: c.href })))} />
       <a href="#main" className="skip-link">Skip to content</a>
       {/* Navigation */}
       <nav className="navbar">
