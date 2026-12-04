@@ -40,7 +40,7 @@ function cardHtml() {
   }
   const rows = (c.rows || []).slice(0, 4).map(([i, l, v]) =>
     `<div class="r"><span class="i ${ICON[i] ? i : 'dot'}">${ICON[i] || ICON.dot}</span><span class="l">${esc(clean(l, 30))}</span><span class="v">${esc(clean(v, 24))}</span></div>`).join('');
-  const big = c.big ? `<div class="big">${esc(clean(c.big, 14))}</div><div class="sub">${esc(clean(c.sub, 44))}</div>` : '';
+  const big = c.big ? `<div class="big">${esc(clean(c.big, 14))}</div><div class="sub">${esc(clean(c.sub, 80))}</div>` : '';
   const bars = Array.isArray(c.bars) ? `<div class="bars">${c.bars.slice(0, 8).map((h, k, a) =>
     `<i style="height:${Math.max(6, Math.min(100, Number(h) || 0))}%;${k === a.length - 1 ? 'background:#4cb2f0' : ''}"></i>`).join('')}</div>` : '';
   return `<div class="card ${theme}"><div class="t">${esc(clean(c.label, 40))}</div>${big}${bars}${rows}</div>`;
