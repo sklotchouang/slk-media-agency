@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "name": "spotify-eligibility-to-apply",
+    "width": 1280,
+    "height": 800,
+    "find": "Eligibility to apply"
+  },
+  {
+    "url": "https://newsroom.spotify.com/2026-01-07/spotify-partner-program-updates/",
+    "name": "spotify-newsroom-thresholds",
+    "width": 1280,
+    "height": 800,
+    "find": "From 10,000 hours consumed"
+  },
+  {
+    "url": "https://support.spotify.com/us/creators/article/spp-monetization-policies/",
+    "name": "spotify-monetization-policies",
+    "width": 1280,
+    "height": 800,
+    "find": "disproportionate host-read ad"
+  },
+  {
+    "url": "https://support.spotify.com/us/creators/article/how-and-when-you-get-paid-with-spotify-payouts/",
+    "name": "spotify-payouts-schedule",
+    "width": 1280,
+    "height": 800,
+    "find": "last two working weeks"
+  },
+  {
+    "url": "https://newsroom.spotify.com/2026-09-17/partner-program-expansion-global/",
+    "name": "spotify-newsroom-expansion",
+    "width": 1280,
+    "height": 800,
+    "find": "35 new markets"
+  }
+]

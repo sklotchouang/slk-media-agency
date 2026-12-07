@@ -1,0 +1,158 @@
+{
+  "status": "draft",
+  "title": "Spotify Partner Program 2026: Requirements, Payouts and Who Qualifies",
+  "shortTitle": "Spotify Partner Program 2026: requirements and payouts",
+  "seoTitle": "Spotify Partner Program 2026: Requirements and Payouts",
+  "description": "Spotify Partner Program requirements in 2026: the lower eligibility thresholds, 56 eligible markets, ad revenue and Premium video revenue, Spotify Payouts and hosting rules.",
+  "dek": "Spotify changed the rules twice in 2026, and many guides still quote the old ones. This page reads every rule off Spotify's own pages and turns the hours threshold into plays you can check against your show.",
+  "topic": "monetization",
+  "author": "claire-peter",
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "image": {
+    "src": "/blog/spotify-partner-program/header.webp",
+    "card": "/blog/spotify-partner-program/card.webp",
+    "og": "/blog/spotify-partner-program/og.jpg",
+    "alt": "Cover: 3D app window on olive green with a near-full progress bar, cash and coins and an up arrow badge, beside a card: The 2026 bar to apply, 2,000 hours, 3 episodes, 1,000 audience, 56 markets, 50% ad share"
+  },
+  "art": {
+    "kicker": "Spotify's own pages, read 7 Dec 2026",
+    "headline": "Spotify Partner Program 2026: who qualifies",
+    "accent": "who qualifies",
+    "cardTitle": "The 2026 bar to apply",
+    "rows": [
+      [
+        "Episodes",
+        "note",
+        "3 published"
+      ],
+      [
+        "Consumption hours",
+        "note",
+        "2,000 in 30 days"
+      ],
+      [
+        "Audience",
+        "note",
+        "1,000 in 30 days"
+      ]
+    ]
+  },
+  "shortAnswer": {
+    "text": "On 7 December 2026, Spotify's support page asked for 3 published episodes, 2,000 consumption hours and an audience of 1,000 on Spotify in the last 30 days, a legal address in one of 56 eligible markets, and hosting on Spotify for Creators (its Earn page also names Megaphone and supported third-party hosts). Below is a table that turns the 2,000 hours into the daily plays your episode length needs, plus a flowchart that shows where your show stops."
+  },
+  "toolkit": "monetization-blueprint",
+  "toolkitPitch": "If your show sits below Spotify's thresholds or outside its 56 markets, the Partner Program is not your first income line. The Blueprint helps you pick one or two other ways to earn from your show, with the fees and thresholds of 5 paid feed platforms read and dated, and 8 one-page worksheets.",
+  "faq": [
+    {
+      "q": "What is the Spotify Partner Program?",
+      "a": "It is Spotify's monetization program for podcast creators, launched on 2 January 2025. Accepted shows earn a 50% share of the revenue Spotify recognizes for ads monetized by Spotify in their episodes, plus Premium video revenue when Spotify Premium members in select markets watch their video episodes."
+    },
+    {
+      "q": "What are the Spotify Partner Program requirements?",
+      "a": "On 7 December 2026, Spotify's support page listed: host your show on Spotify for Creators, have a legal address in an eligible market, have published at least 3 episodes, and hit at least 2,000 consumption hours and at least 1,000 audience count on Spotify in the last 30 days. Spotify's Earn page also names Megaphone and supported third-party hosting platforms."
+    },
+    {
+      "q": "How much does the Spotify Partner Program pay?",
+      "a": "Spotify publishes no per-stream or per-hour rate. Ad revenue is a 50% share of the revenue Spotify recognizes for ads monetized by Spotify in your episodes, and Premium video revenue follows a proprietary formula. Spotify's analytics article says the Analytics page shows estimated earnings from your ad impressions, which may not match your actual payout."
+    },
+    {
+      "q": "How many Spotify streams do you need to earn $10,000?",
+      "a": "Nobody outside Spotify can answer that honestly for podcasts. Spotify publishes no rate per stream, the ad share depends on the ads Spotify sells for your show, and the Premium video formula is not public. Treat any fixed number you see as a guess."
+    },
+    {
+      "q": "Can you earn money by listening to Spotify?",
+      "a": "No. The Spotify Partner Program pays creators whose shows are accepted into it, not listeners. Pages that promise money for listening are not describing this program."
+    },
+    {
+      "q": "Is the Spotify Partner Program free to join?",
+      "a": "Spotify's pages list no fee to apply. Spotify keeps part of the revenue instead: on ads, creators get a 50% share. Payouts are made after any fees and taxes, and Spotify's Earn page says earnings are subject to any transactional fees."
+    },
+    {
+      "q": "Is the Spotify Partner Program available in India?",
+      "a": "Not on 7 December 2026. India was not among the 56 eligible markets on Spotify's support page that day, and neither were Indonesia, Pakistan, Turkey or Norway. What counts is your legal address, not where your listeners live."
+    },
+    {
+      "q": "Has the Spotify Partner Program changed in 2026?",
+      "a": "Yes, twice. On 7 January 2026 Spotify cut the thresholds from 12 episodes, 10,000 hours and 2,000 listeners to 3 episodes, 2,000 hours and 1,000 audience. On 17 September 2026 it announced the program in more than 35 new markets, including Italy, Spain, Brazil and Mexico."
+    },
+    {
+      "q": "Can I join the Spotify Partner Program if I host with Megaphone, Libsyn or another platform?",
+      "a": "Possibly. Spotify says select publishers can join through Megaphone, and its Earn page names supported third-party platforms. Libsyn's site says you can publish video to Spotify from Libsyn and join the program. Ask your host what it supports."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Spotify Support: Spotify Partner Program",
+      "url": "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+      "note": "Eligibility to apply (Spotify for Creators hosting, legal address in an eligible market, 3 episodes, 2,000 consumption hours and 1,000 audience count on Spotify in the last 30 days), 56 eligible markets, 50% ad revenue share, at least one ad break, stream counted at 60 seconds, stay active rule (an episode and $10 earned in any 6-month period), 2-step verification at $1,000 a month, pausing. Read on 7 December 2026"
+    },
+    {
+      "label": "Spotify Newsroom: Making It Easier for Video Podcasters to Earn on Spotify",
+      "url": "https://newsroom.spotify.com/2026-01-07/spotify-partner-program-updates/",
+      "note": "7 January 2026: thresholds changed from 2,000 listeners to 1,000 engaged audience members, from 10,000 to 2,000 hours, from 12 to 3 episodes; sponsorship tools for video; launch hosts Acast, Audioboom, Libsyn, Omny and Podigee. Read on 7 December 2026"
+    },
+    {
+      "label": "Spotify for Creators: Earn from your podcasts and videos",
+      "url": "https://creators.spotify.com/features/earn-from-your-show",
+      "note": "Hosting through Spotify for Creators, Megaphone or a supported third-party platform; select publishers through Megaphone; 50% of revenue for ads monetized by Spotify, subject to transactional fees; ads play on and beyond Spotify. Read on 7 December 2026"
+    },
+    {
+      "label": "Spotify Support: Understanding your Spotify Partner Program analytics",
+      "url": "https://support.spotify.com/us/creators/article/understanding-your-spotify-partner-program-analytics/",
+      "note": "Estimated earnings on the Analytics page, based on ad impressions; may not represent the actual payout. Read on 7 December 2026"
+    },
+    {
+      "label": "Spotify Support: Spotify Partner Program Monetization Policies",
+      "url": "https://support.spotify.com/us/creators/article/spp-monetization-policies/",
+      "note": "Shows reviewed before acceptance; video content with a disproportionate host-read ad or sponsorship load, or mostly non-speech audio, is not eligible for Premium video revenue; removal and withheld earnings on suspected abuse. Read on 7 December 2026"
+    },
+    {
+      "label": "Spotify Support: How and when you get paid with Spotify Payouts",
+      "url": "https://support.spotify.com/us/creators/article/how-and-when-you-get-paid-with-spotify-payouts/",
+      "note": "30-day onboarding before the first payout, payouts typically in the last two working weeks of every month, minimum US$10 local deposit or US$100 wire, arrival within 7 business days. Read on 7 December 2026"
+    },
+    {
+      "label": "Spotify Support: Fee schedule and cashing out",
+      "url": "https://support.spotify.com/us/creators/article/fee-schedule-and-cashing-out/",
+      "note": "10% platform fee listed for Memberships; no separate fee named for Partner Program ad or Premium video revenue. Read on 7 December 2026"
+    },
+    {
+      "label": "Spotify Newsroom: The Spotify Partner Program Expands to More Than 35 New Markets",
+      "url": "https://newsroom.spotify.com/2026-09-17/partner-program-expansion-global/",
+      "note": "17 September 2026: more than 35 new markets rolling out later that fall; total monthly payouts to enrolled shows up by more than a third since eligibility widened earlier in 2026, no dollar amount given. Read on 7 December 2026"
+    },
+    {
+      "label": "Spotify Newsroom: The Spotify Partner Program Is Here",
+      "url": "https://newsroom.spotify.com/2025-01-02/the-spotify-partner-program-is-here-offering-new-ways-for-creators-to-monetize-in-the-us-uk-canada-and-australia/",
+      "note": "Launch on 2 January 2025 in the US, UK, Canada and Australia. Read on 7 December 2026"
+    },
+    {
+      "label": "Spotify Newsroom: From Audio to Video, Spotify's $100 Million Payout Fuels Creator Success Stories",
+      "url": "https://newsroom.spotify.com/2025-04-28/from-audio-to-video-spotifys-100-million-payout-fuels-creator-success-stories/",
+      "note": "28 April 2025: more than $100 million paid to podcast publishers and podcasters worldwide in the first quarter of 2025; all podcast payouts, not only the Partner Program. Read on 7 December 2026"
+    },
+    {
+      "label": "Spotify Newsroom: tag page for the Spotify Partner Program",
+      "url": "https://newsroom.spotify.com/tag/spotify-partner-program",
+      "note": "Index of program posts, including 27 March 2025 (nine new markets: France, Belgium, Luxembourg, Netherlands, Ireland, New Zealand, Germany, Austria and Switzerland, enrolling from 29 April) and 13 November 2025 (Sweden, Denmark, Finland and Iceland, from 18 November). Both posts read on 7 December 2026"
+    },
+    {
+      "label": "Spotify for Creators: A new vision for creator earnings",
+      "url": "https://creators.spotify.com/resources/news/investor-day-2026",
+      "note": "21 May 2026: creators enrolled in the Spotify Partner Program through Spotify for Creators or Megaphone can manage sponsorship segments in video episodes, starting that day; Memberships for subscriber-only content. Read on 7 December 2026"
+    },
+    {
+      "label": "Libsyn: Spotify Video Podcast Launch Partner",
+      "url": "https://libsyn.com/?p=31442",
+      "note": "Publish video to Spotify from Libsyn and join the Spotify Partner Program. Read on 7 December 2026"
+    }
+  ],
+  "neuron": {
+    "query": "b5184d2cbf84c5bb",
+    "keyword": "spotify partner program",
+    "score": 95,
+    "bestCompetitor": "Vidpros (vidpros.com/spotify-partner-program-a-simple-guide) 92",
+    "scoredAt": "2026-12-07"
+  }
+}

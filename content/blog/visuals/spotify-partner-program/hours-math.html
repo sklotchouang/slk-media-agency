@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="size" content="1600x900"><link rel="stylesheet" href="../_base.css"><style>
+.chart{margin-top:30px;display:flex;flex-direction:column;gap:16px;flex:1}
+.row{display:grid;grid-template-columns:260px 1fr 250px;gap:24px;align-items:center}
+.lab{font-size:24px;font-weight:700}
+.bar{height:44px;border-radius:10px;background:#4cb2f0;color:#0a0a0b;display:flex;align-items:center;padding-left:14px;font-size:21px;font-weight:800;white-space:nowrap}
+.day{font-size:20px;color:#b6bac3}
+.day b{color:#f5f6f8}
+.head{display:grid;grid-template-columns:260px 1fr 250px;gap:24px;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:#8b8f99;font-weight:700}
+.note{font-size:18px;color:#8b8f99;line-height:1.5;margin-top:10px}
+</style></head><body style="width:1600px;height:900px"><div class="bg"></div><div class="frame">
+<div class="kick">2,000 consumption hours in 30 days, done as arithmetic</div>
+<h1>How many full plays is <span class="ac">2,000 hours?</span></h1>
+<div class="head" style="margin-top:26px"><span>Episode length</span><span>Full plays needed in 30 days</span><span>Per day</span></div>
+<div class="chart">
+ <div class="row"><div class="lab">20 minutes</div><div><div class="bar" style="width:100%">6,000 plays</div></div><div class="day">about <b>200</b> a day</div></div>
+ <div class="row"><div class="lab">30 minutes</div><div><div class="bar" style="width:66.7%">4,000 plays</div></div><div class="day">about <b>133</b> a day</div></div>
+ <div class="row"><div class="lab">45 minutes</div><div><div class="bar" style="width:44.4%">about 2,667</div></div><div class="day">about <b>89</b> a day</div></div>
+ <div class="row"><div class="lab">60 minutes</div><div><div class="bar" style="width:33.3%">2,000 plays</div></div><div class="day">about <b>67</b> a day</div></div>
+ <div class="row"><div class="lab">90 minutes</div><div><div class="bar" style="width:22.2%">about 1,333</div></div><div class="day">about <b>44</b> a day</div></div>
+</div>
+<div class="note">Plain arithmetic: 2,000 hours is 120,000 minutes, divided by the episode length. Real listeners stop early and replay old episodes, so treat these as a floor, not a forecast. Only listening on Spotify counts.</div>
+<div class="foot"><span>Threshold from Spotify's Partner Program support page, read 7 December 2026. Calculation by SLK Media Agency.</span><span>SLK Media Agency</span></div>
+</div></body></html>
