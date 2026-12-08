@@ -1,0 +1,139 @@
+{
+  "status": "draft",
+  "title": "How to Use AI to Find Podcast Clips: A Two-Pass Transcript Method With Prompts and a Clip Rubric",
+  "shortTitle": "How to use AI to find podcast clips",
+  "seoTitle": "How to Use AI to Find Podcast Clips (2 Prompts and a Rubric)",
+  "description": "How to use AI to find podcast clips: a two-pass transcript method with copy-and-paste ChatGPT and Claude prompts, a 5-check clip rubric, and when a clip tool fits better.",
+  "dek": "A clip tool's score is one number. This method makes the AI show its working, so you can check every pick against the transcript before you cut.",
+  "topic": "clips",
+  "author": "rachel-davis",
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "image": {
+    "src": "/blog/how-to-use-ai-to-find-podcast-clips/header.webp",
+    "card": "/blog/how-to-use-ai-to-find-podcast-clips/card.webp",
+    "og": "/blog/how-to-use-ai-to-find-podcast-clips/og.jpg",
+    "alt": "Cover: Three vertical podcast clip cards rising from highlighted lines on a transcript strip, on raspberry pink. A prompt box reads: Find 15 passages of 30 to 90 seconds where one speaker makes one complete point."
+  },
+  "art": {
+    "kicker": "Help pages read 8 Dec 2026",
+    "headline": "How to use AI to find podcast clips",
+    "accent": "find podcast clips",
+    "cardTitle": "The two-pass method",
+    "rows": [
+      [
+        "Pass 1",
+        "note",
+        "Quote 15 moments"
+      ],
+      [
+        "Pass 2",
+        "note",
+        "Score on 5 checks"
+      ],
+      [
+        "You",
+        "note",
+        "Verify, watch, cut"
+      ]
+    ]
+  },
+  "shortAnswer": {
+    "text": "To use AI to find podcast clips, give ChatGPT or Claude your timestamped transcript and run two passes: first it quotes 15 candidate moments word for word, then it scores them on five yes or no checks. You then verify each quote, watch each moment and cut the keepers yourself. Below are both copy-and-paste prompts, the 5-check clip rubric with the fix for each failed check, and a chart of when a clip tool beats this method."
+  },
+  "toolkit": "podcast-ai-prompt-playbook",
+  "toolkitPitch": "This article gives you two clip prompts and one rubric. The playbook gives you 75 prompts in 8 groups, each with an example output, a one-page voice brief you fill in once, and a clip rubric card to score the moments the AI suggests.",
+  "faq": [
+    {
+      "q": "Can ChatGPT make AI clips?",
+      "a": "In this method, ChatGPT or Claude finds the moments: it returns quotes, timestamps and a reason for each pick. The clip itself is cut in your video editor, in YouTube Studio or in a clip tool. The chat assistant never touches the video file."
+    },
+    {
+      "q": "Is there a free AI podcast clip generator?",
+      "a": "YouTube Studio has a clips and Shorts tool for videos already on your channel. On 8 December 2026 its help page said the AI-powered suggestions are limited to 10 countries and 7 languages. The two-pass method needs only a chat assistant and a transcript."
+    },
+    {
+      "q": "How does AI identify the best moments to clip?",
+      "a": "A clip tool ranks moments with its own score: OpusClip, Riverside and Choppity each describe one on their help pages, which we read on 17 November 2026 for our article on why AI clipping tools pick the wrong moments. In the two-pass method you set the rules: pass 1 quotes 15 candidates word for word, and pass 2 checks each one for context, a strong first sentence, one idea, a payoff and length."
+    },
+    {
+      "q": "Can AI make clips from an audio-only podcast?",
+      "a": "AI can find the moments in an audio-only show the same way, because it reads the transcript. The clip still needs a picture: an audiogram, captions over a cover image, or new footage. YouTube Studio's clip tool only works on videos already on YouTube."
+    },
+    {
+      "q": "How long should a podcast clip be?",
+      "a": "There is no single rule. In a Spotify for Creators article, one show said it makes 60 to 90 second videos, and another strategist advised hooking viewers in the first three to seven seconds. Put your own length window in the clip brief."
+    },
+    {
+      "q": "How many clips can AI find in one podcast episode?",
+      "a": "As many as you ask for. Our pass 1 prompt asks for 15 candidates spread across the whole episode, and pass 2 keeps the 5 with the most yes answers. Asking for more candidates than you need gives the rubric something to cut."
+    },
+    {
+      "q": "Can you edit AI-generated podcast clips before sharing them?",
+      "a": "Yes, and you should. YouTube's help page says you can adjust the start and end points using the transcript or the video timeline. Choppity's help center says that if its AI still misses a moment, you can open the video in the editor and cut manually from the transcript."
+    },
+    {
+      "q": "Is podcast clipping illegal?",
+      "a": "Clipping your own show is using your own content. Clipping someone else's show raises copyright and reuse questions, so get permission first and read each platform's rules. This is not legal advice."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Anthropic: Prompting best practices (Claude docs)",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "note": "Long context prompting for 20k+ tokens: put long-form data at the top, above the query, instructions and examples; ground responses in quotes by asking Claude to quote relevant parts of the documents first. Read on 8 December 2026"
+    },
+    {
+      "label": "OpenAI Help Center: What are tokens and how to count them",
+      "url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them",
+      "note": "Rule of thumb for English: 100 tokens are approximately 75 words. Read on 8 December 2026"
+    },
+    {
+      "label": "OpenAI Help Center: Best practices for prompt engineering with the OpenAI API",
+      "url": "https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api",
+      "note": "Put instructions at the beginning of the prompt and use ### or \"\"\" to separate the instruction and context. Read on 8 December 2026"
+    },
+    {
+      "label": "OpenAI Help Center: File uploads FAQ",
+      "url": "https://help.openai.com/en/articles/8555545-file-uploads-faq",
+      "note": "Text and document files are capped at 2 million tokens per file; documents up to 512 MB. Read on 8 December 2026"
+    },
+    {
+      "label": "Spotify for Creators: How shows are using short-form video clips to drive podcast discovery on Spotify",
+      "url": "https://creators.spotify.com/resources/spotify-clips-drive-discovery",
+      "note": "25 March 2025. Hook viewers in the first three to seven seconds (Alexandra Fugere, The School of Greatness); 60 to 90 second videos (Matt Brown, Heart Starts Pounding); moments that make you laugh, teach you something unexpected or give you goosebumps; a clip as a piece of marketing for your show (Kaelyn Moore). Read on 8 December 2026"
+    },
+    {
+      "label": "YouTube Help: Video clips and Shorts in YouTube Studio",
+      "url": "https://support.google.com/youtube/answer/15824265?hl=en",
+      "note": "Select transcript text or timestamps to choose a segment; adjust start and end points using the transcript or the video timeline; captions from the clip's transcript; AI-powered suggestions and outlines limited to 10 countries and 7 languages. Read on 8 December 2026"
+    },
+    {
+      "label": "Choppity help center: Why did the AI miss a moment I expected?",
+      "url": "https://choppity.featurebase.app/help/articles/3181556-why-did-the-ai-miss-a-moment-i-expected-to",
+      "note": "Five reasons for a missed moment, including a narrow brief, the duration setting, avoiding many clips from one 60-second stretch, and crosstalk, music or silence; fixes including custom instructions, Find moment search and cutting manually from the transcript. Read on 8 December 2026"
+    },
+    {
+      "label": "OpusClip help: ClipAnything prompt manual",
+      "url": "https://help.opus.pro/docs/article/clip-anything-prompt-manual",
+      "note": "A prompt tells ClipAnything which moments to find; example prompts; advice to describe the moments you want rather than what you do not want. Read on 8 December 2026"
+    },
+    {
+      "label": "Descript Help: Export a transcript",
+      "url": "https://help.descript.com/export-and-share/transcript",
+      "note": "Export steps, file formats (.html, .md, .docx, .txt, .rtf), timecodes at intervals and paragraph breaks, speaker labels. Read on 8 December 2026"
+    },
+    {
+      "label": "RSS.com: Podcaster Insights Survey",
+      "url": "https://rss.com/blog/?p=23559",
+      "note": "Published 12 November 2026; 195 respondents, Q2 2026. 56% using or testing AI tools; AI used for transcripts 35%, show notes or descriptions 33%, editing or production 22%, social clips or repurposing 21%. Read on 8 December 2026"
+    }
+  ],
+  "neuron": {
+    "query": "9730b6e30fa21382",
+    "keyword": "how to use ai to find podcast clips",
+    "score": 81,
+    "bestCompetitor": "HeyGen (heygen.com/tool/ai-podcast-clip) 78",
+    "scoredAt": "2026-12-08"
+  }
+}

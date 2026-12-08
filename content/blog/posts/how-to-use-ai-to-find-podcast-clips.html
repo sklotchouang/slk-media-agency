@@ -1,0 +1,133 @@
+<p>An AI podcast clip maker such as OpusClip, Riverside's Magic Clips or Choppity ranks its picks with a score. We quoted each company's help page on its score in <a href="/blog/why-ai-clipping-tools-pick-the-wrong-moments">Why AI clipping tools pick the wrong moments</a>, read 17 November 2026. A score is one number. It does not tell you where in the clip to look, and a missed moment never shows up at all. This guide shows a different way to use AI to find podcast clips: you give a chat assistant like ChatGPT or Claude your podcast transcript and make it show its working. Every pick comes back with the exact words, the timestamps and a reason you can check in a minute. The method is ours. The rules behind it come from Anthropic, OpenAI, Spotify, YouTube and the clip tool makers' own help pages, all read on 8 December 2026.</p>
+
+<h2 id="how-do-you-use-ai-to-find-podcast-clips">How do you use AI to find podcast clips?</h2>
+<p>You split the job in two. The AI does the reading, because reading a full transcript of a long-form podcast is slow for a person and fast for a machine. You keep the two calls a transcript cannot make: whether the moment works on screen, and which clip goes out.</p>
+<p>The method has six steps. Two are AI steps and four are yours:</p>
+<ol>
+<li><strong>Export a transcript with timestamps</strong> from your editor or host.</li>
+<li><strong>Pass 1, quote:</strong> the AI lists 15 candidate moments and quotes each one word for word. It does not judge them yet.</li>
+<li><strong>Pass 2, score:</strong> the AI checks each candidate against a 5-question clip rubric and suggests better start and end points.</li>
+<li><strong>Verify:</strong> you search each quote in the transcript. If it is not there, the pick goes.</li>
+<li><strong>Watch:</strong> you play each surviving moment. A laugh, a long pause or a speaker off camera never shows up in text.</li>
+<li><strong>Cut and log:</strong> you cut the video clips in your video editor and note which ones did well.</li>
+</ol>
+<figure>
+<a href="/blog/how-to-use-ai-to-find-podcast-clips/two-pass-workflow.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/how-to-use-ai-to-find-podcast-clips/two-pass-workflow.webp" alt="Flowchart of the two-pass method in six steps: export the transcript (you), pass 1 quote 15 candidate moments (AI), pass 2 score them on 5 checks (AI), verify each quote in the transcript (you), watch each moment (you), cut and log (you)" width="1600" height="820" loading="lazy"></a>
+<figcaption>Two steps for the AI, four for you. The split keeps every pick checkable.</figcaption>
+</figure>
+<p>Why two passes and not one? Anthropic's prompting guide for Claude gives the reason. Under "Ground responses in quotes", it says: "For long document tasks, ask Claude to quote relevant parts of the documents first before carrying out its task." It adds that this "helps Claude focus on the relevant content and ignore the rest of the document." Pass 1 is that quote step. Pass 2 is the task.</p>
+<figure>
+<a href="/blog/how-to-use-ai-to-find-podcast-clips/anthropic-ground-in-quotes.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/how-to-use-ai-to-find-podcast-clips/anthropic-ground-in-quotes.webp" alt="Screenshot of Anthropic's Claude prompting best practices page at the long context section, with the tips Put long-form data at the top and Ground responses in quotes" width="800" height="500" loading="lazy"></a>
+<figcaption>Anthropic's long context tips: put the document first, and ask for quotes before the task. Captured 8 December 2026.</figcaption>
+</figure>
+
+<h2 id="get-a-transcript">How do you get a transcript the AI can work with?</h2>
+<p>The AI can only give you timestamps that are in the transcript. So the transcript needs timestamps often, and it needs speaker names. A wall of text with no times gives you quotes you cannot find in the video.</p>
+<ul>
+<li><strong>Descript:</strong> its help page says to click Export, select the Transcript tab, choose a format and click Export. The timecode settings let you set timecodes at intervals "in seconds", add them at paragraph breaks, and add or remove speaker labels. Turn timecodes at paragraph breaks and speaker labels on.</li>
+<li><strong>YouTube:</strong> if your video podcast is on YouTube, YouTube Studio's clips and Shorts tool works from the transcript. Its help page says you can select transcript text or enter timestamps to choose a segment. That helps at the cutting stage. For the AI pass you still need a transcript file, so export one from your editor or host.</li>
+<li><strong>Other recording tools and hosts:</strong> most offer a transcript download. Pick a plain text format with timestamps.</li>
+</ul>
+<p>Before you paste it, fix the speaker names. "Speaker 1" and "Speaker 2" make the AI guess who said what. Then check the length. OpenAI's help page on tokens gives a rule of thumb for English: "100 tokens are approximately 75 words." By that rule a 15,000-word transcript is about 20,000 tokens. Anthropic's guide says its long document advice matters most from "20k+ tokens", so a long interview is exactly the case it describes. Tokens are counted differently by each company, so treat this as a rough guide.</p>
+<p>Does the full transcript fit? OpenAI's file upload FAQ says text and document files "are capped at 2 million tokens per file". A single episode transcript is far below that. Paste it straight into the chat, or upload it as a .txt file.</p>
+
+<h2 id="pass-one-prompt">What is the prompt for pass 1?</h2>
+<p>Pass 1 asks for candidates only. It bans judging, so the AI does not skip a rough moment that a better start time would fix. The transcript sits near the top, after a one-line task. Anthropic's guide says to place long documents "near the top of your prompt, above your query, instructions, and examples." OpenAI's API guide puts instructions first instead. Our <a href="/blog/chatgpt-prompts-for-podcasters">prompts article</a> explains the layout used here, which names the task first, then gives the material, then the full instructions, so it works in ChatGPT and in Claude.</p>
+<blockquote>
+<p>Task: list candidate clip moments from this episode. Do not rank or judge them yet.</p>
+<p>&lt;transcript&gt; [paste the transcript with timestamps and speaker names] &lt;/transcript&gt;</p>
+<p>Instructions: Find 15 passages of 30 to 90 seconds where one speaker makes one complete point: a strong opinion, a story with an ending, a surprising number, a clear piece of advice, or a funny exchange. For each passage give: the start and end timestamps copied exactly from the transcript, the speaker's name, and the first and last sentence quoted word for word. Use only timestamps that appear in the transcript. If you cannot quote a passage exactly, leave it out. Spread the 15 passages across the whole episode, not only the first half.</p>
+</blockquote>
+<p>Why ask for 15? Because you want choice. A tool that hands you its top five has already thrown the rest away. Fifteen candidates from a long episode give the rubric something to cut.</p>
+<p>The last line matters too. The Choppity help center lists one reason its AI misses a moment: "the AI avoids ten clips from the same 60-second stretch." That tool has a rule for spread built in. A chat assistant has no such rule unless you write one, so the prompt asks for it.</p>
+
+<h2 id="pass-two-prompt">What is the prompt for pass 2?</h2>
+<p>Pass 2 scores the candidates. It needs a short clip brief first: who watches, where, and how long the clip can run. Write it once and reuse it every week.</p>
+<blockquote>
+<p>Task: score candidate clip moments for someone who has never heard the show.</p>
+<p>&lt;transcript&gt; [paste the same transcript] &lt;/transcript&gt;</p>
+<p>&lt;candidates&gt; [paste the full pass 1 list] &lt;/candidates&gt;</p>
+<p>&lt;brief&gt; Viewers: [who the show is for, in one line]. Platform: [YouTube Shorts, Instagram Reels, TikTok or LinkedIn]. Length: [for example 45 to 75 seconds]. &lt;/brief&gt;</p>
+<p>Instructions: Answer yes or no for each candidate on five checks. 1: it makes sense with no earlier context. 2: the first sentence would stop a scroll on its own. 3: it carries one idea. 4: it ends on a payoff, not in the middle of a thought. 5: it fits the length in the brief. For every no on check 1, 2 or 4, say whether a different start or end timestamp from the transcript fixes it, and give that timestamp with the new first or last sentence quoted exactly. Return the 5 candidates with the most yes answers, best first. For each, add an on-screen title of 8 words or fewer, built only from words the speaker says.</p>
+</blockquote>
+<p>Two parts of this prompt do the heavy lifting. The yes or no checks force a reason for every pick, so you can disagree with one check instead of the whole list. And the on-screen title must use the speaker's own words, so the AI cannot invent a claim the guest never made.</p>
+<p>The rubric is the core of the method. Here are the five checks with the fix for each "no":</p>
+<figure>
+<a href="/blog/how-to-use-ai-to-find-podcast-clips/clip-rubric.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/how-to-use-ai-to-find-podcast-clips/clip-rubric.webp" alt="The clip rubric, five yes or no checks: 1 makes sense with no earlier context (if no, move the start earlier or bin it); 2 the first sentence stops a scroll (if no, start on a later line); 3 carries one idea (if no, split it); 4 ends on a payoff (if no, move the end later); 5 fits the length window (if no, trim the setup, never the payoff)" width="1600" height="900" loading="lazy"></a>
+<figcaption>The 5 checks the pass 2 prompt applies, with the fix for each no.</figcaption>
+</figure>
+
+<h2 id="what-makes-a-good-clip">What makes a good podcast clip moment?</h2>
+<p>The rubric draws on what shows say works for them. Spotify for Creators quoted three people who make clips for podcasts. Alexandra Fug&egrave;re, Senior Content Strategist for The School of Greatness, said: "Hook them in the first three to seven seconds and have a few different moments that create a story arc for the episode." That is check 2.</p>
+<p>The same article suggests looking for moments that "make you laugh, teach you something unexpected, or give you goosebumps." Those three map onto the kinds of passages pass 1 asks for: the funny exchange, the surprising number and the story with an ending.</p>
+<p>On length, Matt Brown of Heart Starts Pounding told Spotify the team makes "60 to 90-second videos that will hook people on the episode." That is one show's choice, not a rule. Put your own window in the brief.</p>
+<p>One more point from that article: Kaelyn Moore, host of Heart Starts Pounding, called a clip "a piece of marketing for your show." A clip does not have to summarize the episode. It has to make a stranger want the next minute.</p>
+
+<h2 id="verify-and-watch">How do you check the AI's picks before you cut?</h2>
+<p>Two checks, both quick. They catch the two ways this method fails.</p>
+<p><strong>First, verify the quotes.</strong> Copy the first six words of each quoted sentence and search for them in the transcript (Ctrl+F or Cmd+F). If they are there, the timestamp next to them is real. If they are not, the AI paraphrased, and its timestamp may be wrong too. Drop that pick. It takes seconds per clip, and it is the reason pass 1 asks for exact quotes.</p>
+<p><strong>Second, watch the moment.</strong> A transcript is only words. It does not show the speaker looking away, two people talking over each other, or a laugh that lands. The Choppity help center names the audio side of this problem: "crosstalk, music, or silence hurts transcript confidence." Play each pick from its start time. Ask: does it work with the sound off and captions on? Is the speaker on camera?</p>
+<p>A moment that reads well and plays badly is common. So is the reverse: a line that looks flat in text but lands because of the delivery. That second case is why you skim the whole episode once yourself, not only the AI's list. We listed the other faults that slip past AI picks in <a href="/blog/why-ai-clipping-tools-pick-the-wrong-moments">Why AI clipping tools pick the wrong moments</a>.</p>
+
+<h2 id="cut-the-clips">How do you turn the picks into finished clips?</h2>
+<p>Take the timestamps into the tool you already cut with. Three common routes:</p>
+<ul>
+<li><strong>YouTube Studio.</strong> For a video podcast already on YouTube, the clips and Shorts tool lets you "adjust the start and end points of the clip using the transcript or the video timeline", and YouTube says captions are generated from the clip's transcript. Its AI-powered suggestions and outlines are limited to some countries and languages; on 8 December 2026 the help page listed 10 countries and 7 languages.</li>
+<li><strong>Your video editor.</strong> Descript, Premiere Pro or any editor works. Jump to the start timestamp, cut, reframe to vertical video and add captions.</li>
+<li><strong>A clip tool's search.</strong> Choppity's help center suggests "Find moment search to hunt a phrase, then turn that hit into a clip." Paste the first quoted sentence from pass 2 and let the tool cut around it.</li>
+</ul>
+<figure>
+<a href="/blog/how-to-use-ai-to-find-podcast-clips/youtube-studio-clips-shorts.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/how-to-use-ai-to-find-podcast-clips/youtube-studio-clips-shorts.webp" alt="Screenshot of YouTube Help, Video clips and Shorts in YouTube Studio, at the instructions to adjust the start and end points of the clip using the transcript or the video timeline" width="800" height="500" loading="lazy"></a>
+<figcaption>YouTube's help page for making clips and Shorts from your own long videos. Captured 8 December 2026.</figcaption>
+</figure>
+<p>Then put the on-screen title from pass 2 on the first frame. It is built from the speaker's own words, so it matches what the viewer hears. Post to YouTube Shorts, Instagram Reels, TikTok or LinkedIn, whichever your brief named.</p>
+<p>Last, log each clip: episode, timestamps, which checks it passed, the platform and how it did. After a month, paste the log into pass 2 under the brief and add one line: "Clips like the top three in this log did best for us." Your rubric then learns from your own show instead of from someone else's idea of viral clips.</p>
+
+<h2 id="chat-or-clip-tool">Should you use a chat assistant or an AI clip tool?</h2>
+<p>They do different jobs. An AI podcast clip generator reads your upload and returns cut clips. A chat assistant reads the transcript and returns quotes, timestamps and reasons. Here is how they compare:</p>
+<figure>
+<a href="/blog/how-to-use-ai-to-find-podcast-clips/chat-vs-clip-tool.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/how-to-use-ai-to-find-podcast-clips/chat-vs-clip-tool.webp" alt="Comparison table of a chat assistant working on the transcript versus a built-in clip tool such as YouTube Studio, OpusClip or Choppity, across what it reads, what you get, how you steer it, why it picked a moment, and who cuts the video" width="1600" height="900" loading="lazy"></a>
+<figcaption>The chat pass explains its picks. The clip tool saves the cutting.</figcaption>
+</figure>
+<p>Clip tools can be steered too. OpusClip's ClipAnything prompt manual says a prompt "tells ClipAnything which moments to find", with examples such as "Find all the laughing scenes". It also advises: "It is better to focus on finding moments in the video that you want, instead of what you don't want." Choppity lets you "Add custom instructions describing the topic, speaker, or quote before regenerating."</p>
+<p>Steering has a cost. Choppity's help center warns that "a narrow brief can filter out moments outside that theme." That is why pass 1 in our method has no theme. It casts wide, and only pass 2 applies your brief.</p>
+<figure>
+<a href="/blog/how-to-use-ai-to-find-podcast-clips/choppity-narrow-brief.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/how-to-use-ai-to-find-podcast-clips/choppity-narrow-brief.webp" alt="Screenshot of the Choppity help center article Why did the AI miss a moment I expected, at the line that a narrow brief can filter out moments outside that theme" width="800" height="500" loading="lazy"></a>
+<figcaption>A clip tool maker's own warning about narrow prompts. Choppity help center, captured 8 December 2026.</figcaption>
+</figure>
+<p>Which AI tools fit which job? If you want to turn podcast episodes into short clips with no cutting on your side, an AI clipping tool such as OpusClip or Choppity is the faster route. The tool uses AI to find the moments and cuts them for you (YouTube Studio, for one, generates captions from the clip's transcript), and you export the clips. The chat method suits podcast creators who already cut their own short-form video and want better picks for it.</p>
+<p>A simple rule: if you post a few clips a week and care which ones, use the two-pass method to choose and any tool to cut. If you need volume from many episodes, start with a clip tool and use the rubric to review its picks. For where AI fits in the rest of a podcast workflow, see our guide to <a href="/blog/ai-for-podcasters">AI for podcasters</a>.</p>
+
+<div class="bl-table">
+<table>
+<thead><tr><th>Source</th><th>What it says about finding clip moments</th><th>Read on</th></tr></thead>
+<tbody>
+<tr><td>Anthropic, Claude prompting best practices</td><td>Put long documents at the top; ask for relevant quotes before the task</td><td>8 Dec 2026</td></tr>
+<tr><td>Spotify for Creators, clips article (25 Mar 2025)</td><td>Hook in the first three to seven seconds; one show makes 60 to 90 second clips</td><td>8 Dec 2026</td></tr>
+<tr><td>YouTube Help, clips and Shorts in YouTube Studio</td><td>Pick segments from the transcript or timeline; AI suggestions in 10 countries and 7 languages</td><td>8 Dec 2026</td></tr>
+<tr><td>Choppity help center</td><td>Narrow briefs filter out moments; crosstalk, music or silence hurt transcript confidence</td><td>8 Dec 2026</td></tr>
+<tr><td>OpusClip, ClipAnything prompt manual</td><td>Prompts tell the tool which moments to find; describe what you want, not what you do not</td><td>8 Dec 2026</td></tr>
+</tbody>
+</table>
+</div>
+<p class="bl-note">Each row quotes the company's own page. Features change, so check the linked page in the sources before you rely on one.</p>
+
+<h2 id="how-many-podcasters-use-ai-for-clips">How many podcasters use AI for clips?</h2>
+<p>Fewer than you might think. RSS.com's Podcaster Insights Survey, published 12 November 2026, surveyed 195 podcasters in the second quarter of 2026. It found "56% are using or testing AI tools for their podcast." But only 21% named "Social clips / repurposing" as a use. More named transcripts (35%) and show notes or descriptions (33%).</p>
+<figure>
+<a href="/blog/how-to-use-ai-to-find-podcast-clips/rss-podcaster-ai-survey.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/how-to-use-ai-to-find-podcast-clips/rss-podcaster-ai-survey.webp" alt="Screenshot of RSS.com's Podcaster Insights Survey, at the list of what podcasters use AI for, including transcripts, show notes, editing and social clips or repurposing" width="800" height="500" loading="lazy"></a>
+<figcaption>RSS.com's 2026 survey of 195 creators. Captured 8 December 2026.</figcaption>
+</figure>
+<p>Read that with care. It is one hosting company's survey of 195 creators, and 195 people do not speak for every podcaster. Still, it points at something useful. In that survey, 35% already use AI for transcripts. A transcript is the input this method needs, so the step from transcripts to clip selection is small.</p>
+
+<h2 id="audio-only">Can you use AI to find clips in an audio-only podcast?</h2>
+<p>Yes. The two-pass method reads text, so it works the same for audio or video. The difference comes at the cut. An audio-only show has no footage, so the clip needs a picture: an audiogram (a waveform over a still image), captions over a cover image, or new footage. Spotify's article describes one audio-only show, Heart Starts Pounding, that makes original promotional videos instead of plain excerpts. Kaelyn Moore said she talks about the episode's topic "in a way that feels native to the platform."</p>
+<p>YouTube Studio's clip tool needs a video already on YouTube, so it does not help a show that only publishes audio.</p>
+
+<h2 id="does-it-work">Does using AI to find podcast clips actually work?</h2>
+<p>It works as a shortlist, not as an editor. No source we read claims AI picks are reliable without a human check. Choppity's help center lists five reasons its AI can miss a moment, and its last fix is to "cut manually from the transcript." We covered the wider evidence in <a href="/blog/why-ai-clipping-tools-pick-the-wrong-moments">Why AI clipping tools pick the wrong moments</a>.</p>
+<p>What the two-pass method changes is how fast you can check your clip selection. A score is one number. A quote, a timestamp and five yes or no answers tell you exactly where to look. If you want more prompts for the rest of the episode, such as titles, show notes and chapters, our <a href="/blog/chatgpt-prompts-for-podcasters">ChatGPT and Claude prompts for podcasters</a> has 12 of them, including a shorter one-pass clip prompt.</p>
+<p>Before you post clips from someone else's show, read the platform rules. Reposting another creator's content raises copyright and reuse questions. We set out YouTube's side in <a href="/blog/does-youtube-monetize-podcast-clips">Does YouTube monetize podcast clips?</a> This is not legal advice.</p>
+<p>SLK Media Agency is a done-for-you podcast growth agency. Our editors pick and cut clips by hand for the shows we work with. If you would rather hand the whole job over, that is the work we do.</p>
+
+<p class="bl-note">The two-pass method, the prompts and the rubric are SLK Media Agency's own and were not tested by any of the companies quoted. Every quote and number in this article was read on the linked company pages on 8 December 2026. Clip tools change their features often, so check the page before you rely on a detail here.</p>

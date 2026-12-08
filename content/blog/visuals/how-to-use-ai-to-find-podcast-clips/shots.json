@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "name": "anthropic-ground-in-quotes",
+    "width": 1280,
+    "height": 800,
+    "find": "Ground responses in quotes"
+  },
+  {
+    "url": "https://creators.spotify.com/resources/spotify-clips-drive-discovery",
+    "name": "spotify-clips-hook-advice",
+    "width": 1280,
+    "height": 800,
+    "find": "three to seven seconds"
+  },
+  {
+    "url": "https://choppity.featurebase.app/help/articles/3181556-why-did-the-ai-miss-a-moment-i-expected-to",
+    "name": "choppity-narrow-brief",
+    "width": 1280,
+    "height": 800,
+    "find": "narrow brief"
+  },
+  {
+    "url": "https://support.google.com/youtube/answer/15824265?hl=en",
+    "name": "youtube-studio-clips-shorts",
+    "width": 1280,
+    "height": 800,
+    "find": "start and end points"
+  },
+  {
+    "url": "https://rss.com/blog/?p=23559",
+    "name": "rss-podcaster-ai-survey",
+    "width": 1280,
+    "height": 800,
+    "find": "Social clips"
+  }
+]
