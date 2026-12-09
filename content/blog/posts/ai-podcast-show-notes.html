@@ -1,0 +1,150 @@
+<p>Unedited AI podcast show notes tend to read alike. They open with "In this episode", call the guest a seasoned expert, and promise insights without naming one. A podcast show notes generator can write a summary of any audio content. It cannot know which detail would make a stranger press play, or whether a link it adds is real. This guide shows how to write podcast show notes with AI that read like the host wrote them. You get one copy-and-paste prompt for ChatGPT or Claude, a 10-point edit checklist, and an invented before and after example that shows the edit line by line. The rules behind the checks come from Spotify's writers, Apple Podcasts, YouTube Help and Google Search Central, all read on 9 December 2026.</p>
+
+<h2 id="how-to-write-ai-podcast-show-notes">How do you write podcast show notes with AI that don't sound like AI?</h2>
+<p>When you use AI to write podcast show notes, you treat the output as a first draft and keep the facts on your side. The AI reads the full episode transcript and drafts every part. You supply what it cannot know, then check what it wrote. The workflow has five steps:</p>
+<ol>
+<li><strong>Export the episode transcript</strong> with timestamps and speaker names.</li>
+<li><strong>Fill in a short brief:</strong> the episode title, who listens, a sample of notes you liked, and the exact links the host mentioned.</li>
+<li><strong>Run the prompt</strong> below. It asks for a description, key takeaways, chapters with timestamps, links and a guest bio, built only from the transcript.</li>
+<li><strong>Run the 10 checks</strong> on the draft, before anything goes live.</li>
+<li><strong>Paste each part where it belongs:</strong> Apple Podcasts, Spotify, the YouTube description and your podcast website.</li>
+</ol>
+<figure>
+<a href="/blog/ai-podcast-show-notes/show-notes-workflow.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-show-notes/show-notes-workflow.webp" alt="Flowchart of AI show notes in five steps: export the transcript (you), fill in the brief (you), run the prompt (AI), run the 10 checks (you), paste per platform (you)" width="1600" height="820" loading="lazy"></a>
+<figcaption>One AI step, four of yours. The AI drafts; you own every fact that goes live.</figcaption>
+</figure>
+<p>Why keep a person in the loop? One hands-on review says so. Transistor reviewed several AI show notes tools in September 2023. Its conclusion: the tools were "helpful in generating initial drafts", and "it still requires effort to choose the relevant content and edit it." Google says the same for anything you publish on the web, as the section on Google below shows.</p>
+
+<h2 id="what-should-show-notes-include">What should podcast show notes include?</h2>
+<p>In podcasting, show notes are the text that sits under each new episode: in the episode listing of a podcast app, on YouTube and on your podcast website. They turn audio content into written content that search engines and new listeners can read. The episode description is the short part at the top. Most show notes have six parts:</p>
+<ul>
+<li><strong>Episode description:</strong> two or three sentences that make someone press play.</li>
+<li><strong>Key takeaways:</strong> three to five lines on the key topics, in the speaker's own words.</li>
+<li><strong>Chapters with timestamps:</strong> also called chapter markers. They let listeners jump to a part.</li>
+<li><strong>Links:</strong> books, tools and people mentioned on air.</li>
+<li><strong>Guest bio:</strong> one or two sentences.</li>
+<li><strong>A call to action:</strong> where to follow, subscribe or get in touch.</li>
+</ul>
+<p>Use bullet points for the takeaways and guest links. Keep the description as two or three concise sentences of prose.</p>
+<p>Each platform shows these parts differently. Here is what each company's own page said when we read it:</p>
+<div class="bl-table">
+<table>
+<thead><tr><th>Platform</th><th>What its page says</th><th>What to ask the AI for</th><th>Read on</th></tr></thead>
+<tbody>
+<tr><td>Apple Podcasts</td><td>"Episode and show descriptions can feature up to 4000 characters."</td><td>Full notes under 4,000 characters, links included</td><td>9 Dec 2026</td></tr>
+<tr><td>Spotify, shows hosted on Spotify for Creators</td><td>The rich text editor supports bold, italic, bulleted and numbered lists, and links. An HTML switch lets you write your own tags</td><td>Plain text with lists and links</td><td>9 Dec 2026</td></tr>
+<tr><td>Spotify, shows hosted elsewhere</td><td>HTML in the RSS feed: links (https only), h1 and h2 headers, lists, paragraphs and line breaks. "We only support https links (not http)."</td><td>Simple HTML, every link starting with https</td><td>9 Dec 2026</td></tr>
+<tr><td>Spotify writers' advice (article dated 11 Feb 2022)</td><td>Two or three sentences; "make those first 90 characters really count"; no "In this episode"</td><td>A short description with the detail up front</td><td>9 Dec 2026</td></tr>
+<tr><td>YouTube</td><td>Chapters: first timestamp at 00:00, at least three in ascending order, each at least 10 seconds</td><td>Chapters in that exact format</td><td>9 Dec 2026</td></tr>
+</tbody>
+</table>
+</div>
+<p class="bl-note">Each row comes from the company's own page, linked in the sources. Platforms change their rules, so check the page before you rely on a detail.</p>
+<figure>
+<a href="/blog/ai-podcast-show-notes/apple-4000-characters.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-show-notes/apple-4000-characters.webp" alt="Screenshot of Apple Podcasts for Creators, Subscriptions best practices, at the line that episode and show descriptions can feature up to 4000 characters" width="800" height="500" loading="lazy"></a>
+<figcaption>Apple's limit for episode and show descriptions. Apple Podcasts for Creators, captured 9 December 2026.</figcaption>
+</figure>
+
+<h2 id="why-ai-show-notes-sound-like-ai">Why do AI show notes sound like AI?</h2>
+<p>Five habits give AI-generated notes away. The first two break advice Spotify's writers have published. The other three are errors of fact.</p>
+<ul>
+<li><strong>The filler opener.</strong> Spotify's guide on episode descriptions lists "Use generic filler language (<em>In this episode...</em>)" under Don't. The prompt below bans it by name.</li>
+<li><strong>The spoiler.</strong> AI writes a summary, so it gives the answer away. Spotify's Don't list starts with "Summarize or spoil the episode". Copywriter Jared Silverman puts it this way: "Tease enough so that it lets the listener know what they're in for, but be sure to leave them wanting to know more."</li>
+<li><strong>Stock phrases.</strong> "Dive into", "invaluable insights", "packed with tips". They fit every episode, so they say nothing about this one.</li>
+<li><strong>Invented specifics.</strong> A chat assistant may fill a gap with a plausible guest title, a rounded number or a link to a site that does not exist.</li>
+<li><strong>Timestamps that do not match.</strong> Chapters guessed from a summary instead of read from the transcript land in the wrong place.</li>
+</ul>
+<p>The first three are about writing. The last two are about facts. The prompt below handles the writing; the checklist catches the facts.</p>
+<h2 id="show-notes-prompt">What prompt generates show notes from the full transcript?</h2>
+<p>A good prompt does three things. It forces the AI to work from the transcript. It bans the habits above by name. And it tells the AI to mark a gap instead of filling it. The prompt is plain text, so you can paste it into ChatGPT or Claude. Paste the transcript where marked, or upload it as a .txt file.</p>
+<blockquote>
+<p>Task: write show notes for this podcast episode. Use only facts that appear in the transcript or the brief.</p>
+<p>&lt;transcript&gt; [paste the transcript with timestamps and speaker names] &lt;/transcript&gt;</p>
+<p>&lt;brief&gt; Show: [name]. Episode title: [title]. Listeners: [who they are, in one line]. Voice: [three words, plus one past description you liked]. Links said on air: [paste each exact URL]. &lt;/brief&gt;</p>
+<p>Instructions: 1. Description: two or three sentences. The first sentence is under 90 characters and holds one concrete detail from the episode: a name, a number or a scene. Do not start with "In this episode". Do not give away the main answer. Do not repeat the episode title. 2. Key takeaways: three to five lines, each close to a sentence the speaker said, with its timestamp. 3. Chapters: five to eight, using only timestamps from the transcript. The first is 00:00. Each chapter runs at least 10 seconds. 4. Links: use only the links in the brief. If a resource is mentioned without a link, write [LINK NEEDED: name]. 5. Guest bio: one sentence, using only what the guest says about themselves. Mark anything else [CHECK]. 6. Never use these words: dive into, deep dive, insightful, invaluable, packed with, journey, seasoned, whether you're. 7. Keep the whole text under 4,000 characters.</p>
+</blockquote>
+<p>Three lines in this prompt do most of the work. The voice sample gives the AI your brand voice without a long style guide. The [LINK NEEDED] and [CHECK] tags turn a guess into a visible gap you can search for. And the 90-character rule moves the detail to the front, where Spotify's writers say the first characters "really count."</p>
+<p>Ask for title ideas or an outline of the episode in a separate message, so the notes stay short. Copy the output into an editable document before you start the checks. Want prompts for the rest of the episode, such as titles, clip picks and social media posts? Our <a href="/blog/chatgpt-prompts-for-podcasters">ChatGPT and Claude prompts for podcasters</a> has 12, including an earlier show notes prompt with the same [link needed] rule.</p>
+
+<h2 id="edit-checklist">What checklist should you run before you publish AI show notes?</h2>
+<p>Edit the draft with ten checks, in order. The first three fix the writing. The next five fix the facts. The last two are a final read.</p>
+<figure>
+<a href="/blog/ai-podcast-show-notes/edit-checklist.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-show-notes/edit-checklist.webp" alt="The 10-point edit checklist for AI show notes: 1 the first 90 characters carry a detail; 2 the main answer stays in the audio; 3 it does not repeat the title; 4 every name and title is right; 5 every number matches the transcript; 6 every link was said on air and works; 7 chapters follow YouTube's rules; 8 takeaways are the speaker's words; 9 no banned words are left; 10 a second person reads it" width="1600" height="900" loading="lazy"></a>
+<figcaption>The 10 checks. Print it and keep it next to the editor.</figcaption>
+</figure>
+<ol>
+<li><strong>The first 90 characters carry a detail.</strong> A name, a number or a scene. Read only that much. Would a stranger know what this episode is about?</li>
+<li><strong>The main answer stays in the audio.</strong> If the description gives away the takeaway, cut it back to the question.</li>
+<li><strong>It does not repeat the title.</strong> Spotify's Don't list includes "Repeat the same information from your episode title".</li>
+<li><strong>Every name and title is right.</strong> Transcription can mangle names, and AI can add job titles nobody said. Check the guest's own website or profile, not the transcript, and cut any title or claim the guest did not make.</li>
+<li><strong>Every number matches the transcript.</strong> Search each figure. If the AI rounded it or made it up, fix it or cut it.</li>
+<li><strong>Every link was said on air and works.</strong> Click each one. Search the draft for "LINK NEEDED" and "CHECK" and resolve every tag.</li>
+<li><strong>Chapters follow YouTube's rules.</strong> YouTube Help says: "Make sure that the first timestamp you list starts with 00:00." It also says the video needs "at least three timestamps listed in ascending order", and "The minimum length for video chapters is 10 seconds." Click two chapters to test them.</li>
+<li><strong>Takeaways are the speaker's words.</strong> Copy six words from each line and search the transcript (Ctrl+F or Cmd+F). Not found means the AI paraphrased. Rewrite it from the real sentence.</li>
+<li><strong>No banned words are left.</strong> Search for your list. Delete, do not swap for a synonym. If the whole draft is full of them, regenerate it with the banned list moved to the top of the prompt.</li>
+<li><strong>A second person reads it.</strong> Out loud, in the host's voice. Spotify's Don't list warns against writing alone and asks for feedback. Check the length against Apple's 4,000 characters while you are there.</li>
+</ol>
+<figure>
+<a href="/blog/ai-podcast-show-notes/youtube-chapters-rules.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-show-notes/youtube-chapters-rules.webp" alt="Screenshot of YouTube Help on video chapters, at the rules that the first timestamp starts with 00:00, at least three timestamps in ascending order, and a minimum chapter length of 10 seconds" width="800" height="500" loading="lazy"></a>
+<figcaption>YouTube's three chapter rules, which check 7 tests. YouTube Help, captured 9 December 2026.</figcaption>
+</figure>
+
+<h2 id="before-and-after">What does a before and after edit look like?</h2>
+<p>Here is an invented example. The show, the guest and both drafts were written for this article; they are not a real episode or a client. The show is a business podcast for owners of small bookkeeping firms. The guest, Maya Lind, talks about client onboarding.</p>
+<p><strong>Before: a raw AI draft</strong></p>
+<blockquote>
+<p>In this episode, we dive into the world of client onboarding with Maya Lind, a seasoned expert in the accounting industry. Maya shares invaluable insights on how to fix onboarding and grow your firm. Whether you're a seasoned pro or just starting out, this episode is packed with actionable tips you won't want to miss!</p>
+</blockquote>
+<p><strong>After: the same draft, edited with the 10 checks</strong></p>
+<blockquote>
+<p>Maya Lind lost three new clients in one tax season. The fix was one email, sent on day one. She reads it out word for word, and names the question she stopped asking new clients.</p>
+</blockquote>
+<p>What changed, check by check:</p>
+<ul>
+<li><strong>Check 1:</strong> "In this episode" is gone. The opener is now a scene with a number. In the invented transcript, Maya says she lost three clients.</li>
+<li><strong>Check 2:</strong> the email itself is not in the notes. It stays in the audio, which is the reason to press play.</li>
+<li><strong>Check 9:</strong> "dive into", "seasoned", "invaluable insights", "whether you're" and "packed with" are gone.</li>
+<li><strong>Check 4:</strong> "seasoned expert in the accounting industry" is gone too. The guest never called herself that.</li>
+</ul>
+<figure>
+<a href="/blog/ai-podcast-show-notes/before-after.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-show-notes/before-after.webp" alt="Before and after comparison of an invented episode description: the raw AI draft with the stock phrases highlighted in red, and the edited version that opens with a scene and a number from the transcript" width="1600" height="900" loading="lazy"></a>
+<figcaption>The same transcript, two descriptions. The example episode is invented.</figcaption>
+</figure>
+<p>The rest of the notes get the same treatment. Under the description, the chapters keep only transcript timestamps, the takeaways quote Maya, and the links list only what she named on air.</p>
+
+<h2 id="reuse-show-notes">How do you reuse AI show notes on YouTube and LinkedIn?</h2>
+<p>Once the notes pass the checks, the same draft feeds three more places. Each needs a small change, not a new prompt.</p>
+<ul>
+<li><strong>YouTube description:</strong> paste the description, then the chapters. Keep the three chapter rules from check 7; YouTube Help lists them for chapters added by hand.</li>
+<li><strong>LinkedIn post:</strong> take one takeaway, the one with the strongest line from the guest, and build the post around it. Add the episode URL in the post or in the first comment, as you prefer. If you add hashtags or SEO keywords, take them from words the guest said.</li>
+<li><strong>Clip captions:</strong> the takeaways are the episode's highlights. They already carry timestamps and the speaker's words, so each one is a starting point for short clips and their captions. Before you cut, read <a href="/blog/why-ai-clipping-tools-pick-the-wrong-moments">why AI clipping tools pick the wrong moments</a>.</li>
+</ul>
+<p>Keep one show notes template for every episode, with the same structure and the same order of parts. A fixed template makes the checks faster, because you always know where each part sits.</p>
+
+<h2 id="does-google-penalize-ai-show-notes">Does Google penalize AI-generated show notes?</h2>
+<p>Google does not ban AI-written text. It asks for a human check. Google Search Central's page on generative AI content says: "It is critical to manually factcheck and review all AI-generated content for accuracy and trustworthiness before publishing." The page adds that this review also applies to metadata, such as title elements and meta descriptions.</p>
+<p>The same page warns that using AI tools to "generate many pages without adding value for users may violate" Google's spam policies. A podcast website that posts unedited AI notes for every episode runs that risk. Edited notes, with real quotes and working links, add what the AI could not.</p>
+<figure>
+<a href="/blog/ai-podcast-show-notes/google-ai-content-factcheck.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-show-notes/google-ai-content-factcheck.webp" alt="Screenshot of Google Search Central's guidance on using generative AI content, at the line that it is critical to manually factcheck and review all AI-generated content before publishing" width="800" height="500" loading="lazy"></a>
+<figcaption>Google's guidance on generative AI content. Google Search Central, captured 9 December 2026.</figcaption>
+</figure>
+<p>Do show notes help SEO? They give search engines text to read for an audio or video episode. Notes that name the guest, the topic and the key topics in plain words are easier to find than notes made of filler. For a wider check of how new listeners find your show, see our <a href="/blog/podcast-growth-audit">podcast growth audit</a> checklist.</p>
+
+<h2 id="tool-or-chat-assistant">Should you use a show notes generator or ChatGPT?</h2>
+<p>Both make a first draft. The difference is control.</p>
+<ul>
+<li><strong>A podcast show notes generator</strong> is built into many recording and editing tools. Riverside's AI Show Notes page says: "Let AI do your podcast summaries, takeaways, chapters and show notes in one click." Tools that generate show notes this way save the copy and paste step, and they work from their own transcription.</li>
+<li><strong>A chat assistant</strong> such as ChatGPT or Claude takes your own prompt, so you can add the brief, the banned words and the [LINK NEEDED] rule. That control is what makes the edit fast.</li>
+</ul>
+<p>Whichever you use, the 10 checks stay the same. A free AI summarizer and a paid tool both produce text that needs a human read. If you use a tool, paste its output into the checklist as if it came from a chat. For where AI fits in the rest of the episode workflow, see our guide to <a href="/blog/ai-for-podcasters">AI for podcasters</a>.</p>
+
+<h2 id="how-many-podcasters-use-ai">How many podcasters use AI for show notes?</h2>
+<p>One survey gives a rough answer. RSS.com's Podcaster Insights Survey, published 12 November 2026, asked 195 podcasters in the second quarter of 2026. It found "56% are using or testing AI tools for their podcast." In its list of "the most common AI use cases", show notes or descriptions came second at 33%, after transcripts at 35%. The article does not say whether those shares are of all respondents or only of the AI users.</p>
+<figure>
+<a href="/blog/ai-podcast-show-notes/rss-ai-show-notes-survey.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-show-notes/rss-ai-show-notes-survey.webp" alt="Screenshot of RSS.com's Podcaster Insights Survey, at the list of AI uses, with show notes or descriptions at 33 percent and transcripts at 35 percent" width="800" height="500" loading="lazy"></a>
+<figcaption>RSS.com's 2026 survey of 195 creators. Captured 9 December 2026.</figcaption>
+</figure>
+<p>Read that number with care. It is one hosting company's survey, and 195 people do not speak for every podcaster. Among the people who answered, show notes were one of the most common jobs handed to AI. That makes the edit worth doing: notes that read like the host wrote them are the ones that look different from a tool's default output.</p>
+<p>SLK Media Agency is a done-for-you podcast growth agency. If you would rather hand the episode work over instead of editing AI drafts each week, that is the work we do.</p>
+
+<p class="bl-note">The prompt, the 10-point checklist and the before and after example are SLK Media Agency's own. The example show and guest are invented. Every quote in this article was read on the linked pages on 9 December 2026. Two of those pages are older: Spotify's writers' guide is dated 11 February 2022 and Transistor's review 5 September 2023.</p>

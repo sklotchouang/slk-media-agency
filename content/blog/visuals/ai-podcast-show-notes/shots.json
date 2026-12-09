@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://creators.spotify.com/resources/podcast-episode-descriptions",
+    "name": "spotify-episode-descriptions",
+    "width": 1280,
+    "height": 800,
+    "find": "make those first 90 characters really count"
+  },
+  {
+    "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+    "name": "google-ai-content-factcheck",
+    "width": 1280,
+    "height": 800,
+    "find": "manually factcheck and review all AI-generated content"
+  },
+  {
+    "url": "https://support.google.com/youtube/answer/9884579?hl=en",
+    "name": "youtube-chapters-rules",
+    "width": 1280,
+    "height": 800,
+    "find": "starts with 00:00"
+  },
+  {
+    "url": "https://podcasters.apple.com/support/subscription-best-practices",
+    "name": "apple-4000-characters",
+    "width": 1280,
+    "height": 800,
+    "find": "can feature up to 4000 characters"
+  },
+  {
+    "url": "https://rss.com/blog/?p=23559",
+    "name": "rss-ai-show-notes-survey",
+    "width": 1280,
+    "height": 800,
+    "find": "Show notes / descriptions"
+  }
+]

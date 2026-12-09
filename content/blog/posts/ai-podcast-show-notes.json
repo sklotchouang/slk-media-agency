@@ -1,0 +1,129 @@
+{
+  "status": "draft",
+  "title": "How to Write Podcast Show Notes With AI That Don't Sound Like AI: A Prompt, a 10-Point Checklist and a Before and After",
+  "shortTitle": "How to write podcast show notes with AI",
+  "seoTitle": "How to Write Podcast Show Notes With AI (Without Sounding Like AI)",
+  "description": "How to write podcast show notes with AI that don't sound like AI: a ChatGPT and Claude prompt, a 10-point edit checklist, Apple, Spotify and YouTube rules, and a before and after.",
+  "dek": "A show notes draft from ChatGPT or a built-in generator has habits you can name. Each one has a matching fix you can check in the editor.",
+  "topic": "ai",
+  "author": "rachel-davis",
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "image": {
+    "src": "/blog/ai-podcast-show-notes/header.webp",
+    "card": "/blog/ai-podcast-show-notes/card.webp",
+    "og": "/blog/ai-podcast-show-notes/og.jpg",
+    "alt": "Cover: A cream studio microphone on a stone plinth beside a printed show notes page marked up with red pencil, on terracotta, with the title How to write podcast show notes with AI."
+  },
+  "art": {
+    "kicker": "Platform pages read 9 Dec 2026",
+    "headline": "How to write podcast show notes with AI",
+    "accent": "with AI",
+    "cardTitle": "Before you publish",
+    "rows": [
+      [
+        "Prompt",
+        "note",
+        "Transcript only"
+      ],
+      [
+        "Edit",
+        "note",
+        "10 checks"
+      ],
+      [
+        "Spotify",
+        "note",
+        "First 90 characters"
+      ]
+    ]
+  },
+  "shortAnswer": {
+    "text": "To write podcast show notes with AI that don't sound like AI, give ChatGPT or Claude your timestamped transcript and a prompt that bans filler openers, stock phrases and invented links, then edit the draft before it goes live. Below are the copy-and-paste prompt, a 10-point edit checklist built on Spotify, Apple and YouTube's own rules, and a before and after edit shown line by line."
+  },
+  "toolkit": "show-notes-seo-pack",
+  "toolkitPitch": "This article gives you one show notes prompt and an edit checklist. The pack gives you 50 episode title formulas in 9 groups, show notes and YouTube description templates (blank and filled), and chapter formats with a keyword checklist for Apple, Spotify and YouTube.",
+  "faq": [
+    {
+      "q": "Can ChatGPT write podcast show notes?",
+      "a": "Yes, as a first draft. Give it the full transcript with timestamps, a short brief and a prompt that tells it to use only facts from the transcript. Then edit it. Transistor's 2023 review of AI show notes tools found them helpful for initial drafts, but said it still takes effort to choose the relevant content and edit it."
+    },
+    {
+      "q": "Is there an AI that can summarize a podcast?",
+      "a": "Yes. Chat assistants such as ChatGPT and Claude can summarize a pasted transcript, and many recording and editing tools have a built-in podcast summarizer. Riverside's AI Show Notes page, for example, offers summaries, takeaways, chapters and show notes in one click. Check any summary against the transcript before you publish it."
+    },
+    {
+      "q": "What should podcast show notes include?",
+      "a": "Most show notes have an episode description of two or three sentences, three to five key takeaways, chapters with timestamps, the links mentioned on air, a short guest bio and a call to action. Spotify's writers advise keeping the description to three sentences at most."
+    },
+    {
+      "q": "How long can podcast show notes be?",
+      "a": "Apple Podcasts says episode and show descriptions can feature up to 4,000 characters. Spotify's help page for formatting show notes gave no limit when we read it on 9 December 2026. Keep the full notes under 4,000 characters so they fit Apple."
+    },
+    {
+      "q": "How do you add chapters to a podcast on YouTube?",
+      "a": "List timestamps in the video description. YouTube Help says the first timestamp must start with 00:00, the video needs at least three timestamps in ascending order, and each chapter must be at least 10 seconds long."
+    },
+    {
+      "q": "Will Google penalize AI-generated show notes?",
+      "a": "Google's guidance on generative AI content says it is critical to manually fact-check and review all AI-generated content before publishing. It warns that generating many pages without adding value for users may violate its spam policies. Edited notes with real quotes and working links are what it asks for."
+    },
+    {
+      "q": "What is the difference between an episode description and show notes?",
+      "a": "The episode description is the short text at the top that a podcast app shows first. Show notes are the full text under the episode, which can add takeaways, chapters, links and a guest bio."
+    },
+    {
+      "q": "How do you see the show notes on a podcast?",
+      "a": "In most podcast apps, open the episode page and read the text under the title. On YouTube, show notes sit in the video description. Spotify notes that episode descriptions might look different on different platforms."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Spotify for Creators: How to write episode descriptions, according to Spotify writers",
+      "url": "https://creators.spotify.com/resources/podcast-episode-descriptions",
+      "note": "11 February 2022. Keep it short (three sentences, max); make those first 90 characters really count; Do and Don't lists including no generic filler language (In this episode...), do not summarize or spoil the episode, do not repeat the title, get feedback. Read on 9 December 2026"
+    },
+    {
+      "label": "Spotify Support: Formatting your show notes",
+      "url": "https://support.spotify.com/us/creators/article/formatting-your-show-notes/",
+      "note": "Rich text editor with bold, italic, lists and links, plus an HTML switch; for shows hosted elsewhere, HTML tags in RSS with https links only, h1 and h2, lists, paragraphs and line breaks; descriptions may look different on different platforms. No length limit stated. Read on 9 December 2026"
+    },
+    {
+      "label": "Apple Podcasts for Creators: Subscriptions best practices",
+      "url": "https://podcasters.apple.com/support/subscription-best-practices",
+      "note": "Episode and show descriptions can feature up to 4000 characters. Read on 9 December 2026"
+    },
+    {
+      "label": "YouTube Help: Video chapters",
+      "url": "https://support.google.com/youtube/answer/9884579?hl=en",
+      "note": "First timestamp starts with 00:00; at least three timestamps in ascending order; minimum chapter length 10 seconds; creators can opt out of automatic chapters. Read on 9 December 2026"
+    },
+    {
+      "label": "Google Search Central: Guidance on using generative AI content on your website",
+      "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+      "note": "It is critical to manually factcheck and review all AI-generated content for accuracy and trustworthiness before publishing; the review also applies to metadata; generating many pages without adding value for users may violate spam policies. Read on 9 December 2026"
+    },
+    {
+      "label": "Transistor: Best AI podcast tools",
+      "url": "https://transistor.fm/best-ai-podcast-tools/",
+      "note": "5 September 2023, Transistor Team. Tools were helpful in generating initial drafts of titles and show notes; it still requires effort to choose the relevant content and edit it. Read on 9 December 2026"
+    },
+    {
+      "label": "RSS.com: Podcaster Insights Survey",
+      "url": "https://rss.com/blog/?p=23559",
+      "note": "Published 12 November 2026; 195 respondents, Q2 2026. 56% using or testing AI tools; transcripts 35%, show notes or descriptions 33%. Read on 9 December 2026"
+    },
+    {
+      "label": "Riverside: AI Show Notes",
+      "url": "https://riverside.com/show-notes",
+      "note": "Let AI do your podcast summaries, takeaways, chapters and show notes in one click. Read on 9 December 2026"
+    }
+  ],
+  "neuron": {
+    "query": "397344d000e10547",
+    "keyword": "how to write podcast show notes with ai",
+    "score": 95,
+    "bestCompetitor": "Truth Work Media (truthworkmedia.com/ai-podcast-show-notes) 86",
+    "scoredAt": "2026-12-09"
+  }
+}
