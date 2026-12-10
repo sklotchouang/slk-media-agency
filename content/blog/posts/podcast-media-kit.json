@@ -1,0 +1,169 @@
+{
+  "status": "draft",
+  "title": "Podcast Media Kit Examples: 6 Real Kits Scored, Plus a Template With Worked Rates",
+  "shortTitle": "Podcast media kit examples and template",
+  "seoTitle": "Podcast Media Kit: 6 Real Examples and a Template (2026)",
+  "description": "Podcast media kit examples: six real kits checked against what sponsors look for, where each number comes from, and a one page template with rates worked out.",
+  "dek": "Most guides tell you what to put in a media kit. We opened six real ones instead, from a top US show to a small niche podcast, and checked each the way a sponsor would.",
+  "topic": "monetization",
+  "author": "claire-peter",
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "image": {
+    "src": "/blog/podcast-media-kit/header.webp",
+    "card": "/blog/podcast-media-kit/card.webp",
+    "og": "/blog/podcast-media-kit/og.jpg",
+    "alt": "Cover: 3D render of six podcast media kit sheets fanned on lavender, with check and cross badges, beside a card: Six real kits checked, download figure 4 of 6, dated or sourced 0 of 4, prices 0 of 6."
+  },
+  "art": {
+    "kicker": "Six real kits, read 10 Dec 2026",
+    "headline": "Podcast media kit examples, scored",
+    "accent": "scored",
+    "cardTitle": "Six real kits checked",
+    "rows": [
+      [
+        "Gave a download figure",
+        "note",
+        "4 of 6"
+      ],
+      [
+        "Dated it or named a source",
+        "note",
+        "0 of 4"
+      ],
+      [
+        "Prices on the page",
+        "note",
+        "0 of 6"
+      ]
+    ]
+  },
+  "shortAnswer": {
+    "text": "A podcast media kit is a short document, usually a one page PDF plus a web page, that tells sponsors, guests and press what your show is, who listens and how to work with you. When we checked six real kits on 10 December 2026, four gave a download figure, and none of the four dated it or named where it came from. Below is the scorecard for all six, and a one page template that fixes both, with rates worked out from published CPMs."
+  },
+  "toolkit": "sponsor-media-kit-guide",
+  "toolkitPitch": "This article shows what six real kits leave out and how to label your numbers. The guide walks you through what a sponsor checks in a media kit, page by page, with sourced rate ranges, rate card and media kit templates (worked and blank), and five sponsor pitch emails, so you can build your numbers sheet, rate card and one page kit in an afternoon.",
+  "faq": [
+    {
+      "q": "What is a podcast media kit?",
+      "a": "A short document, often a one page PDF plus a page on your website, that tells potential sponsors, guests and press what your show is, who listens, and how to work with you. The sponsor version adds ad options and prices."
+    },
+    {
+      "q": "What should a podcast media kit include?",
+      "a": "Show name, logo and a one line description; format and release schedule; host bio; average downloads per episode with the window, month and source; engagement numbers from Apple and Spotify; audience demographics; other channels such as a newsletter or YouTube; ad options and prices; past sponsors and reviews; and one named contact."
+    },
+    {
+      "q": "How long should a podcast media kit be?",
+      "a": "One page is enough for most shows. Put the core facts on that page and keep extra material, such as transcripts, clips, photos and press releases, in a linked folder. The same content can live as a page on your website."
+    },
+    {
+      "q": "Are podcast media kit templates free?",
+      "a": "Some are. Podbean offers a free sample kit after you enter your name and email. A template gives you the layout. The numbers, and the labels on them, are still yours to add."
+    },
+    {
+      "q": "Should a podcast media kit include prices?",
+      "a": "For a small show, yes. None of the six real kits we read listed a price, but those were mostly large or well known shows. A price worked out as downloads per episode times CPM divided by 1,000 saves a sponsor a step and shows you know your numbers."
+    },
+    {
+      "q": "What is the difference between a media kit and a press kit?",
+      "a": "A media kit is written for sponsors first and centres on audience numbers and ad options. A press kit is for journalists: a fact sheet, cover art, host photos and bios, press coverage and transcripts. Many shows use one kit for both and leave the ad options out of the press version."
+    },
+    {
+      "q": "How much does a podcast with 10,000 listeners make from one ad?",
+      "a": "Using Libsyn Ads' published CPM of $24 to $26 for a 60 second host-read spot, an episode with 10,000 downloads comes to $240 to $260 for one slot, before any network share. Listeners and downloads are not the same number, so price on downloads per episode and say so in your kit."
+    },
+    {
+      "q": "Does a small podcast need a media kit?",
+      "a": "For guests and press, yes, at any size. For paid sponsors, Buzzsprout's sponsor guide says a deal is not profitable to chase unless you consistently have at least 200 downloads per episode. Below that, keep the kit and leave the rate card out."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Buzzsprout: How to Get Podcast Sponsors [2026]",
+      "url": "https://www.buzzsprout.com/blog/get-podcast-sponsors",
+      "note": "What a media kit in a pitch email can include; at least 200 downloads per episode before a sponsorship deal is profitable; $18 CPM for a 30 second pre-roll and $25 for a 60 second mid-roll. Published 13 January 2026. Read on 10 December 2026"
+    },
+    {
+      "label": "The Podcast Host: Podcast Media Kit Examples, Tips, & Resources",
+      "url": "https://www.thepodcasthost.com/promotion/how-to-make-a-podcast-media-kit/",
+      "note": "Media kit versus press release, fact sheet sections, shared folder, examples including Civics 101. Last updated 24 October 2025. Read on 10 December 2026"
+    },
+    {
+      "label": "MillionPodcasts: How to Evaluate a Podcast Media Kit Before Buying",
+      "url": "https://www.millionpodcasts.com/blog/how-to-read-a-podcast-media-kit/",
+      "note": "Buyer checks (per-episode average from the last 90 days, measurement platform, audience fit, geography, implied CPM, returning sponsors) and red flags. Vendor guide, updated 17 August 2026. Read on 10 December 2026"
+    },
+    {
+      "label": "IAB Tech Lab: Podcast Technical Measurement Guidelines v2.3",
+      "url": "https://github.com/IABTechLab/Podcast-Technical-Measurement/blob/main/PTM-Guidelines_v2.3.md",
+      "note": "Download definition, 1 minute of content threshold, IP address and user agent for uniqueness, time frame to be disclosed to customers. Read on 10 December 2026"
+    },
+    {
+      "label": "Apple Podcasts for Creators: Listener analytics",
+      "url": "https://podcasters.apple.com/support/5392-listener-analytics",
+      "note": "Definitions of followers, listeners, engaged listeners (at least 20 minutes or 40% of an episode), plays, time listened, average consumption; at least five unique listeners before data shows. Read on 10 December 2026"
+    },
+    {
+      "label": "Spotify for Creators: Analytics glossary",
+      "url": "https://support.spotify.com/us/creators/article/analytics-glossary/",
+      "note": "Plays (at least 30 seconds on Spotify), downloads, audience, consumption time, followers. Read on 10 December 2026"
+    },
+    {
+      "label": "Spotify for Creators: Audience stats",
+      "url": "https://support.spotify.com/us/creators/article/audience-stats/",
+      "note": "Audience breakdowns: locations and platforms from Spotify and all platforms; genders and ages from Spotify only; per-episode audience view. Read on 10 December 2026"
+    },
+    {
+      "label": "Libsyn Ads: Podcast Advertising Rates",
+      "url": "https://advertising.libsyn.com/podcast-advertising-rates",
+      "note": "Host-read 60 second spots $24 to $26 CPM, 30 second spots $18 to $22; other ad units; Cost = Reach * CPM / 1000. Read on 10 December 2026"
+    },
+    {
+      "label": "The $100 MBA Show: Media kit",
+      "url": "https://100mba.net/media-kit",
+      "note": "Example kit: downloads, newsletter, demographics, ad options and packages with pricing on request, partners, testimonials. Read on 10 December 2026"
+    },
+    {
+      "label": "SiriusXM Media: Unwell Network (Call Her Daddy)",
+      "url": "https://www.siriusxmmedia.com/unwell-network",
+      "note": "Example network page: Call Her Daddy rank and audience facts (age, education, employment), ad formats, no prices. Read on 10 December 2026"
+    },
+    {
+      "label": "Her First 100K: Book me",
+      "url": "https://herfirst100k.com/book-me",
+      "note": "Example booking page: monthly downloads, audience size, sponsor options, testimonials, link to a downloadable media kit. Read on 10 December 2026"
+    },
+    {
+      "label": "Civics 101: Media kit",
+      "url": "https://www.civics101podcast.org/media-kit",
+      "note": "Example kit: lifetime downloads, top states, awards from 2018 and 2022, named contacts. Read on 10 December 2026"
+    },
+    {
+      "label": "Love and Luck: Press kit",
+      "url": "https://www.loveandluckpodcast.com/press-kit",
+      "note": "Example press kit: download milestones, trailer, promo clip, gallery, award finalist listing. Read on 10 December 2026"
+    },
+    {
+      "label": "The Web Project Guide Podcast: Media kit",
+      "url": "https://webproject.guide/podcast-media-kit/",
+      "note": "Example kit with no numbers: purpose, audience groups, host bios, cover art, contact. Read on 10 December 2026"
+    },
+    {
+      "label": "Podbean: Free Sample Podcast Media Kit",
+      "url": "https://www.podbean.com/free-podcast-media-kit",
+      "note": "Free sample kit with examples, a checklist and a sample; download after entering first name, last name and email. Read on 10 December 2026"
+    },
+    {
+      "label": "talks.co: 9 Podcast Media Kit Examples",
+      "url": "https://talks.co/p/podcast-media-kit-examples/",
+      "note": "Example list that names all six kits; every number in this article was taken from the kits' own pages, not from this list. Read on 10 December 2026"
+    }
+  ],
+  "neuron": {
+    "query": "4f98d4c02fdf008e",
+    "keyword": "podcast media kit",
+    "score": 88,
+    "bestCompetitor": "The Podcast Host (thepodcasthost.com/promotion/how-to-make-a-podcast-media-kit) 84",
+    "scoredAt": "2026-12-10"
+  }
+}

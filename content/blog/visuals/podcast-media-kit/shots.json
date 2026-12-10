@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://www.buzzsprout.com/blog/get-podcast-sponsors",
+    "name": "buzzsprout-media-kit-list",
+    "width": 1280,
+    "height": 800,
+    "find": "Your audience demographics"
+  },
+  {
+    "url": "https://100mba.net/media-kit",
+    "name": "100mba-media-kit",
+    "width": 1280,
+    "height": 800,
+    "find": "Pricing on request"
+  },
+  {
+    "url": "https://www.civics101podcast.org/media-kit",
+    "name": "civics101-media-kit",
+    "width": 1280,
+    "height": 800,
+    "find": "18 million"
+  },
+  {
+    "url": "https://podcasters.apple.com/support/5392-listener-analytics",
+    "name": "apple-listener-analytics",
+    "width": 1280,
+    "height": 800,
+    "find": "at least 20 minutes or 40% of an episode"
+  },
+  {
+    "url": "https://support.spotify.com/us/creators/article/audience-stats/",
+    "name": "spotify-audience-stats",
+    "width": 1280,
+    "height": 800,
+    "find": "Audience breakdowns"
+  },
+  {
+    "url": "https://advertising.libsyn.com/podcast-advertising-rates",
+    "name": "libsyn-ad-rates",
+    "width": 1280,
+    "height": 800,
+    "find": "60 second spots"
+  }
+]
