@@ -45,6 +45,8 @@ export default function MainLayout({ children }) {
         <SiteBehaviors />
         <MotionLayer />
         <CookieConsent />
+        {/* Show Peers pop-up. Off switch, timing and skipped pages live in the file itself. */}
+        <script src="/show-peers-popup.js" async />
         {/* re:tune chat widget. See OVERVIEW.md section 12 before changing this line.
             Plain async tag on purpose, not next/script: re:tune reads its own chat id
             from document.currentScript.src, which is null when a script is injected

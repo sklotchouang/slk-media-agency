@@ -716,6 +716,15 @@ One cosmetic leftover: a dead document called `05 Next steps, links and contact.
 
 `components/CookieConsent.js` is rendered in both layouts. It shows a cookie banner (Accept / Reject) and loads Google Analytics 4 ONLY after Accept; the choice is kept in localStorage (`slk-cookie-choice`) for 180 days. `GA_ID` at the top of the file is the GA4 measurement id; while it is empty the banner does not show and nothing loads. Page changes inside the site are counted by GA4's enhanced measurement (history events), so the component sends no manual page_view. The privacy policy (section 3) names Google Analytics. The numbers are read back on Samuel's PC by `D:\CLAUDE CODE\website-analytics` (the Website station in the command centre), together with Google Search Console.
 
+## 12b. The Show Peers pop-up (added 11 December 2026)
+
+A small corner card that links to Samuel's podcaster tool (`https://showpeers.slkmediaagency.com/?from=website-popup`). It all lives in one file, `public/show-peers-popup.js`: text, style, timing and off switch (`ON = false`). Both layouts load it, and so do the 14 `/resources/*` files and `/toolkits/podcast-strategy-report` (one script tag before `</body>`; a new standalone page needs the same tag).
+
+- Samuel's choices: corner card, shown when the visitor is leaving, gone for 30 days after a close or a click (localStorage `slk-show-peers-popup`).
+- Computer: the mouse leaves through the top of the window, after at least 3 seconds. Phone and tablet: 40% down the page.
+- Not shown on `/pricing`, `/thank-you`, `/payment-failed`, `/pre-call`, `/podcast-toolkits/thank-you`, `/privacy-policy` and `/terms-and-conditions` (the `SKIP` line), nor while the cookie question is open.
+- It sits above the sticky call bar, and above the chat bubble on a phone. It is drawn in a shadow root, so page styles cannot change it. It uses the Show Peers logo and colours, never the agency icon.
+
 ## 13. Maintaining this document (standing rule)
 
 This file is the handoff contract. It must stay accurate so a junior developer can pick up the project without asking questions.
