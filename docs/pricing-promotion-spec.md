@@ -104,3 +104,11 @@ All checkout links live in ONE place: `lib/checkout.js` in the website repo.
 ## History
 
 The promotion (21 October to 2 November 2026) and the Done For You line-up (2 to 25 November 2026) are in git history of this file and in the tag `pricing-backup-2026-10-21`. None of it may be quoted to a new prospect.
+
+## Test: one episode, five clips, $197 once (Samuel, 11 December 2026)
+
+- NOT a plan and not public. Only every second person who asks the price is offered it, for 40 people in all (production system Rule 244). The website menu, /pricing, the chatbot, the follow-ups and the call scripts never name it.
+- What it is: 5 finished clips from one episode, with a thumbnail and caption for each, one round of changes, sent as files within 5 business days of getting the episode. The buyer posts them. If they start a monthly plan within 30 days, the $197 comes off the first month.
+- Page: https://slkmediaagency.com/one-episode . Checkout: https://pay.myfundbox.com/OVP/?token=Q_EoYFoj2iwVezSBDCtnKg (checked 11 December 2026: $197.00, One-Off).
+- It is never called a trial in our copy. The plans and prices above are unchanged.
+- It passes if at least 2 of the 20 people offered it pay, and at least 1 of them starts a monthly plan within 30 days. Otherwise the page and the checkout come off.
