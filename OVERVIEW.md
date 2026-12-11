@@ -718,12 +718,13 @@ One cosmetic leftover: a dead document called `05 Next steps, links and contact.
 
 ## 12b. The Show Peers pop-up (added 11 December 2026)
 
-A small corner card that links to Samuel's podcaster tool (`https://showpeers.slkmediaagency.com/?from=website-popup`). It all lives in one file, `public/show-peers-popup.js`: text, style, timing and off switch (`ON = false`). Both layouts load it, and so do the 14 `/resources/*` files and `/toolkits/podcast-strategy-report` (one script tag before `</body>`; a new standalone page needs the same tag).
+A pop-up that links to Samuel's podcaster tool (`https://showpeers.slkmediaagency.com/?from=website-popup`). It all lives in one file, `public/show-peers-popup.js`: text, style, timing and off switch (`ON = false`). Both layouts load it, and so do the 14 `/resources/*` files and `/toolkits/podcast-strategy-report` (one script tag before `</body>`; a new standalone page needs the same tag).
 
-- Samuel's choices: corner card, shown when the visitor is leaving, gone for 30 days after a close or a click (localStorage `slk-show-peers-popup`).
+- Samuel's choices: shown when the visitor is leaving, gone for 30 days after a close or a click (localStorage `slk-show-peers-popup`).
 - Computer: the mouse leaves through the top of the window, after at least 3 seconds. Phone and tablet: 40% down the page.
 - Not shown on `/pricing`, `/thank-you`, `/payment-failed`, `/pre-call`, `/podcast-toolkits/thank-you`, `/privacy-policy` and `/terms-and-conditions` (the `SKIP` line), nor while the cookie question is open.
-- It sits above the sticky call bar, and above the chat bubble on a phone. It is drawn in a shadow root, so page styles cannot change it. It uses the Show Peers logo and colours, never the agency icon.
+- Size: the first version was a 348 px corner card and Samuel found it too small to be seen (same day). Now: a computer gets a big card in the middle (44% of the window, 640 to 1120 px) over a darkened page; a phone or tablet gets a panel over the bottom half, at most 75% of the height. Never cover a whole phone screen: Google can rank such pages lower. It closes with the X, "No thanks", Esc or a click on the dark area.
+- The chat button (`#retune-chat-button`) is hidden while the pop-up is open, and the pop-up does not open while the chat window is open. It is drawn in a shadow root, so page styles cannot change it. It uses the Show Peers logo and colours, never the agency icon.
 
 ## 13. Maintaining this document (standing rule)
 
