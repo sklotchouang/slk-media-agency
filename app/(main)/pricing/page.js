@@ -200,13 +200,16 @@ function monthlyOffer(name, description, price) {
   };
 }
 
+// A Service, never a Product: Google treats Product plus Offer as a shop item and asks for
+// shipping, returns, reviews and ratings (Search Console warnings, 12 Dec 2026).
 const structuredData = {
   '@context': 'https://schema.org',
-  '@type': 'Product',
+  '@type': 'Service',
   name: 'Podcast Content Production by SLK Media Agency',
   description:
     'Done-for-you podcast clip production, copywriting, and omnichannel distribution for podcasters who publish consistently.',
-  brand: { '@type': 'Brand', name: 'SLK Media Agency' },
+  serviceType: 'Podcast clip production',
+  provider: { '@type': 'Organization', name: 'SLK Media Agency', url: 'https://slkmediaagency.com/' },
   url: 'https://slkmediaagency.com/pricing',
   image: 'https://slkmediaagency.com/og-image.jpg',
   offers: [
