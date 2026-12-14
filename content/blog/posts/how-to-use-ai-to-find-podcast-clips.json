@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "published",
   "title": "How to Use AI to Find Podcast Clips: A Two-Pass Transcript Method With Prompts and a Clip Rubric",
   "shortTitle": "How to use AI to find podcast clips",
   "seoTitle": "How to Use AI to Find Podcast Clips (2 Prompts and a Rubric)",
@@ -7,8 +7,8 @@
   "dek": "A clip tool's score is one number. This method makes the AI show its working, so you can check every pick against the transcript before you cut.",
   "topic": "clips",
   "author": "rachel-davis",
-  "publishedAt": "2026-12-08",
-  "updatedAt": "2026-12-08",
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
   "image": {
     "src": "/blog/how-to-use-ai-to-find-podcast-clips/header.webp",
     "card": "/blog/how-to-use-ai-to-find-podcast-clips/card.webp",
