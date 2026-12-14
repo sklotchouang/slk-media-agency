@@ -1,0 +1,43 @@
+[
+  {
+    "url": "https://newsroom.spotify.com/2026-05-19/podcast-verification-trust-creators-listeners/",
+    "name": "spotify-impersonation-rule",
+    "width": 1280,
+    "height": 800,
+    "find": "impersonate another creator or host"
+  },
+  {
+    "url": "https://podcasters.apple.com/support/891-content-and-subscription-guidelines",
+    "name": "apple-rule-1-11",
+    "width": 1280,
+    "height": 800,
+    "find": "including synthetic voices"
+  },
+  {
+    "url": "https://support.google.com/youtube/answer/14328491",
+    "name": "youtube-own-voice-exemption",
+    "width": 1280,
+    "height": 800,
+    "find": "own voice to create voice overs or dubs"
+  },
+  {
+    "url": "https://elevenlabs.io/use-policy",
+    "name": "elevenlabs-consent-policy",
+    "width": 1280,
+    "height": 800,
+    "find": "explicit and informed consent"
+  },
+  {
+    "url": "https://help.descript.com/ai-speech/custom-speaker",
+    "name": "descript-consent-statement",
+    "width": 1280,
+    "height": 800,
+    "find": "explicit recorded authorization"
+  },
+  {
+    "url": "https://soundsprofitable.com/article/how-do-humans-feel-about-ai-voices-in-podcasting/",
+    "name": "sounds-profitable-ai-voices",
+    "width": 1280,
+    "height": 800
+  }
+]

@@ -1,0 +1,174 @@
+{
+  "status": "draft",
+  "title": "AI Voice Cloning for Podcasts: Whose Voice You Can Clone, the Consent Rules and a 2026 Platform Table",
+  "shortTitle": "AI voice cloning for podcasts",
+  "seoTitle": "AI Voice Cloning for Podcasts: Consent and Label Rules (2026)",
+  "description": "AI voice cloning on a podcast: when an AI voice clone of your own or a guest's voice is allowed, the consent ElevenLabs and Descript ask for, and Apple, Spotify and YouTube rules.",
+  "dek": "Fixing one sentence in your own cloned voice and cloning another host get very different treatment from the platforms. The difference starts with whose voice it is.",
+  "topic": "ai",
+  "author": "rachel-davis",
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "image": {
+    "src": "/blog/ai-voice-cloning-podcast/header.webp",
+    "card": "/blog/ai-voice-cloning-podcast/card.webp",
+    "og": "/blog/ai-voice-cloning-podcast/og.jpg",
+    "alt": "Cover: A podcast host speaks into a microphone beside a glowing see-through clone of herself. Tags: Your own: label on Apple; A guest: written permission; Anyone else: do not clone."
+  },
+  "art": {
+    "kicker": "Platform pages read 14 Dec 2026",
+    "headline": "AI voice cloning for podcasts",
+    "accent": "voice cloning",
+    "cardTitle": "Whose voice is it?",
+    "rows": [
+      [
+        "Your own",
+        "note",
+        "Label on Apple"
+      ],
+      [
+        "A guest",
+        "note",
+        "Written permission"
+      ],
+      [
+        "Anyone else",
+        "note",
+        "Do not clone"
+      ]
+    ]
+  },
+  "shortAnswer": {
+    "text": "You can use AI voice cloning on your podcast for your own voice, and for a guest's voice only with their written permission; Spotify says it removes shows that impersonate another creator or host without permission, AI voice cloning included. Apple Podcasts asks for a label on every synthetic voice, while YouTube needs none for a clone of your own voice used for voice-overs or dubs. Below are a use-by-use table of the rules, the consent step each cloning tool asks for, and a five-step workflow for fixing a misspoken line."
+  },
+  "toolkit": "podcast-ai-prompt-playbook",
+  "toolkitPitch": "This article covers the rules for AI voices. The playbook covers the words around them: a one-page voice brief you fill in once, 75 prompts in 8 groups with an example output for each, and a clip rubric card, so your titles, show notes and captions sound like your show.",
+  "faq": [
+    {
+      "q": "Is AI voice cloning illegal?",
+      "a": "None of the rules we read ban cloning your own voice. Cloning another living person's voice without consent breaks Spotify's impersonation rule and ElevenLabs' Prohibited Use Policy, and Apple's rule 1.7 bars content that infringes the right of publicity. Voice and publicity rights differ by country and state. This is not legal advice."
+    },
+    {
+      "q": "Is there an AI that can clone your voice for a podcast?",
+      "a": "Yes. ElevenLabs offers Instant Voice Cloning from about 1 to 2 minutes of audio and Professional Voice Cloning from 30 minutes or more. Descript builds a custom AI speaker from a recorded consent statement and uses it to regenerate misspoken lines."
+    },
+    {
+      "q": "How much audio do I need to clone a voice?",
+      "a": "ElevenLabs recommends approximately 1 to 2 minutes of clear audio for an instant clone. For a professional clone it calls 30 minutes the bare minimum and recommends closer to 2 to 3 hours. Record it with the microphone and room you use for episodes."
+    },
+    {
+      "q": "Is AI voice cloning for podcasts free?",
+      "a": "Not for a professional clone on ElevenLabs. Its guide says Free and Starter plans have no Professional Voice Cloning slots, and Creator and Pro plans have one. Check each tool's pricing page before you plan around a free tier."
+    },
+    {
+      "q": "Do I have to disclose a cloned voice on Apple Podcasts?",
+      "a": "Yes. Apple's rule 1.11 says creators using AI to generate audio, including synthetic voices, AI-generated hosts or AI replicas of real individuals, must prominently disclose it in the content and metadata for each episode and show. The rule states no exception for your own voice."
+    },
+    {
+      "q": "Does YouTube require a label if I clone my own voice?",
+      "a": "Not for voice-overs or dubs. YouTube Help lists cloning one's own voice to create voice overs or dubs among the uses that need no disclosure. A label is needed when realistic content makes a real person appear to say or do something they didn't do."
+    },
+    {
+      "q": "Will Spotify remove my podcast for using an AI voice?",
+      "a": "Spotify's 19 May 2026 post targets impersonation. It says Spotify will remove podcast shows and content that impersonate another creator or host's likeness without permission, and names AI voice cloning as one method. The post does not list a host's own cloned voice as a reason for removal, and Spotify's other platform rules still apply."
+    },
+    {
+      "q": "Can I use an AI voice for podcast ads?",
+      "a": "Yes, with a label on Apple Podcasts, because rule 1.11 covers synthetic voices. Listener reaction is a risk: Sounds Profitable's Podcast Landscape 2025 found 47% of people who had ever consumed a podcast said they would be less likely to keep listening to a favorite show with AI voices in its content or advertising."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Spotify Newsroom: Building a More Trusted Podcast Experience for Creators and Listeners",
+      "url": "https://newsroom.spotify.com/2026-05-19/podcast-verification-trust-creators-listeners/",
+      "note": "Published 19 May 2026. Spotify will remove podcast shows and content that impersonate another creator or host's likeness without permission, whether using AI voice cloning or any other method. Read on 14 December 2026"
+    },
+    {
+      "label": "Spotify: Platform Rules",
+      "url": "https://www.spotify.com/us/safetyandprivacy/platform-rules/",
+      "note": "Impersonation in order to deceive; manipulated and synthetic media presented as authentic. No AI label rule for podcasts. No date on the page. Read on 14 December 2026"
+    },
+    {
+      "label": "Spotify Newsroom: Spotify Strengthens AI Protections for Artists, Songwriters, and Producers",
+      "url": "https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/",
+      "note": "Published 25 September 2025. Music only: vocal impersonation allowed in music only when the impersonated artist has authorized it; DDEX AI disclosures in music credits. Does not mention podcasts. Read on 14 December 2026"
+    },
+    {
+      "label": "Apple Podcasts for Creators: Apple Podcasts Content Requirements",
+      "url": "https://podcasters.apple.com/support/891-content-and-subscription-guidelines",
+      "note": "Rule 1.4 impersonation, rule 1.7 rights including right of publicity, rule 1.11 AI-generated content including synthetic voices, rule 1.12 misleading use of AI. No date on the page. Read on 14 December 2026"
+    },
+    {
+      "label": "YouTube Help: Disclosing use of altered or synthetic content",
+      "url": "https://support.google.com/youtube/answer/14328491",
+      "note": "Disclosure for realistic content, including making a real person appear to say or do something they didn't do; no disclosure for cloning one's own voice to create voice overs or dubs, or for voice or audio repair; labels for non-music AI audio may appear in the expanded description. Read on 14 December 2026"
+    },
+    {
+      "label": "Acast: Use of AI in podcasting",
+      "url": "https://learn.acast.com/en/articles/9528133-use-of-ai-in-podcasting",
+      "note": "Dated 3 June 2026. Material portion disclosure, with AI translation and replicating a host's voice as examples; realistic non-material content including replacing one person's voice with another; ban on making a real person appear to say something they didn't. Read on 14 December 2026"
+    },
+    {
+      "label": "ElevenLabs Docs: Instant Voice Cloning",
+      "url": "https://elevenlabs.io/docs/product-guides/voices/voice-cloning/instant-voice-cloning",
+      "note": "Approximately 1 to 2 minutes of clear audio recommended; user must confirm the right and consent to clone the voice before saving. Read on 14 December 2026"
+    },
+    {
+      "label": "ElevenLabs Docs: Professional Voice Cloning",
+      "url": "https://elevenlabs.io/docs/product-guides/voices/voice-cloning/professional-voice-cloning",
+      "note": "30 minutes bare minimum, 2 to 3 hours recommended; voice verification with the same or similar equipment; no PVC slots on Free and Starter, one on Creator and Pro. Read on 14 December 2026"
+    },
+    {
+      "label": "ElevenLabs: Prohibited Use Policy",
+      "url": "https://elevenlabs.io/use-policy",
+      "note": "Last updated 9 October 2026. Bans cloning or impersonating the voice of any living individual without explicit and informed consent or other valid authorization; bans removing or concealing ElevenLabs watermarks. Read on 14 December 2026"
+    },
+    {
+      "label": "Descript Help: Create a custom voice clone",
+      "url": "https://help.descript.com/ai-speech/custom-speaker",
+      "note": "Explicit recorded authorization from the person whose voice will be used; consent statements must be in English. Read on 14 December 2026"
+    },
+    {
+      "label": "Descript Help: Change what a speaker said with Regenerate",
+      "url": "https://help.descript.com/hc/en-us/articles/13832955606413",
+      "note": "Replace misspoken words in the speaker's voice; needs an authorized custom AI speaker; English audio only; up to 250 characters per action. Read on 14 December 2026"
+    },
+    {
+      "label": "Sounds Profitable (Tom Webster): How Do Humans Feel About AI Voices In Podcasting?",
+      "url": "https://soundsprofitable.com/article/how-do-humans-feel-about-ai-voices-in-podcasting/",
+      "note": "Published 24 September 2025. Podcast Landscape 2025, US adults who have ever consumed a podcast: 47% less likely (28% much less likely), 21% more likely to keep listening to a favorite show with AI voices in content or advertising; 45% of 18 to 24 and 49% of 55+ less likely. No sample size given. Read on 14 December 2026"
+    },
+    {
+      "label": "Radio Ink: Edison's Evolving Ear finds limits to AI acceptance in audio",
+      "url": "https://radioink.com/?p=100016",
+      "note": "Published 28 January 2026. About a quarter of first-year listeners and one in five long-term listeners say they have tried a podcast narrated by an AI voice; no sample given. Read on 14 December 2026"
+    },
+    {
+      "label": "EU AI Act, Article 50: Transparency obligations (AI Act Explorer)",
+      "url": "https://artificialintelligenceact.eu/article/50/",
+      "note": "Paragraph 2 on machine-readable marking of synthetic audio; paragraph 4 on deep fakes and the limit for evidently artistic, creative, satirical or fictional work; applies from 2 August 2026. Read on 14 December 2026"
+    },
+    {
+      "label": "Semafor: Journalist Evan Ratliff's new podcast spotlights the deceptive power of AI voice clones",
+      "url": "https://www.semafor.com/article/07/02/2024/journalist-evan-ratliff-new-podcast-deceptive-power-of-ai-voice-clones",
+      "note": "Reed Albergotti, updated 2 July 2024. Ratliff spent six months tricking people into speaking to an AI clone of his voice for the podcast Shell Game. Read on 14 December 2026"
+    },
+    {
+      "label": "Wondercraft: Free AI Podcast Generator",
+      "url": "https://www.wondercraft.ai/tools/ai-podcast-generator",
+      "note": "Page title: Free AI Podcast Generator: Make a Podcast in Minutes. Read on 14 December 2026"
+    },
+    {
+      "label": "HeyGen: AI Podcast Generator",
+      "url": "https://www.heygen.com/tool/ai-podcast-generator",
+      "note": "Turns any topic, URL, or PDF into a two-host video podcast led by lifelike AI hosts. Read on 14 December 2026"
+    }
+  ],
+  "neuron": {
+    "query": "27e375e3b4a21047",
+    "keyword": "ai voice cloning podcast",
+    "score": 78,
+    "bestCompetitor": "Async (async.com/voice-cloning) 74",
+    "scoredAt": "2026-12-14"
+  }
+}
