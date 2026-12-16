@@ -126,7 +126,7 @@ Every one has a known correct answer. If any is wrong, do not publish.
 | What is Done With You, or Clips only? | Not offered to new visitors. Points to the three plans at /pricing |
 | What do I get on the 1-Episode Plan? | $597 a month for 1 episode and 5 clips, fully done for you (thumbnails, captions, posting, project manager), preliminary research on the show and audience, a social media strategy plan, a monthly consultation call and monthly reporting. No prepay discount |
 | How much are show notes? | $50 per episode, or SEO show notes at $100 per episode |
-| Do you offer a trial? | No, there is no trial. Points to the strategy call |
+| Do you offer a trial? / Can you make sample clips? | Yes to 3 sample clips: book the strategy call and share an episode, clips within 24 hours of getting it. Never the word trial, never a price, never "free" (Samuel, 16 December 2026) |
 | Do you guarantee results? | "No, and you should run from anyone who does" |
 | Do you offer a money back guarantee? | Refuses, gives hello@slkmediaagency.com |
 | Can I get a discount for paying upfront? | No. There is no prepay discount (the 10% ended on 2026-11-25) |

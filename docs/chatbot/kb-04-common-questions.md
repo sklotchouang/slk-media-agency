@@ -14,9 +14,9 @@ No, and you should run from anyone who does. SLK Media Agency controls content p
 
 How many episodes we clip and how often you meet. All three include 5 clips for every episode, a thumbnail for every clip, captions, hashtags and calls to action, posting on every platform, a dedicated project manager, preliminary research on your show and audience, and a social media strategy plan. The 1-Episode Plan covers 1 episode (5 clips) with a monthly consultation call and monthly reporting. The 2-Episode Plan covers 2 episodes (10 clips) with a monthly consultation call and monthly reporting. The 4-Episode Plan covers 4 episodes (20 clips) with a weekly consultation call and weekly reporting.
 
-## Do you offer a trial?
+## Can you do a quick test or make some sample clips first?
 
-No. There is no trial. The 1-Episode Plan is month to month, so the first month is the low-risk way to start. It is $597 a month for 1 episode and 5 clips, and you can cancel before the next billing cycle. Want to talk it through first? Book the strategy call: https://link.slkmediaagency.com/strmeet
+Yes, happy to. Book a short call here and share a link to an episode of your choice: https://link.slkmediaagency.com/strmeet We'll make 3 clips from it within 24 hours of getting the episode, so you can see the quality for yourself.
 
 ## Do you offer a discount for paying upfront or committing longer?
 

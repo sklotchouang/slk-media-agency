@@ -83,7 +83,7 @@ All checkout links live in ONE place: `lib/checkout.js` in the website repo.
 - Done For You Starter ($997, 10 clips), Done For You ($1,597, 20 clips) and Done For You Plus ($1,897, dropped entirely).
 - Their checkouts (tokens nqEFAw0ZzvYeM2sHwa0ABw, YqnycQ4nQ-hWYXg64XvGBg, xAlmD9YT1xUcuR5nBQPv_g) are off the website and are never sent to a new prospect.
 - Existing clients on these plans keep them.
-- The 10-day trial ($497) and "Clips only" (the client posts the clips) are also retired for new prospects (Samuel, 25 November 2026). If someone asks for a trial: Monthly Show is month to month, so the first month is the low-risk way to start.
+- The 10-day trial ($497) and "Clips only" (the client posts the clips) are also retired for new prospects (Samuel, 25 November 2026). If someone asks for a trial: Monthly Show is month to month, so the first month is the low-risk way to start. Since 16 December 2026 (Samuel) a prospect who asks for a trial, a test or sample clips gets a yes instead: they send a link to an episode of their choice and we make 3 clips from it in Clip Studio within 24 hours, at no price (never called free, never the word trial).
 
 ## Honor rule for leads already quoted a promotion price (until 30 November 2026, unchanged)
 
@@ -95,7 +95,7 @@ All checkout links live in ONE place: `lib/checkout.js` in the website repo.
 
 ## Not changed
 
-- The 10-day trial ($497) is RETIRED for new prospects (Samuel, 25 November 2026). Never offer it, even when asked. If someone asks for a trial, the answer is: There is no trial. Monthly Show is month to month, so the first month is the low-risk way to start.
+- The 10-day trial ($497) is RETIRED for new prospects (Samuel, 25 November 2026). Never offer it, even when asked. If someone asks for a trial, the answer is: There is no trial. Monthly Show is month to month, so the first month is the low-risk way to start. Since 16 December 2026 (Samuel) a prospect who asks for a trial, a test or sample clips gets a yes instead: they send a link to an episode of their choice and we make 3 clips from it in Clip Studio within 24 hours, at no price (never called free, never the word trial).
 - The Custom Social Media Strategy Report is $103.55.
 - No free work. No guarantees of views, downloads or sponsors. Never say "spots left".
 - Never say or imply that AI makes the clips.
