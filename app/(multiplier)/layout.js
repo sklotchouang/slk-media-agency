@@ -1,6 +1,7 @@
 import SiteBehaviors from '../../components/SiteBehaviors';
 import MotionLayer from '../../components/MotionLayer';
 import CookieConsent from '../../components/CookieConsent';
+import SiteChat from '../../components/SiteChat';
 import cssAssets from '../../components/cssAssets.json';
 import { fontClassNames } from '../../components/fonts';
 
@@ -47,17 +48,8 @@ export default function MultiplierLayout({ children }) {
         <CookieConsent />
         {/* Show Peers pop-up. Off switch, timing and skipped pages live in the file itself. */}
         <script src="/show-peers-popup.js" async />
-        {/* re:tune chat widget. See OVERVIEW.md section 12 before changing this line.
-            Plain async tag on purpose, not next/script: re:tune reads its own chat id
-            from document.currentScript.src, which is null when a script is injected
-            dynamically. async, not defer (20 Oct 2026): a deferred script holds back
-            DOMContentLoaded, so when retune.so stalls the whole page hangs and a
-            /pricing#build link never reaches the calculator. Remove this line to take
-            the chatbot off the site. */}
-        <script
-          src="https://retune.so/api/script/chat.js?id=11f1a60b-aefa-d040-a8a7-3b547bcdc15e"
-          async
-        />
+        {/* Website chat (Iris), our own since 16 Dec 2026. See OVERVIEW.md section 12. */}
+        <SiteChat />
       </body>
     </html>
   );

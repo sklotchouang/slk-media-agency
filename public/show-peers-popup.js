@@ -36,10 +36,7 @@
   }
   // Someone typing to the chatbot is not interrupted.
   function chatting() {
-    return [].some.call(document.querySelectorAll('iframe[src*="retune"]'), function (f) {
-      var r = f.getBoundingClientRect();
-      return r.height > 100 && r.width > 100 && r.top < window.innerHeight && getComputedStyle(f).visibility !== 'hidden';
-    });
+    return document.body.dataset.siteChat === 'open'; // set by components/SiteChat.js
   }
   function allowed() {
     return !host && !away() && shownOn !== location.pathname && !SKIP.test(location.pathname) &&
@@ -100,7 +97,7 @@
     // wait a moment, so the browser follows the link before the card is gone
     root.querySelector('.a').addEventListener('click', function () { remember(); setTimeout(remove, 100); });
     chatOff = document.createElement('style');
-    chatOff.textContent = '#retune-chat-button{display:none!important}';
+    chatOff.textContent = '#slk-chat-launcher{display:none!important}';
     document.head.appendChild(chatOff);
     document.body.appendChild(host);
     if (panel) return;

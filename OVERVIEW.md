@@ -136,7 +136,7 @@ slk-media-agency/
     pack-screens.mjs       One-off: compresses before/after screenshots into docs/screens
   docs/
     screens/               Before/after WebP screenshots referenced by DESIGN.md
-    chatbot/               Source of truth for the re:tune website chatbot (see section 12). Not shipped to the browser.
+    chatbot/               Source of truth for the website chatbot prompt (see section 12). Not shipped to the browser.
   slkwebsitechatbotknowledge.md  The verified fact-gather the chatbot content was built from (see section 12)
   next.config.mjs          301 redirects from old .html URLs + rewrites that serve the static HTML pages at clean URLs
   README.md                Short quick-start
@@ -621,6 +621,17 @@ What was deliberately **kept**, because it is real and verifiable rather than an
 ---
 
 ## 12. The website chatbot (LIVE)
+
+**Since 16 December 2026 the chat is our own code, not re:tune.** re:tune failed on every message (it needs a working OpenAI key for each one, and Samuel did not want OpenAI), so Samuel asked for our own chat. How it works now:
+
+- `components/SiteChat.js`: the chat box (Iris). Loaded in both root layouts. Launcher `public/chat/launcher.png` (the old re:tune icon), Iris photo `public/chat/iris.webp` (the same picture re:tune used). The conversation lives in the tab's sessionStorage. While open it sets `<body data-site-chat="open">`, which `public/show-peers-popup.js` reads so its pop-up never covers a chat; the pop-up hides `#slk-chat-launcher` while it shows.
+- `app/api/chat/route.js`: the server route. Claude Sonnet 5.5 (`claude-sonnet-5-5`, Samuel's choice), thinking off, effort low, 600 token cap, prompt cached 5 minutes. Only slkmediaagency.com and localhost may call it. At most 8 visitor messages per conversation and 30 per visitor (hashed IP) per day.
+- **Spend cap: $10 a month (Samuel, 16 Dec 2026).** Before each paid call the route books a 5 cent reserve in the sales system database (Supabase project `mkejpwglqbefrzotynsm`, tables `site_chat_month` and `site_chat_visitor`, functions `site_chat_reserve` and `site_chat_settle`, SQL in `docs/chatbot/site-chat-migration.sql`), then settles it to the real cost. If the month is full, or the database cannot be reached, no paid call is made and the visitor gets the strategy call link. Measured: 2 cents a message on average (4 cents for the first two test messages).
+- Keys live in Vercel project settings (production): `ANTHROPIC_API_KEY`, `SUPABASE_URL`, `SUPABASE_SERVICE_KEY`, `SITE_CHAT_MONTHLY_CAP_USD` (10). Never in the repo.
+- The prompt still comes from `docs/chatbot`. Edit those files, run `node docs/chatbot/build-prompt.js`, and commit: it rewrites `01-base-prompt.md` and `lib/siteChatPrompt.js` (base prompt plus restrictions). No more pasting into re:tune.
+- To see this month's spend: `select * from site_chat_month;` in that database.
+
+Everything below this line is the re:tune history, kept for reference. The re:tune script tag is gone from both layouts.
 
 **2026-11-25, per-episode pricing:** `kb-01`, `kb-02`, `kb-04`, `kb-05`, `_persona.md` and `02-restrictions.md` rewritten for Monthly Show / Biweekly Show / Weekly Show (no prepay, no clips only, checkout described as not live yet). Rebuilt and pasted into re:tune from commit 92d13c7; verified after reload: Base Prompt 32,655 characters, Restrictions 7,362. When the Myfundbox links go into `lib/checkout.js`, update the "not live yet" lines in kb-01 and 02-restrictions, rebuild and re-paste.
 
