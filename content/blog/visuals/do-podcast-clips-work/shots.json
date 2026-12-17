@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://soundsprofitable.com/article/the-front-door/",
+    "name": "sounds-profitable-front-door",
+    "width": 1280,
+    "height": 800,
+    "find": "Clips lead me to"
+  },
+  {
+    "url": "https://soundsprofitable.com/research/the-podcast-atlas/",
+    "name": "podcast-atlas-method",
+    "width": 1280,
+    "height": 800,
+    "find": "n=5,061"
+  },
+  {
+    "url": "https://support.spotify.com/us/creators/article/clips/",
+    "name": "spotify-clips-analytics",
+    "width": 1280,
+    "height": 800,
+    "find": "Plays from clips"
+  },
+  {
+    "url": "https://support.google.com/youtube/answer/14075157?hl=en",
+    "name": "youtube-related-video",
+    "width": 1280,
+    "height": 800,
+    "find": "advanced feature access"
+  },
+  {
+    "url": "https://alitu.com/creator/video-clips-prevent-listening-to-episodes/",
+    "name": "alitu-clips-survey",
+    "width": 1280,
+    "height": 800,
+    "find": "74% of indie podcasters"
+  }
+]

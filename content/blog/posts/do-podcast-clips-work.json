@@ -1,0 +1,125 @@
+{
+  "status": "draft",
+  "title": "Do Podcast Clips Work? What the 2026 Data Says, and a 30-Day Test for Your Show",
+  "shortTitle": "Do podcast clips work? The 2026 data, read carefully",
+  "seoTitle": "Do Podcast Clips Work? What the 2026 Data Says",
+  "description": "Do podcast clips work? About a third of clip viewers say clips often lead them to a show (Podcast Atlas 2026). What the data says, and how to test your own clips.",
+  "dek": "One 2026 survey gives two very different answers to this question, depending on which column you read. Here is the one to plan around, what makes a clip send people to the full episode, and how to check it on your own show.",
+  "topic": "clips",
+  "author": "natalie-nicholas",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "image": {
+    "src": "/blog/do-podcast-clips-work/header.webp",
+    "card": "/blog/do-podcast-clips-work/card.webp",
+    "og": "/blog/do-podcast-clips-work/og.jpg",
+    "alt": "Cover: A phone on a dark walnut desk plays a podcast clip, and a thread of amber light runs from it to a studio microphone, beside the title Do podcast clips work? Read the smaller number."
+  },
+  "art": {
+    "kicker": "The Podcast Atlas 2026, read 17 Dec 2026",
+    "headline": "Do podcast clips work? Read the smaller number",
+    "accent": "Read the smaller number",
+    "cardTitle": "What clip viewers say",
+    "rows": [
+      [
+        "Often lead to a show",
+        "note",
+        "33%"
+      ],
+      [
+        "At least sometimes",
+        "note",
+        "84%"
+      ],
+      [
+        "Often watch the episode",
+        "note",
+        "30%"
+      ]
+    ]
+  },
+  "shortAnswer": {
+    "text": "Yes, for discovery, but less than the headlines suggest. In Sounds Profitable's Podcast Atlas 2026, about a third of clip viewers said clips often or always lead them to watch an episode or become a regular listener; the 84% figure counts anyone who said \"at least sometimes\". Below is the full table with who answered each question, a side by side of clips that open an episode and clips that replace it, and a 30-day test with a weekly log to measure your own clips."
+  },
+  "toolkit": "clip-formula",
+  "toolkitPitch": "A clip can only send people to your show if the moment holds up. If an AI tool cuts your clips, the kit helps you keep, fix or bin every clip it hands you: 2 gates and 6 fault points on one page, fix cards for OpusClip, Descript, Riverside and Vizard, and three printable worksheets.",
+  "faq": [
+    {
+      "q": "Do podcast clips bring in new listeners?",
+      "a": "Some of them. In Sounds Profitable's Podcast Atlas 2026, 33% of clip viewers said clips often or always lead them to become regular listeners of a show, and 30% said clips often or always lead them to watch a specific episode. These are survey answers, not tracked behaviour, so test your own clips too."
+    },
+    {
+      "q": "Why do some articles say 84% of clip viewers become listeners?",
+      "a": "That figure counts everyone who said clips lead them to become regular listeners \"at least sometimes\", so it includes everyone who answered only \"sometimes\". The study's author, Tom Webster, writes that it is not an 80% conversion rate and points to the often or always figure, roughly a third."
+    },
+    {
+      "q": "Do podcast clips steal listeners from the full episode?",
+      "a": "They can if the clip gives the whole story away. In a newsletter poll by Alitu, 26% of indie podcasters who answered said clips can reduce long-form listening, while 74% said clips encourage full listens. Clips that name the show, point to the episode and leave one question open are built to send people on."
+    },
+    {
+      "q": "How long should a podcast clip be?",
+      "a": "It depends on the platform. Spotify accepts clips between 15 and 90 seconds, one per episode, as an MP4 or MOV file up to 1 GB. On other platforms, keep each clip to one complete thought and compare lengths against your own completion numbers."
+    },
+    {
+      "q": "How do I measure whether my podcast clips work?",
+      "a": "On Spotify, compare plays from clips (plays within 24 hours of someone viewing your clip) with clip impressions. On YouTube Shorts, add a related video link to the full episode. Everywhere else, track link clicks and downloads in the days after you post, against a baseline from before you started."
+    },
+    {
+      "q": "Do clips work for an audio-only podcast?",
+      "a": "Yes, with more work. Pair the audio with burned-in captions over a still image or a moving waveform, and put the show name on screen. The opening seconds and the on-screen text carry more of the load without video."
+    },
+    {
+      "q": "Is podcast clipping illegal?",
+      "a": "Clipping your own podcast is fine. Clipping someone else's show without the owner's permission can break copyright law and platform rules, so ask the owner first. This is not legal advice."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Sounds Profitable: The Podcast Atlas, Part 3: The Front Door (Tom Webster)",
+      "url": "https://soundsprofitable.com/article/the-front-door/",
+      "note": "Dated 15 July 2026. 89% of podcast listeners watch clips on at least one social platform at least sometimes, 72% often or always. Clips lead me to watch a specific episode: 30% often or always, 81% at least sometimes; become a regular listener: 33% and 84%. 74% give clips full or near-full attention. Cues: creator mentions it and on-screen title (43% each), sense something is missing (41%). Quotes on the 80% figure not being a conversion rate and \"The job is discovery, not the close\". Read on 17 December 2026"
+    },
+    {
+      "label": "Sounds Profitable: The Podcast Atlas: A Map of the Creator Ecosystem",
+      "url": "https://soundsprofitable.com/research/the-podcast-atlas/",
+      "note": "Dated 1 July 2026. Sample n=5,061 US adults 18 and older who used at least one ad-supported creator or media platform in the past 30 days; reported unweighted; field dates not stated. Read on 17 December 2026"
+    },
+    {
+      "label": "Sounds Profitable: 73% of Podcast Listeners Would Follow Creators Across Formats (press release)",
+      "url": "https://soundsprofitable.com/press-release/73-of-podcast-listeners-would-follow-creators-across-formats-according-to-new-sounds-profitable-research/",
+      "note": "Dated 26 June 2026. Release of The Podcast Atlas; states the 84% \"at least sometimes\" figure. Read on 17 December 2026"
+    },
+    {
+      "label": "Alitu: Are Video Clips Stealing Your Podcast Listeners? (Katie Paterson)",
+      "url": "https://alitu.com/creator/video-clips-prevent-listening-to-episodes/",
+      "note": "Dated 18 December 2025. Newsletter poll: 74% of indie podcasters said clips encourage full listens, 26% said clips can reduce long-form listening; sample size not given. Read on 17 December 2026"
+    },
+    {
+      "label": "Spotify for Creators: Clips",
+      "url": "https://support.spotify.com/us/creators/article/clips/",
+      "note": "Clips 15 to 90 seconds, up to 1 GB, MP4 or MOV, one clip per episode. Analytics under Analytics, then Discovery. Impressions: times a Spotify user saw the clip in the last 30 days. Plays from clips: active watches or listens within 24 hours of viewing the clip. Read on 17 December 2026"
+    },
+    {
+      "label": "YouTube Help: Add a related video to your YouTube Shorts",
+      "url": "https://support.google.com/youtube/answer/14075157?hl=en",
+      "note": "Steps in YouTube Studio; the linked video must be public or unlisted; only available with advanced feature access; shows as a clickable link below the channel handle in the Shorts player. Read on 17 December 2026"
+    },
+    {
+      "label": "Edison Research via Sounds Profitable: Video Podcasts Now More Popular Than Audio-Only Among First-Year Consumers",
+      "url": "https://soundsprofitable.com/press-release/video-podcasts-now-more-popular-than-audio-only-among-first-year-consumers-findings-from-the-evolving-ear-webinar/",
+      "note": "Dated 28 January 2026. 72% of first-years and 68% of long-timers say they started listening to the audio-only version after discovering the video version. About video episodes, not clips. Read on 17 December 2026"
+    },
+    {
+      "label": "SLK Media Agency: Pricing",
+      "url": "https://slkmediaagency.com/pricing",
+      "note": "1-Episode Plan $597 a month: 1 episode and 5 clips a month, captions, hashtags and calls to action for every clip, every clip posted for you on your social media platforms. The page says \"We pick the best moments\". Read on 17 December 2026"
+    }
+  ],
+  "neuron": {
+    "query": "9090087275fb2179",
+    "keyword": "do podcast clips work",
+    "score": 85,
+    "bestCompetitor": "Castmagic (castmagic.io/blog/podcast-clips-for-social-media) 77",
+    "scoredAt": "2026-12-17"
+  }
+}
