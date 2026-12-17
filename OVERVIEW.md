@@ -37,7 +37,7 @@ These links, along with all copy, pricing, and legal identifiers, are treated as
 | Fonts | Inter via `next/font/google` | Self-hosted at build, no Google CDN request. See `components/fonts.js`. |
 | Icons | Font Awesome 6.4 via CDN | Loaded in both layouts from cdnjs. |
 | Smooth scroll | Lenis | Runtime JS dependency beyond React/Next. |
-| Accessible UI parts | Base UI (`@base-ui/react`, MIT, pinned 1.9.0) | Added 2026-12-17. Unstyled, so the site's own CSS stays. Used only for the two picture viewers on `/podcast-toolkits` (Dialog, through `components/Lightbox.js`), so it loads on that page only (about 30 KB gzipped). No Tailwind, no shadcn/ui (Samuel, 2026-12-17). The FAQ accordion and the mobile menu stay hand-made in `SiteBehaviors.js` on purpose (Samuel's choice, 2026-12-17). |
+| Accessible UI parts | Base UI (`@base-ui/react`, MIT, pinned 1.9.0) | Added 2026-12-17. Unstyled, so the site's own CSS stays. Used only for the two picture viewers on `/podcast-toolkits` (Dialog, through `components/Lightbox.js`), so it loads on that page only (the chunk that holds it is about 30 KB gzipped, an upper bound for what it adds). No Tailwind, no shadcn/ui (Samuel, 2026-12-17). The FAQ accordion and the mobile menu stay hand-made in `SiteBehaviors.js` on purpose (Samuel's choice, 2026-12-17). |
 | Motion | Custom DOM-driven layer | IntersectionObserver + CSS/WAAPI transforms. No Framer Motion, no GSAP. See `components/MotionLayer.js`. |
 | Image tooling (dev only) | sharp | Optimizes generated art. Not shipped to the browser. |
 | Screenshot tooling (dev only) | puppeteer | For the visual verification loop. See section 8. |
