@@ -10,6 +10,12 @@ import { useEffect, useRef, useState } from 'react';
 const GREETING =
   "Hi, I'm Iris, SLK Media Agency's assistant. Ask me anything about our services, pricing or how it works.";
 const STORE = 'slk-site-chat-v1';
+// One random id per conversation (per browser tab). The server saves the thread under it
+// (Rule 251 in the sales system), so Samuel can read it on the Website chats page.
+const newId = () =>
+  typeof crypto !== 'undefined' && crypto.randomUUID
+    ? crypto.randomUUID()
+    : 'xxxxxxxx-xxxx-4xxx-8xxx-xxxxxxxxxxxx'.replace(/x/g, () => ((Math.random() * 16) | 0).toString(16));
 const URL_RE = /(https?:\/\/[^\s<>"')]+)/g;
 
 function Linked({ text }) {
@@ -34,26 +40,31 @@ export default function SiteChat() {
   const [msgs, setMsgs] = useState([]);
   const [draft, setDraft] = useState('');
   const [busy, setBusy] = useState(false);
+  const [convId, setConvId] = useState(null);
   const listRef = useRef(null);
   const inputRef = useRef(null);
 
   useEffect(() => {
+    let id = null;
     try {
       const saved = JSON.parse(sessionStorage.getItem(STORE) || 'null');
       if (saved && Array.isArray(saved.msgs)) {
         setMsgs(saved.msgs);
         setOpen(!!saved.open);
+        if (typeof saved.id === 'string') id = saved.id;
       }
     } catch {}
+    setConvId(id || newId());
   }, []);
 
   useEffect(() => {
+    if (!convId) return;
     try {
-      sessionStorage.setItem(STORE, JSON.stringify({ msgs, open }));
+      sessionStorage.setItem(STORE, JSON.stringify({ msgs, open, id: convId }));
     } catch {}
     if (open) document.body.dataset.siteChat = 'open';
     else delete document.body.dataset.siteChat;
-  }, [msgs, open]);
+  }, [msgs, open, convId]);
 
   useEffect(() => {
     if (listRef.current) listRef.current.scrollTop = listRef.current.scrollHeight;
@@ -67,7 +78,7 @@ export default function SiteChat() {
     if (e) e.preventDefault();
     const text = draft.trim();
     if (!text || busy) return;
-    const next = [...msgs, { role: 'user', content: text.slice(0, 1000) }];
+    const next = [...msgs, { role: 'user', content: text.slice(0, 1000), at: new Date().toISOString() }];
     setMsgs(next);
     setDraft('');
     setBusy(true);
@@ -76,7 +87,7 @@ export default function SiteChat() {
       const res = await fetch('/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ messages: next }),
+        body: JSON.stringify({ messages: next, conversationId: convId, page: window.location.pathname }),
       });
       const data = await res.json().catch(() => null);
       answer = (data && data.reply) || null;
@@ -85,6 +96,7 @@ export default function SiteChat() {
       ...next,
       {
         role: 'assistant',
+        at: new Date().toISOString(),
         content:
           answer ||
           'Sorry, something went wrong. Please try again, or book a short call here: https://link.slkmediaagency.com/strmeet',
@@ -154,7 +166,12 @@ export default function SiteChat() {
               </svg>
             </button>
           </form>
-          <p className="slkc-foot">Answers are written by AI and may be wrong.</p>
+          <p className="slkc-foot">
+            Answers are written by AI and may be wrong. Chats are saved to help us reply.{' '}
+            <a href="/privacy-policy" target="_blank" rel="noopener">
+              Privacy policy
+            </a>
+          </p>
         </section>
       )}
     </>
@@ -189,5 +206,6 @@ const CSS = `
 #slk-chat .slkc-form button{width:40px;border:0;border-radius:10px;background:#4cb2f0;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
 #slk-chat .slkc-form button:disabled{opacity:.45;cursor:default}
 #slk-chat .slkc-foot{margin:0;padding:0 10px 8px;background:#fff;font-size:11px;color:#7b8794;text-align:center}
+#slk-chat .slkc-foot a{color:#2b7fb8;text-decoration:underline}
 @media (max-width:480px){#slk-chat{right:0;bottom:0;width:100%;height:100dvh;border-radius:0}}
 `;

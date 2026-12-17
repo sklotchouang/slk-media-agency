@@ -2,7 +2,7 @@
 
 Built 1 September 2026. Read `OVERVIEW.md` section 12 first for the full picture.
 
-**16 December 2026: re:tune is no longer used.** The site runs its own chat (`components/SiteChat.js`, `app/api/chat/route.js`) on Claude Sonnet 5.5 with a $10 a month cap. The files in this folder are still the prompt: edit them, run `node docs/chatbot/build-prompt.js` (it writes `01-base-prompt.md` and `lib/siteChatPrompt.js`), and commit. Nothing is pasted anywhere. The re:tune notes below are history.
+**16 December 2026: re:tune is no longer used.** The site runs its own chat (`components/SiteChat.js`, `app/api/chat/route.js`) on Claude Sonnet 5.5 with a $10 a month cap. The files in this folder are still the prompt: edit them, run `node docs/chatbot/build-prompt.js` (it writes `01-base-prompt.md` and `lib/siteChatPrompt.js`), and commit. Nothing is pasted anywhere. The re:tune notes below are history. Since 17 December 2026 every conversation is saved for Samuel to read on the sales system's Website chats page (see OVERVIEW.md section 12).
 
 ## What exists
 

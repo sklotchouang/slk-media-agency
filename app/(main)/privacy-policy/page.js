@@ -39,7 +39,7 @@ export default function PrivacyPolicyPage() {
         <div className="container">
           <div className="privacy-content">
             <h1>Privacy Policy</h1>
-            <p className="last-updated">Last updated: May 15, 2025</p>
+            <p className="last-updated">Last updated: December 17, 2026</p>
 
             <div className="policy-intro">
               <p>SLK Media Agency ("us", "we", or "our") operates the website <code>https://slkmediaagency.com</code> (the "Service"). This Privacy Policy explains how we collect, use, disclose, and safeguard your personal data when you visit or interact with our Service.</p>
@@ -68,6 +68,9 @@ export default function PrivacyPolicyPage() {
                 <li>Device type and operating system</li>
                 <li>Time spent on pages and browsing behavior</li>
               </ul>
+
+              <h3>Website chat:</h3>
+              <p>When you write to Iris, the chat assistant on this site, we save the conversation: your messages, Iris&apos;s answers, the page you started on, and a scrambled code made from your IP address (never the address itself). We use it to reply to you and to improve our answers. Iris&apos;s answers are written by Claude, an AI model from Anthropic, which receives your messages to reply. Saved chats are deleted after 90 days.</p>
             </div>
 
             <div className="policy-section">
