@@ -1,7 +1,8 @@
 'use client';
 
-import { useEffect, useRef, useState, useCallback } from 'react';
+import { useRef, useState, useCallback } from 'react';
 import Image from 'next/image';
+import Lightbox from './Lightbox';
 
 // The 16 real sample pages live in /public/podcast-toolkits/samples as image-1..16.png.
 const sampleNumbers = Array.from({ length: 16 }, (_, index) => index + 1);
@@ -10,6 +11,8 @@ const sampleNumbers = Array.from({ length: 16 }, (_, index) => index + 1);
  * Horizontal carousel of strategy-report sample slides with arrow navigation and a
  * click-to-open lightbox. Only the slides in view load eagerly; the rest lazy-load as
  * the user scrolls. Keyboard in the lightbox: Escape closes, Left/Right move slides.
+ * The lightbox is Base UI Dialog (components/Lightbox.js): focus trap, scroll lock,
+ * focus back to the clicked slide on close.
  */
 export default function StrategySampleGallery() {
   const [openIndex, setOpenIndex] = useState(null);
@@ -26,21 +29,6 @@ export default function StrategySampleGallery() {
     const el = trackRef.current;
     if (el) el.scrollBy({ left: dir * Math.round(el.clientWidth * 0.85), behavior: 'smooth' });
   };
-
-  useEffect(() => {
-    if (!isOpen) return undefined;
-    const onKey = (event) => {
-      if (event.key === 'Escape') close();
-      else if (event.key === 'ArrowRight') show(1);
-      else if (event.key === 'ArrowLeft') show(-1);
-    };
-    document.addEventListener('keydown', onKey);
-    document.body.style.overflow = 'hidden';
-    return () => {
-      document.removeEventListener('keydown', onKey);
-      document.body.style.overflow = '';
-    };
-  }, [isOpen, close, show]);
 
   return (
     <>
@@ -73,11 +61,12 @@ export default function StrategySampleGallery() {
         </button>
       </div>
 
-      {isOpen && (
-        <div className="pt-lightbox" role="dialog" aria-modal="true" aria-label="Strategy report sample viewer" onClick={close}>
-          <button type="button" className="pt-lb-close" onClick={close} aria-label="Close">
+      <Lightbox open={isOpen} onClose={close} onArrow={show} className="pt-lightbox" label="Strategy report sample viewer">
+        {isOpen && (
+          <>
+          <Lightbox.Close className="pt-lb-close" aria-label="Close">
             <i className="fas fa-times"></i>
-          </button>
+          </Lightbox.Close>
           <button
             type="button"
             className="pt-lb-nav pt-lb-prev"
@@ -107,8 +96,9 @@ export default function StrategySampleGallery() {
             <i className="fas fa-chevron-right"></i>
           </button>
           <p className="pt-lb-count">{openIndex + 1} / {sampleNumbers.length}</p>
-        </div>
-      )}
+          </>
+        )}
+      </Lightbox>
     </>
   );
 }

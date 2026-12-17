@@ -3,6 +3,7 @@ import ClipSoundToggles from '../../components/ClipSoundToggles';
 import { SOUND_BUTTON } from '../../components/soundButton';
 import HeroAtmosphere from '../../components/HeroAtmosphere';
 import ClipChecklist from '../../components/ClipChecklist';
+import SpotlightCard from '../../components/SpotlightCard';
 import ClipCostCalculator from '../../components/ClipCostCalculator';
 import ArchiveClipCalculator from '../../components/ArchiveClipCalculator';
 
@@ -165,9 +166,9 @@ export default function HomePage() {
           <h2 className="section-title">Your best minute of every episode is sitting unseen inside the full recording.</h2>
           <div className="hp-pain-grid">
             <div className="hp-stack">
-              <div className="hp-card"><h3>New people never hear it</h3><p>A full episode reaches people who already follow you. Someone scrolling LinkedIn or TikTok will watch 60 seconds, not 50 minutes.</p></div>
-              <div className="hp-card"><h3>So posting stops and starts</h3><p>A good week of clips, then nothing while the next episode gets made. People who don&apos;t see you often forget the show.</p></div>
-              <div className="hp-card"><h3>AI tools only do the first cut</h3><p>They pick the loud moments, not the useful ones. You still check, fix, caption and post every clip yourself.</p></div>
+              <SpotlightCard className="hp-card"><h3>New people never hear it</h3><p>A full episode reaches people who already follow you. Someone scrolling LinkedIn or TikTok will watch 60 seconds, not 50 minutes.</p></SpotlightCard>
+              <SpotlightCard className="hp-card"><h3>So posting stops and starts</h3><p>A good week of clips, then nothing while the next episode gets made. People who don&apos;t see you often forget the show.</p></SpotlightCard>
+              <SpotlightCard className="hp-card"><h3>AI tools only do the first cut</h3><p>They pick the loud moments, not the useful ones. You still check, fix, caption and post every clip yourself.</p></SpotlightCard>
             </div>
             <ClipChecklist />
           </div>

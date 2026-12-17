@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { createPortal } from 'react-dom';
+import Lightbox from './Lightbox';
 
 // Gumroad offer codes can contain only letters and numbers (Gumroad help, "Discount codes").
 // Anything else in ?code= is stripped so a mistyped link can never produce a broken URL.
@@ -82,42 +82,26 @@ export function ToolkitGrid({ products }) {
   const [filter, setFilter] = useState('All');
   const [openId, setOpenId] = useState(null);
   const [page, setPage] = useState(0);
-  const triggerRef = useRef(null);
   const closeRef = useRef(null);
+  // False only when the viewer closes because Buy was clicked: focus then stays with
+  // Gumroad's checkout overlay instead of jumping back to the "See inside" button.
+  const returnFocusRef = useRef(true);
 
   const visible = filter === 'All' ? products : products.filter((p) => p.category === filter);
   const open = products.find((p) => p.id === openId) || null;
 
-  const close = useCallback(() => {
-    setOpenId(null);
-    if (triggerRef.current) triggerRef.current.focus();
-  }, []);
+  // Base UI Dialog (components/Lightbox.js) moves focus back to the clicked button.
+  const close = useCallback(() => setOpenId(null), []);
   const step = useCallback(
     (dir) => setPage((current) => (open ? (current + dir + open.previews.length) % open.previews.length : 0)),
     [open]
   );
 
-  const openViewer = (id, event) => {
-    triggerRef.current = event.currentTarget;
+  const openViewer = (id) => {
+    returnFocusRef.current = true;
     setPage(0);
     setOpenId(id);
   };
-
-  useEffect(() => {
-    if (!open) return undefined;
-    const onKey = (event) => {
-      if (event.key === 'Escape') close();
-      else if (event.key === 'ArrowRight') step(1);
-      else if (event.key === 'ArrowLeft') step(-1);
-    };
-    document.addEventListener('keydown', onKey);
-    document.body.style.overflow = 'hidden';
-    if (closeRef.current) closeRef.current.focus();
-    return () => {
-      document.removeEventListener('keydown', onKey);
-      document.body.style.overflow = '';
-    };
-  }, [open, close, step]);
 
   return (
     <>
@@ -141,7 +125,7 @@ export function ToolkitGrid({ products }) {
             <button
               type="button"
               className="tk-cover"
-              onClick={(event) => openViewer(p.id, event)}
+              onClick={() => openViewer(p.id)}
               aria-label={`See inside ${p.title}`}
             >
               <img
@@ -167,7 +151,7 @@ export function ToolkitGrid({ products }) {
                 <a className="tk-buy" href={buyUrl(p, code)} aria-label={`Buy ${p.title}`}>
                   Buy
                 </a>
-                <button type="button" className="tk-see" onClick={(event) => openViewer(p.id, event)}>
+                <button type="button" className="tk-see" onClick={() => openViewer(p.id)}>
                   See inside
                 </button>
               </div>
@@ -176,21 +160,23 @@ export function ToolkitGrid({ products }) {
         ))}
       </div>
 
-      {/* Portalled to <body>: the guide section is its own stacking context, so a lightbox
-          rendered inside it would sit under the fixed navbar and sticky CTA. */}
-      {open && createPortal(
-        <div
-          className="tk-lightbox"
-          role="dialog"
-          aria-modal="true"
-          aria-label={`Inside ${open.title}`}
-          onClick={close}
-          data-lenis-prevent
-        >
+      {/* Base UI portals the lightbox to <body>: the guide section is its own stacking
+          context, so a lightbox rendered inside it would sit under the fixed navbar and sticky CTA. */}
+      <Lightbox
+        open={Boolean(open)}
+        onClose={close}
+        onArrow={step}
+        className="tk-lightbox"
+        label={open ? `Inside ${open.title}` : undefined}
+        initialFocus={closeRef}
+        finalFocus={() => returnFocusRef.current}
+        data-lenis-prevent
+      >
+        {open && (
           <div className="tk-lb-panel" onClick={(event) => event.stopPropagation()}>
-            <button type="button" className="tk-lb-close" onClick={close} aria-label="Close" ref={closeRef}>
+            <Lightbox.Close className="tk-lb-close" aria-label="Close" ref={closeRef}>
               <i className="fas fa-times" aria-hidden="true"></i>
-            </button>
+            </Lightbox.Close>
             <div className="tk-lb-viewer">
               <div className="tk-lb-stage">
                 <button type="button" className="tk-lb-nav tk-lb-prev" onClick={() => step(-1)} aria-label="Previous page">
@@ -239,14 +225,23 @@ export function ToolkitGrid({ products }) {
                 <span className="tk-price">${open.price_usd}</span>
                 <span className="tk-pages">{open.pages} pages</span>
               </p>
-              <a className="tk-buy tk-buy-lg" href={buyUrl(open, code)} aria-label={`Buy ${open.title}`}>
+              {/* Closing the viewer on Buy (after Gumroad has seen the click) keeps Base UI's
+                  modal from hiding Gumroad's checkout overlay from screen readers. */}
+              <a
+                className="tk-buy tk-buy-lg"
+                href={buyUrl(open, code)}
+                aria-label={`Buy ${open.title}`}
+                onClick={() => {
+                  returnFocusRef.current = false;
+                  setTimeout(close, 0);
+                }}
+              >
                 Buy
               </a>
             </div>
           </div>
-        </div>,
-        document.body
-      )}
+        )}
+      </Lightbox>
     </>
   );
 }
