@@ -1,0 +1,170 @@
+{
+  "status": "draft",
+  "title": "Opus Clip Alternatives for Podcasters: 6 AI Clip Tools Compared by What They Count and What They Cost (2026)",
+  "shortTitle": "Opus Clip alternatives for podcasters, compared",
+  "seoTitle": "Opus Clip Alternatives for Podcasters: 6 Tools Compared",
+  "description": "Looking for an Opus Clip alternative for your podcast? Riverside, Descript, Klap, Submagic, Choppity and Vizard compared on price, limits and free plans.",
+  "dek": "Many pages ranking for this search are written by the tools they recommend. We read six vendors' own pricing and help pages instead, and worked out what a weekly one-hour show would need on each.",
+  "topic": "clips",
+  "author": "rachel-davis",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "image": {
+    "src": "/blog/opus-clip-alternative/header.webp",
+    "card": "/blog/opus-clip-alternative/card.webp",
+    "og": "/blog/opus-clip-alternative/og.jpg",
+    "alt": "Cover: 3D app card with a nearly empty usage meter and an arrow to a stack of other clip app cards on yellow, with a card: What the plan counts, OpusClip, Klap, Submagic, Descript."
+  },
+  "art": {
+    "kicker": "Vendor pages read 21 Dec 2026",
+    "headline": "Opus Clip alternatives: check what they count",
+    "accent": "check what they count",
+    "cardTitle": "Plan for a weekly 1-hour show",
+    "rows": [
+      [
+        "OpusClip",
+        "note",
+        "Pro $29"
+      ],
+      [
+        "Klap",
+        "note",
+        "Basic $29"
+      ],
+      [
+        "Choppity",
+        "note",
+        "Creator $32"
+      ]
+    ]
+  },
+  "shortAnswer": {
+    "text": "The best Opus Clip alternative for a podcast depends on what the tool counts: OpusClip charges 1 credit per minute of uploaded video, so long episodes use a plan up fast, while Klap counts clips and Submagic counts whole videos. Riverside suits shows already recorded there, and Descript suits hosts who edit by transcript. Below is a worked table of the smallest plan a weekly one-hour show needs on OpusClip and six alternatives, from vendor pages read on 21 December 2026."
+  },
+  "toolkit": "clip-formula",
+  "toolkitPitch": "Switching tools changes the price, not the picks. Whichever clipper you choose, the kit helps you keep, fix or bin every clip it hands you: 2 gates and 6 fault points on one page, fix cards with steps for OpusClip, Descript, Riverside and Vizard, and three printable worksheets.",
+  "faq": [
+    {
+      "q": "Is there a free version of OpusClip?",
+      "a": "Yes. OpusClip's help center lists a Free Forever plan with 60 credits a month that reset each month and do not roll over. Free videos are watermarked, and free users cannot see the virality score. One credit covers one minute of uploaded video."
+    },
+    {
+      "q": "What is the best free alternative to OpusClip?",
+      "a": "Of the free tiers we read on 21 December 2026, Vizard's gives the most usable free clipping: 60 credits a month, uploads up to 60 minutes, 720p exports and no watermark on clipped videos. Descript's free plan exports at 720p with a watermark, and Choppity's free plan lists no exports."
+    },
+    {
+      "q": "Is there anything better than Opus Clip for podcasts?",
+      "a": "It depends on your episodes. For long podcasts, tools that count clips (Klap) or whole videos (Submagic) cost the same whatever the episode length. If you record in Riverside, its Magic Clips need no AI credits on the Pro plan. We did not test the tools hands-on, so compare picks on one of your own episodes."
+    },
+    {
+      "q": "How much does OpusClip cost for a weekly podcast?",
+      "a": "On the pages we read, Starter is $15 a month for 150 processing minutes and Pro is $29 a month for 300. One 60-minute episode a week is 4 or 5 hours a month, so Starter covers two episodes and Pro covers five."
+    },
+    {
+      "q": "Can you edit AI-generated clips before publishing them?",
+      "a": "Yes, in the tools we checked for this. Riverside lets you change a Magic Clip's duration, layout and captions, Descript is a full transcript editor, and Klap's pricing page lists an editor with b-roll and hook text. Check every clip before it goes out: an AI pick can start mid-sentence or cut off the point."
+    },
+    {
+      "q": "Which OpusClip alternative offers the best captions?",
+      "a": "We did not test caption accuracy. Klap's pricing page lists animated captions and 99+ languages, Riverside's Magic Clips page lists AI captions in 100+ languages, and Descript's clips page says you can adjust layouts, fonts and styles."
+    },
+    {
+      "q": "Will switching from OpusClip fix clips that pick the wrong moments?",
+      "a": "Not by itself. A virality score is a guess made from the video itself, and it does not know your audience. A person still has to review each pick. Our guide on why AI clipping tools pick the wrong moments covers the common faults and fixes."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpusClip Help: How are credits consumed",
+      "url": "https://help.opus.pro/docs/article/how-are-credits-consumed",
+      "note": "1 credit per minute of the original video imported; whole minutes, under 1 minute charged as 1, partial minutes rounded down; Processing timeframe slider; Starter 150 credits a month, Pro 300 per pack; monthly plan credits expire after 60 days; X posts 3 credits per clip per account. Read on 21 December 2026"
+    },
+    {
+      "label": "OpusClip Help: Plans and credits",
+      "url": "https://help.opus.pro/docs/article/plans-and-credits",
+      "note": "Free Forever: 60 credits per month, reset monthly, no rollover, videos watermarked. Starter 150 processing minutes a month; Pro 300 a month or 3,600 a year. Read on 21 December 2026"
+    },
+    {
+      "label": "OpusClip: Pricing",
+      "url": "https://www.opus.pro/pricing",
+      "note": "Free $0, Starter $15 a month, Pro $29 a month, Business custom. AI reframe 9:16 on Free and Starter; social media scheduler on Pro and Business. We could not read yearly prices. Read on 21 December 2026"
+    },
+    {
+      "label": "OpusClip Help: Virality score",
+      "url": "https://help.opus.pro/docs/article/virality-score",
+      "note": "Score from 0 to 99 based on hook, flow, value and trend; prompt relevance with ClipAnything; Pro and Starter only, not visible on Free. Read on 21 December 2026"
+    },
+    {
+      "label": "OpusClip: ClipAnything",
+      "url": "https://www.opus.pro/clipanything",
+      "note": "Clip moments from a natural-language prompt using visual, audio and sentiment cues; the page also lists an OpusClip API. Read on 21 December 2026"
+    },
+    {
+      "label": "Riverside: Pricing",
+      "url": "https://riverside.com/pricing",
+      "note": "Pro $29 a month or $24 a month billed $288 yearly; Magic clips and show notes; unlimited transcriptions; FAQ: Magic Clips and Magic Audio do not require credits, Pro users start with 400 AI credits for AI translation, AI B-roll and animated clips; 14-day free trial; no Magic Clips limit stated. The copy we read carried a note that it may not be up to date. Read on 21 December 2026"
+    },
+    {
+      "label": "Riverside: Magic Clips glossary entry",
+      "url": "https://riverside.com/video-editor/video-editing-glossary/magic-clips",
+      "note": "Magic Clips \"automatically generates video highlights by identifying key moments in a recording\"; steer with duration, layout, ratio and keywords. Read on 21 December 2026"
+    },
+    {
+      "label": "Riverside: Magic Clips",
+      "url": "https://riverside.com/magic-clips",
+      "note": "Adjust focus speaker or topics, duration, ratio and layout; branding and caption styling; output up to 4K; captions in 100+ languages. Read on 21 December 2026"
+    },
+    {
+      "label": "Descript: Pricing",
+      "url": "https://www.descript.com/pricing",
+      "note": "Free 60 media minutes a month, 720p, no watermark-free export; Hobbyist 10 hours and 400 AI credits; Creator 30 hours and 800 AI credits; prices per person; per-feature credit cost not stated. Read on 21 December 2026"
+    },
+    {
+      "label": "Descript: Clips",
+      "url": "https://www.descript.com/clips",
+      "note": "Hobbyist $16 a month billed annually or $24 monthly; Creator $24 billed annually or $35 monthly; Create Clips listed among Hobbyist AI tools; layouts and captions. Read on 21 December 2026"
+    },
+    {
+      "label": "Descript Help: Create clips from your content",
+      "url": "https://help.descript.com/hc/en-us/articles/10119670449293",
+      "note": "AI Tools panel, Repurpose, Create clips; 1 to 20 clips, 10 seconds to 5 minutes; optional layout and topic; source must be at least as long as the clips; very short compositions may not generate clips. Read on 21 December 2026"
+    },
+    {
+      "label": "Klap: Pricing",
+      "url": "https://klap.app/pricing",
+      "note": "Basic $29 a month or $174 a year, 100 clips a month; Pro $59 or $354, 300 clips; Pro+ $189 or $1,134, 1,000 clips; source videos up to 3 hours; no Klap branding on paid plans; virality score, reframing, animated captions, 99+ languages, scheduling. Read on 21 December 2026"
+    },
+    {
+      "label": "Submagic: Pricing",
+      "url": "https://www.submagic.co/pricing",
+      "note": "Starter 19 euros a month or 12 billed yearly, 15 captioned videos and 5 long videos clipped; Pro 39 or 23, 15 long videos; Business 69 or 41, 37 long videos; max source length 3 hours; FAQ gives Starter as $19. Read on 21 December 2026"
+    },
+    {
+      "label": "Choppity: Pricing",
+      "url": "https://www.choppity.com/pricing",
+      "note": "Free 45 minutes of AI video analysis, no exports listed; Starter $24 a month or $16.80 billed yearly, 3 hours; Creator $32 or $22.40, 5 hours per pack; Team $48 or $33.60; paid exports 1080p and 4K. Read on 21 December 2026"
+    },
+    {
+      "label": "Vizard: Pricing",
+      "url": "https://vizard.ai/pricing",
+      "note": "Free 60 credits a month, uploads up to 60 minutes and 1 GB, 720p, export length capped at 10 minutes, no watermark on clipping. Paid plans list uploads up to 10 hours and 4K export; we could not read paid prices on this page. Read on 21 December 2026"
+    },
+    {
+      "label": "Vizard: The Best Opus Clip Alternative",
+      "url": "https://vizard.ai/alternatives/opus",
+      "note": "Vizard's own comparison page: Creator $14.5 a month, shown as the yearly price for 600 minutes a month; no monthly-billing price stated. Read on 21 December 2026"
+    },
+    {
+      "label": "SLK Media Agency: Pricing",
+      "url": "https://slkmediaagency.com/pricing",
+      "note": "1-Episode Plan $597 a month, 1 episode and 5 clips; \"We pick the best moments\"; every clip posted for you. Read on 21 December 2026"
+    }
+  ],
+  "neuron": {
+    "query": "0294ea5837119199",
+    "keyword": "opus clip alternative",
+    "score": 80,
+    "bestCompetitor": "Morphed (morphed.app/blog/opus-clip-alternatives) 79",
+    "scoredAt": "2026-12-21"
+  }
+}

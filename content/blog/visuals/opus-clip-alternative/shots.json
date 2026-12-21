@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://help.opus.pro/docs/article/how-are-credits-consumed",
+    "name": "opusclip-credits",
+    "width": 1280,
+    "height": 800,
+    "find": "1 credit per minute"
+  },
+  {
+    "url": "https://klap.app/pricing",
+    "name": "klap-pricing",
+    "width": 1280,
+    "height": 800,
+    "find": "3 hours"
+  },
+  {
+    "url": "https://help.descript.com/hc/en-us/articles/10119670449293",
+    "name": "descript-create-clips",
+    "width": 1280,
+    "height": 800,
+    "find": "Number of clips"
+  },
+  {
+    "url": "https://www.choppity.com/pricing",
+    "name": "choppity-pricing",
+    "width": 1280,
+    "height": 800,
+    "find": "AI video analysis"
+  },
+  {
+    "url": "https://help.opus.pro/docs/article/virality-score",
+    "name": "opusclip-virality-score",
+    "width": 1280,
+    "height": 800,
+    "find": "Virality score"
+  }
+]
