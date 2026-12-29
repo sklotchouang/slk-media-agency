@@ -1,0 +1,134 @@
+{
+  "status": "draft",
+  "title": "How to Get Guests on Your Podcast: A 6-Stage Booking System With a Pitch Template (2026)",
+  "shortTitle": "How to get guests on your podcast",
+  "seoTitle": "How to Get Guests on Your Podcast: A Booking System (2026)",
+  "description": "How to get guests on your podcast: where to find podcast guests and what each source costs, a pitch email template, a follow-up rule, and a guest share kit.",
+  "dek": "Many pages ranking for this search are written for people who want to be guests. This one is for hosts, built from what Spotify, Buzzsprout, Riverside, the FTC and Google say on their own pages.",
+  "topic": "guests",
+  "author": "natalie-nicholas",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "image": {
+    "src": "/blog/how-to-get-guests-on-your-podcast/header.webp",
+    "card": "/blog/how-to-get-guests-on-your-podcast/card.webp",
+    "og": "/blog/how-to-get-guests-on-your-podcast/og.jpg",
+    "alt": "Cover: Photo: a podcast host shakes hands with an arriving guest beside a desk with two microphones and an empty chair, with the title How to get guests on your podcast."
+  },
+  "art": {
+    "kicker": "Sources read 24 Dec 2026",
+    "headline": "How to get guests on your podcast",
+    "accent": "get guests",
+    "cardTitle": "Guest booking, by the source",
+    "rows": [
+      [
+        "Follow-ups after the pitch",
+        "note",
+        "1, then stop"
+      ],
+      [
+        "Subject line limit",
+        "note",
+        "60 characters"
+      ],
+      [
+        "Reminder before recording",
+        "note",
+        "24 hours"
+      ]
+    ]
+  },
+  "shortAnswer": {
+    "text": "To get guests on your podcast, decide who your listeners need to hear, build a list from close sources first, then send each person a short personal pitch with one ask and one follow-up. Below is the full host-side booking system: a table of where to find podcast guests and what each source costs, read on 24 December 2026, a pitch email template with its six parts labelled, and the share kit that gets guests to post the episode."
+  },
+  "toolkit": "guest-booking-swipe-file",
+  "toolkitPitch": "This article gives you one pitch template and one follow-up rule. The kit gives you a ready email or DM for every step: 15 templates for booking guests on your show, 14 for getting booked on other shows, 20 subject lines with a follow-up timing table, and a guest pipeline tracker to print.",
+  "faq": [
+    {
+      "q": "How do I find guests for my podcast for free?",
+      "a": "Start with your own network, ask past guests for referrals, add a guest request form for listeners, and pitch authors in a press window. PodcastGuests.com says posting a guest request is free, and Riverside lists the Podcast Guest Collaboration Community, a Facebook group with more than 75K members."
+    },
+    {
+      "q": "How do you get guests on a small podcast?",
+      "a": "Pitch people one step ahead of you, give honest labelled numbers, and offer what you can deliver: clips, a share kit and a summary. Buzzsprout's own example pitch names a following of 300 listeners. In our view, swapping guest appearances with other hosts in your niche also works at any size."
+    },
+    {
+      "q": "How many times should you follow up with a podcast guest?",
+      "a": "Once. Buzzsprout's guide says that if you get no response within a few days, send one brief follow-up email and stop there. Re-pitch later only with a new reason, such as a book launch."
+    },
+    {
+      "q": "What should a podcast guest pitch email include?",
+      "a": "A subject line that names their topic, one line on who you are and who listens, one specific detail that shows you know their work, one ask with time and topic, honest numbers with a source, and two dates."
+    },
+    {
+      "q": "How far in advance should you book podcast guests?",
+      "a": "We found no platform rule. Riverside's guide suggests pitching authors three or four weeks before a release and sending a practical reminder about 24 hours before the recording."
+    },
+    {
+      "q": "What is PodMatch?",
+      "a": "PodMatch is a matching platform that pairs podcast hosts with guests. Its pricing page lists unlimited AI-powered guest matches and unlimited messaging on its Standard and Pro plans. Riverside's guide gives the Standard price as $6 a month; PodMatch's own page did not show prices when we read it."
+    },
+    {
+      "q": "Should you send podcast interview questions in advance?",
+      "a": "Riverside suggests sending the planned topics, the format and the approximate length before the interview. Topics plus two or three main questions give guests time to prepare stories without reading from a script."
+    },
+    {
+      "q": "Do email rules apply to podcast guest invitations?",
+      "a": "Sometimes. The FTC's CAN-SPAM guide applies to email whose primary purpose is commercial, and it makes no exception for business-to-business email. An invite that also sells something carries commercial content. Google asks every sender to Gmail to set up SPF or DKIM. This is not legal advice."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Spotify for Creators: How to grow your podcast audience",
+      "url": "https://creators.spotify.com/resources/create/podcast-guests",
+      "note": "Section \"Book guests strategically\": define your ideal guest first with \"a simple checklist of qualities\"; start with friends, colleagues and fellow creators; cold outreach that is \"specific, genuine, and concise\"; a simple press kit with post copy, episode link, cover art, a quote and a photo. Dated 29 July 2024. Read on 24 December 2026"
+    },
+    {
+      "label": "Buzzsprout: 10 Ways to Book Podcast Guests That Will Grow Your Audience",
+      "url": "https://www.buzzsprout.com/blog/book-top-podcast-guests",
+      "note": "Ten sources including publications, cross-promotion and guest swaps, referrals, a guest request form, matchmaking services; subject line \"within nine words and 60 characters\"; example pitch with \"300 listeners\"; one brief follow-up, then stop; track prospects in a spreadsheet. Last updated 8 October 2020. Read on 24 December 2026"
+    },
+    {
+      "label": "Riverside: Podcast Guests: Expert Host's Tips on How to Find, Book and Prep",
+      "url": "https://riverside.com/blog/podcast-guests",
+      "note": "Pitch authors three or four weeks before a release; MatchMaker.fm 30-day trial with 5 free conversation starts, then $15 a month; PodcastGuests premium listing $29 a month; PodMatch Standard $6 a month; Podcast Guest Collaboration Community, a Facebook group with \"more than 75K members\"; pitch authors found by filtering Amazon's Books category by release date; guest prep steps and a reminder about 24 hours before recording. Last updated 4 September 2026. Read on 24 December 2026"
+    },
+    {
+      "label": "PodcastGuests.com: home page",
+      "url": "https://podcastguests.com/",
+      "note": "Hosts can search the guest directory and post a guest request; the page says posting a request is free; newsletter feature to \"47,000 experts and podcasters\". Read on 24 December 2026"
+    },
+    {
+      "label": "PodMatch: Pricing",
+      "url": "https://www.podmatch.com/pricing",
+      "note": "Standard, Pro and Agency plans; \"Unlimited AI-powered guest matches\" and \"Unlimited messaging\" on Standard and Pro; prices did not load on the page when we read it. Read on 24 December 2026"
+    },
+    {
+      "label": "Listen Notes: How to Find Podcasts to Be a Guest On",
+      "url": "https://www.listennotes.com/podcast-academy/find-podcasts-to-be-a-guest-on-and-learn-whos-44",
+      "note": "Searching people is the most popular use of the search engine; a PR consultant quoted in the article subscribes to Premium Membership \"for access to email addresses\". Dated 7 January 2025. Read on 24 December 2026"
+    },
+    {
+      "label": "FTC: CAN-SPAM Act: A Compliance Guide for Business",
+      "url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business",
+      "note": "Primary purpose test; commercial content \"advertises or promotes a commercial product or service\"; \"The law makes no exception for business-to-business email\"; opt-outs honored within 10 business days; penalties up to $53,088 per email. Read on 24 December 2026"
+    },
+    {
+      "label": "Google Workspace Admin Help: Email sender guidelines",
+      "url": "https://support.google.com/a/answer/81126",
+      "note": "Requirements for all senders: SPF or DKIM; keep spam rates in Postmaster Tools below 0.3%; extra requirements for 5,000 or more messages a day. Read on 24 December 2026"
+    },
+    {
+      "label": "Podcast Index namespace: the person tag",
+      "url": "https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/tags/person.md",
+      "note": "\"This element specifies a person of interest to the podcast\"; parent channel or item; attributes role, group, img and href. Read on 24 December 2026"
+    }
+  ],
+  "neuron": {
+    "query": "091c34558a1bbfb3",
+    "keyword": "how to get guests on your podcast",
+    "score": 81,
+    "bestCompetitor": "Sarah Mikutel (sarahmikutel.com/how-to-podcast/how-to-find-podcast-guests-get-them-on-your-show) 71",
+    "scoredAt": "2026-12-24"
+  }
+}

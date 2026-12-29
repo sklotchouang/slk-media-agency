@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://podcastguests.com/",
+    "name": "podcastguests-for-hosts",
+    "width": 1280,
+    "height": 800,
+    "find": "Find experts to be guests on your podcast"
+  },
+  {
+    "url": "https://riverside.com/blog/podcast-guests",
+    "name": "riverside-press-window",
+    "width": 1280,
+    "height": 800,
+    "find": "Pitch authors with a release three or four weeks out"
+  },
+  {
+    "url": "https://www.buzzsprout.com/blog/book-top-podcast-guests",
+    "name": "buzzsprout-pitch-advice",
+    "width": 1280,
+    "height": 800,
+    "find": "within nine words"
+  },
+  {
+    "url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business",
+    "name": "ftc-can-spam-guide",
+    "width": 1280,
+    "height": 800,
+    "find": "The law makes no exception for business-to-business email"
+  },
+  {
+    "url": "https://support.google.com/a/answer/81126",
+    "name": "google-sender-guidelines",
+    "width": 1280,
+    "height": 800,
+    "find": "Requirements for all senders"
+  },
+  {
+    "url": "https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/tags/person.md",
+    "name": "podcast-person-tag",
+    "width": 1280,
+    "height": 800,
+    "find": "This element specifies a person of interest to the podcast"
+  }
+]
