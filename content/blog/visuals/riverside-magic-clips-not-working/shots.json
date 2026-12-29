@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://riverside.com/university-videos/regenerate-your-transcript",
+    "name": "riverside-regenerate-transcript",
+    "width": 1280,
+    "height": 800,
+    "find": "Regenerate transcript"
+  },
+  {
+    "url": "https://riverside.com/university-videos/personalize-hub",
+    "name": "riverside-personalize-workflows",
+    "width": 1280,
+    "height": 800,
+    "find": "only generated when you ask for it"
+  },
+  {
+    "url": "https://riverside.com/university-videos/generate-magic-clips-from-edits",
+    "name": "riverside-clips-from-edits",
+    "width": 1280,
+    "height": 800,
+    "find": "not just from your raw recordings"
+  },
+  {
+    "url": "https://status.riverside.com/",
+    "name": "riverside-status-page",
+    "width": 1280,
+    "height": 800,
+    "find": "All Systems Operational"
+  },
+  {
+    "url": "https://support.riverside.com/hc/en-us/articles/12124048765981",
+    "name": "riverside-about-magic-clips",
+    "width": 1280,
+    "height": 800,
+    "find": "longer than 3 minutes"
+  }
+]

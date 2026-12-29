@@ -1,0 +1,189 @@
+{
+  "status": "draft",
+  "title": "Riverside Magic Clips Not Working? A 7-Step Check and the Fix for Each (2026)",
+  "shortTitle": "Riverside Magic Clips not working: causes and fixes",
+  "seoTitle": "Riverside Magic Clips Not Working? A 7-Step Fix",
+  "description": "Riverside Magic Clips not working? Check length, uploads, transcript language, workflow settings and clip set limits, with the fix Riverside gives for each.",
+  "dek": "No clips at all and clips you would never post are two different problems. We read Riverside's help center and University pages and matched each symptom to the fix Riverside itself gives.",
+  "topic": "clips",
+  "author": "claire-peter",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "image": {
+    "src": "/blog/riverside-magic-clips-not-working/header.webp",
+    "card": "/blog/riverside-magic-clips-not-working/card.webp",
+    "og": "/blog/riverside-magic-clips-not-working/og.jpg",
+    "alt": "Cover: Cover: a dark podcast editor window with three empty clip slots and an amber warning badge on cobalt blue, beside a card titled What Magic Clips need: length, tracks, workflow, clip sets."
+  },
+  "art": {
+    "kicker": "Riverside help pages read 28 Dec 2026",
+    "headline": "Riverside Magic Clips not working? Check these first",
+    "accent": "Check these first",
+    "cardTitle": "What Magic Clips need",
+    "rows": [
+      [
+        "Length",
+        "note",
+        "Over 3 minutes"
+      ],
+      [
+        "Tracks",
+        "note",
+        "All uploaded"
+      ],
+      [
+        "Transcript",
+        "note",
+        "Right language"
+      ]
+    ]
+  },
+  "shortAnswer": {
+    "text": "Start with the transcript: Riverside makes Magic Clips automatically for content longer than 3 minutes with a transcript, and transcription waits until every participant's track has uploaded. Then check the transcript language, whether the Magic Clips workflow is set to on-request, and whether your plan's clip sets are used up. Below is a seven-step check in the order to run it, plus a table matching each symptom to Riverside's own fix."
+  },
+  "toolkit": "clip-formula",
+  "toolkitPitch": "Once Magic Clips works, the next job is deciding which clips to post. The kit gives you 2 gates and 6 fault points on one page, fix cards with steps for Riverside, OpusClip, Descript and Vizard, and three printable worksheets, so you can keep, fix or bin every clip it hands you.",
+  "faq": [
+    {
+      "q": "Why is Riverside not generating Magic Clips?",
+      "a": "Check these first: the recording is 3 minutes or shorter, a participant's track has not finished uploading, or there is no transcript. Riverside's help center ties Magic Clips to all three. A Magic Clips workflow set to generate only on request also stops clips appearing on new recordings, and a wrong-language transcript is worth regenerating before you try again."
+    },
+    {
+      "q": "How long do Magic Clips take to appear?",
+      "a": "Riverside does not give a fixed time. Made for You assets, Magic Clips included, are generated once the uploaded tracks are fully processed and transcribed, and transcription starts only after every participant's track has uploaded. Riverside says the time can vary with the file size and length of the recording."
+    },
+    {
+      "q": "How many Magic Clips does Riverside make?",
+      "a": "Riverside's help center says it typically finds 2 Magic Clips for every 5 minutes of conversation, each 30 to 90 seconds long. Every recording gets one automatic set. Pro, Grow and Webinar plans can add up to 2 more sets, and Business up to 4 more."
+    },
+    {
+      "q": "Can I make Magic Clips from an edited recording?",
+      "a": "Yes. A Riverside University page dated 28 October 2026 says you can generate Magic Clips from edits, not just raw recordings, by asking the Clipper Agent. Your cuts carry over into the clips. The help center also describes uploading the edited recording as a new file."
+    },
+    {
+      "q": "Why are my Magic Clips in the wrong language or full of wrong words?",
+      "a": "Riverside detects the spoken language automatically and sometimes guesses wrong. Open the transcript in the editor, click the 3 dots and choose Regenerate transcript in the right language. Then set a default language in Studio settings so future recordings use it."
+    },
+    {
+      "q": "Do Magic Clips use AI credits?",
+      "a": "Riverside's pricing FAQ says core AI features like Magic Clips and Magic Audio don't require credits. Credits power features such as AI Translation, AI B-Roll and Animated Clips. The pricing copy we read on 28 December 2026 carried a note that it may not be up to date."
+    },
+    {
+      "q": "What does the Magic Clips score mean?",
+      "a": "It runs from 70 to 99 and compares a clip with the others in the same batch, according to Riverside's help center. It is not a forecast of views. Scores only appear on clips generated after October 2025."
+    },
+    {
+      "q": "How do I contact Riverside support about a broken Magic Clip?",
+      "a": "Send support the clip's ID. In the project, click Made for You, scroll to Magic Clips, hover over the ID that begins with composer under the clip and click to copy it. Support uses it to check the clip's technical details."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Riverside Help Center: About Magic Clips",
+      "url": "https://support.riverside.com/hc/en-us/articles/12124048765981",
+      "note": "\"Magic Clips are automatically created for content longer than 3 minutes with a transcript\"; typically 2 clips per 5 minutes, 30 to 90 seconds each; one automatic set, up to 2 additional sets (3 total) on Pro, Grow and Webinar, up to 4 additional (5 total) on Business; score 70 to 99 within the batch, only on clips after October 2025; \"experimental and results may vary\". Read through a text reader (direct fetch returned 403) on 28 December 2026"
+    },
+    {
+      "label": "Riverside Help Center: Made for you, Overview",
+      "url": "https://support.riverside.com/hc/en-us/articles/29845573872029",
+      "note": "Assets \"are generated automatically as soon as the uploaded tracks are fully processed and transcribed\"; generate new Magic content once all tracks have uploaded. Read through a text reader on 28 December 2026"
+    },
+    {
+      "label": "Riverside Help Center: How long does a transcript take to generate?",
+      "url": "https://support.riverside.com/hc/en-us/articles/10222250251037",
+      "note": "\"The transcription process begins once all your participants' tracks are uploaded and finish processing.\" No fixed duration given. Read through a text reader on 28 December 2026"
+    },
+    {
+      "label": "Riverside Help Center: Does Riverside transcribe media I add to the editor, Media Board files, or audio from screen shares?",
+      "url": "https://support.riverside.com/hc/en-us/articles/11419817842973",
+      "note": "Transcripts only for participant tracks and uploaded external recordings; not for screen share audio, Media Board files or media uploaded into the editor; singing and music not transcribed. Read through a text reader on 28 December 2026"
+    },
+    {
+      "label": "Riverside Help Center: Set default transcription language",
+      "url": "https://support.riverside.com/hc/en-us/articles/10446154802589",
+      "note": "Path: account menu, Settings, Studio settings, General tab, Language; Detect language automatically is on by default in new studios; applies to future recordings only. Read through a text reader on 28 December 2026"
+    },
+    {
+      "label": "Riverside University: Regenerate your transcript",
+      "url": "https://riverside.com/university-videos/regenerate-your-transcript",
+      "note": "Page dated 27 September 2026. 3 dots at the top right of the transcript, Regenerate transcript, choose the language; it \"tells Riverside what was actually spoken\", not a translation. Read on 28 December 2026"
+    },
+    {
+      "label": "Riverside University: Personalize hub",
+      "url": "https://riverside.com/university-videos/personalize-hub",
+      "note": "Page dated 16 July 2026. Workflows: \"You can choose whether each one should be automatically generated, or only generated when you ask for it.\" Found in the editor's left panel under Brand or Personalize. Read on 28 December 2026"
+    },
+    {
+      "label": "Riverside Help Center: Supported external media file types and requirements",
+      "url": "https://support.riverside.com/hc/en-us/articles/12728645414941",
+      "note": "Up to 240 minutes per file; 25 GB per file in a computer browser and a separate 500 MB figure without stated scope (the page also lists a Mac app limit); audio WAV, MP3, OGG; video WEBM, MP4, MPEG with H264, VP8, H265 or VP9; AV1, ISO and HDR (10-bit) not supported. Read through a text reader on 28 December 2026"
+    },
+    {
+      "label": "Riverside Help Center: What are the limits for uploading external files?",
+      "url": "https://support.riverside.com/hc/en-us/articles/27728436340125",
+      "note": "15 hours of external uploads a month on Pro, Grow, Webinar and Mobile Plus; unlimited on Business; used hours cannot be viewed yet. Read through a text reader on 28 December 2026"
+    },
+    {
+      "label": "Riverside Help Center: I can't upload files in the editor",
+      "url": "https://support.riverside.com/hc/en-us/articles/18746537967773",
+      "note": "Causes: unverified email account, unsupported file type, hitting the maximum upload limit; Your media folder holds up to 20 files of 500 MB each. Read through a text reader on 28 December 2026"
+    },
+    {
+      "label": "Riverside Help Center: There's an issue with this file, please choose another one",
+      "url": "https://support.riverside.com/hc/en-us/articles/27287005331229",
+      "note": "File is \"corrupted or incompatible\"; upload another copy or re-export. Read through a text reader on 28 December 2026"
+    },
+    {
+      "label": "Riverside University: Generate Magic Clips from edits",
+      "url": "https://riverside.com/university-videos/generate-magic-clips-from-edits",
+      "note": "Page dated 28 October 2026. \"You can now generate Magic Clips from edits, not just from your raw recordings\"; ask the Clipper Agent; cuts carry over; clips land in the Magic Clips folder. Read on 28 December 2026"
+    },
+    {
+      "label": "Riverside University: Add more magic to your Magic Clips",
+      "url": "https://riverside.com/university-videos/add-more-magic-to-your-magic-clips",
+      "note": "Page dated 14 December 2026. Click Enhance clip on any Magic Clip; the Clipper Agent asks about style and adds captions, music, b-roll. Read on 28 December 2026"
+    },
+    {
+      "label": "Riverside Help Center: Set default preferences for Magic Clips",
+      "url": "https://support.riverside.com/hc/en-us/articles/23649885908381",
+      "note": "Defaults for Ratio, Duration, Layout, Brand, Remove pauses, Remove filler words, Smart Mute, Magic Audio; saved at studio level; used when generating clips with the Clipper agent. Read through a text reader on 28 December 2026"
+    },
+    {
+      "label": "Riverside Help Center: Where can I find the Magic Clip ID for Support?",
+      "url": "https://support.riverside.com/hc/en-us/articles/33162686444701",
+      "note": "Each Magic Clip has a unique ID beginning with composer; Made For You, Magic Clips, hover and click to copy. Read through a text reader on 28 December 2026"
+    },
+    {
+      "label": "Riverside Status",
+      "url": "https://status.riverside.com/",
+      "note": "All Systems Operational; no incidents 14 to 28 December 2026; components include Editor and Recording upload and processing, none for Magic Clips, transcription or AI features. Read on 28 December 2026"
+    },
+    {
+      "label": "Riverside: Pricing",
+      "url": "https://riverside.com/pricing",
+      "note": "FAQ: \"Core AI features like Magic Clips and Magic Audio, and chatting with Riverside's AI agents, don't require credits.\" The copy read carried a note that it may not be up to date, and its plan prices disagreed with its FAQ, so no prices are quoted. Read on 28 December 2026"
+    },
+    {
+      "label": "Riverside: Frequently Asked Questions",
+      "url": "https://riverside.com/faq",
+      "note": "\"Riverside uploads everything to the cloud in the background, in real-time\"; Magic Clips turns the strongest moments into short social clips; the transcript can be corrected by retyping. Read on 28 December 2026"
+    },
+    {
+      "label": "Riverside: Magic Clips",
+      "url": "https://riverside.com/magic-clips",
+      "note": "Focus on a speaker or topics; adjustable length, ratio, layout, branding; captions in 100+ languages. Read on 28 December 2026"
+    },
+    {
+      "label": "SLK Media Agency: Pricing",
+      "url": "https://slkmediaagency.com/pricing",
+      "note": "1-Episode Plan $597 a month: 1 episode, 5 clips, every clip posted for you on your social media platforms. Read on 28 December 2026"
+    }
+  ],
+  "neuron": {
+    "query": "13ca9924639de223",
+    "keyword": "riverside magic clips not working",
+    "score": 82,
+    "bestCompetitor": "Noisero (noisero.com/riverside-magic-audio-not-working) 69",
+    "scoredAt": "2026-12-28"
+  }
+}
