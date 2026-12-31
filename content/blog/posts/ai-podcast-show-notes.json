@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "published",
   "title": "How to Write Podcast Show Notes With AI That Don't Sound Like AI: A Prompt, a 10-Point Checklist and a Before and After",
   "shortTitle": "How to write podcast show notes with AI",
   "seoTitle": "How to Write Podcast Show Notes With AI (Without Sounding Like AI)",
@@ -7,8 +7,8 @@
   "dek": "A show notes draft from ChatGPT or a built-in generator has habits you can name. Each one has a matching fix you can check in the editor.",
   "topic": "ai",
   "author": "rachel-davis",
-  "publishedAt": "2026-12-09",
-  "updatedAt": "2026-12-09",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
   "image": {
     "src": "/blog/ai-podcast-show-notes/header.webp",
     "card": "/blog/ai-podcast-show-notes/card.webp",
