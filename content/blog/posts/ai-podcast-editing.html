@@ -1,0 +1,165 @@
+<p>AI podcast editing means letting software do parts of the edit for you: transcribe the episode, cut filler words and silences, remove background noise, and trim retakes. In tools such as Descript and Riverside, the AI podcast editor works on the transcript, so you edit a podcast the way you edit a document: delete a word in the text and it is gone from the audio and video. That speeds up the mechanical work. It does not tell the tool what your episode is for. This guide sorts each editing job into three groups: what you can hand to the AI, what it drafts for you to check, and what you still do yourself. Every quote comes from the tools' and platforms' own pages, read on 31 December 2026. We did not run our own lab test of these tools; the limits below are the ones the vendors state themselves.</p>
+
+<h2 id="what-ai-podcast-editing-does">What does AI podcast editing actually do?</h2>
+<p>An AI podcast editor runs a set of separate jobs, and each one fails in its own way. The common ones, across Descript, Riverside, Adobe Podcast and Auphonic:</p>
+<ul>
+<li><strong>Transcription.</strong> Speech recognition turns the recording into text. Every text-based editing feature depends on it.</li>
+<li><strong>Text-based editing.</strong> You cut the episode by editing the transcript. The audio and video follow.</li>
+<li><strong>Remove filler words.</strong> The tool finds "um" and "uh" and cuts them, one at a time or all at once.</li>
+<li><strong>Silences and pauses.</strong> It shortens dead air to a gap length you choose.</li>
+<li><strong>Remove background noise and echo.</strong> Speech enhancement makes a room recording sound closer to studio-quality audio.</li>
+<li><strong>Retakes.</strong> It finds where you said a sentence twice and marks the earlier version for removal.</li>
+<li><strong>Edit for clarity.</strong> A newer, broader pass that cuts wordiness and off-topic segments, and can reword lines with AI speech.</li>
+</ul>
+<p>Around the edit itself, the same tools also sell captions, show notes, summaries and podcast clips for Reels and YouTube Shorts. Those are separate jobs with separate failure points. For clips, see <a href="/blog/why-ai-clipping-tools-pick-the-wrong-moments">why AI clipping tools pick the wrong moments</a>.</p>
+<figure>
+<a href="/blog/ai-podcast-editing/task-scorecard.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-editing/task-scorecard.webp" alt="Scorecard of AI podcast editing tasks in three columns: let the AI do it (transcription, obvious fillers, long pauses), let it draft and you check (noise removal, retakes, edit for clarity), do it yourself (words like like and well, which tangent to cut, AI speech that rewords a line)" width="1600" height="900" loading="lazy"></a>
+<figcaption>The mechanical jobs go to the AI. The jobs that depend on meaning stay with you.</figcaption>
+</figure>
+
+<h2 id="which-tasks-to-hand-off">Which editing tasks can you hand to an AI podcast editor?</h2>
+<p>The table lists each task, what the vendor says the feature does, the limit the vendor itself states, and what is left for you. The "Label" column covers Apple Podcasts, whose AI rule lists no exceptions.</p>
+<div class="bl-table">
+<table>
+<thead><tr><th>Task</th><th>What the tool says</th><th>The limit, in the vendor's words</th><th>Your job</th><th>Label on Apple?</th></tr></thead>
+<tbody>
+<tr><td>Remove filler words</td><td>Descript: detects "um," "uh," and "you know" in "your transcript and audio"</td><td>Auphonic: words like "like" and "well" "cannot be removed without the risk of removing also content"</td><td>Review the flagged list. Keep fillers that carry tone</td><td>No, it removes audio</td></tr>
+<tr><td>Cut silences and pauses</td><td>Riverside: "mark what length of silences and pauses you want to keep"</td><td>You set the gap. A dramatic pause looks the same as dead air</td><td>Pick a gap length that fits the show's pace</td><td>No</td></tr>
+<tr><td>Remove background noise</td><td>Adobe: "Remove noise and echo from voice recordings"</td><td>Adobe: 100% "can make the recording sound unnaturally perfect"</td><td>Lower the strength and listen on headphones</td><td>No</td></tr>
+<tr><td>Fix uneven speakers</td><td>Descript Studio Sound "smooths inconsistent audio across speakers"</td><td>Each pass costs AI credits on Descript</td><td>Check that both voices still sound like themselves</td><td>No</td></tr>
+<tr><td>Remove retakes</td><td>Descript "marks earlier versions for removal"</td><td>Edits "appear as ignored text"; you restore or delete them</td><td>Confirm the kept take is the better one</td><td>No</td></tr>
+<tr><td>Edit for clarity</td><td>Descript: cleans up "wordiness, retakes, filler, and off-topic segments"</td><td>An "intensity slider" controls "how aggressive the edits are"</td><td>Start low. Read every cut before you accept it</td><td>Only if AI speech rewords a line</td></tr>
+<tr><td>Reword a line with AI speech</td><td>Descript can "apply AI speech to reword small sections"</td><td>The new words are generated audio</td><td>Get the speaker's consent and disclose it</td><td>Yes, rule 1.11</td></tr>
+</tbody>
+</table>
+</div>
+<p class="bl-note">Read on 31 December 2026 on Descript Help, Auphonic's blog, Adobe Podcast's Enhance Speech guide, Riverside's Clean up speech page and Apple Podcasts Content Requirements. The "Label" column is our reading of rule 1.11, which does not mention editing. Features and names change often; check the tool before you rely on a row.</p>
+
+<h2 id="filler-words">How well does AI remove filler words?</h2>
+<p>Well, for the obvious ones. Every tool we read targets the same sounds. Descript says it detects "um," "uh," and "you know". Riverside says its transcript "clearly marks ums, uhs, and anything else that breaks up the conversation". Auphonic's filler cutter targets "ums", "uhs", "mhs" and similar sounds, and since its April 2026 update it also works on video files, with 1080p video cutting on the free plan.</p>
+<p>The hard part is the words that are sometimes filler and sometimes content. Auphonic explained the problem plainly when it launched its cutter in October 2023. It focused on "the obvious fillers" because words like "like" and "well" "cannot be removed without the risk of removing also content and destroying sentences." The same post says Auphonic leaves the feature to you to turn on, because "some users" value "a touch of authenticity in filler words."</p>
+<figure>
+<a href="/blog/ai-podcast-editing/auphonic-filler-cutter.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-editing/auphonic-filler-cutter.webp" alt="Screenshot of Auphonic's blog post on its automatic filler word cutter, at the passage explaining that words like like and well cannot be removed without the risk of removing content" width="800" height="500" loading="lazy"></a>
+<figcaption>Auphonic on why it cuts only the obvious fillers. Auphonic blog, captured 31 December 2026.</figcaption>
+</figure>
+<p>What this means in practice:</p>
+<ul>
+<li><strong>Review, do not "remove all".</strong> Riverside says you can remove fillers "one at a time or all at once," and that "Everything is reversible". Go one at a time on the first few episodes, until you know how the tool treats your voice.</li>
+</ul>
+<figure>
+<a href="/blog/ai-podcast-editing/riverside-clean-up-speech.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-editing/riverside-clean-up-speech.webp" alt="Screenshot of Riverside's Clean up speech page, at the passage saying its transcript marks ums and uhs, which you can remove one at a time or all at once" width="800" height="500" loading="lazy"></a>
+<figcaption>Riverside lets you remove fillers one at a time or all at once. Riverside, captured 31 December 2026.</figcaption>
+</figure>
+<ul>
+<li><strong>Keep the ones that carry meaning.</strong> A guest's "um" before a hard answer tells the listener the question landed. Cutting it changes the moment.</li>
+<li><strong>Listen at the cut point.</strong> Auphonic's editor lets you "verify each cut visually and by ear" and "drag cut boundaries to adjust them." Use it where the room tone changes across a cut.</li>
+</ul>
+
+<h2 id="background-noise">Can AI remove background noise without hurting the voice?</h2>
+<p>Mostly, if you do not run it at full strength. Adobe Podcast's Enhance Speech guide promises to "Reduce hums, clicks, static, and more" and to make a voice "sound crystal clear." The same guide then warns against its own maximum setting: "Keeping Enhance Speech at 100% can make the recording sound unnaturally perfect." Its advice: "Play around with the power to find the right balance for your recording."</p>
+<figure>
+<a href="/blog/ai-podcast-editing/adobe-enhance-speech-strength.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-editing/adobe-enhance-speech-strength.webp" alt="Screenshot of Adobe Podcast's Enhance Speech guide, at the section on adjusting the strength, which warns that 100% can make a recording sound unnaturally perfect" width="800" height="500" loading="lazy"></a>
+<figcaption>Adobe's own guide says full strength can sound "unnaturally perfect". Adobe Podcast, captured 31 December 2026.</figcaption>
+</figure>
+<p>Descript's Studio Sound makes a similar promise: it "improves clarity, removes room echo, and smooths inconsistent audio across speakers." That last part matters for interviews with remote guests, where one voice comes from a studio microphone and the other from a laptop.</p>
+<p>A short test for any noise tool:</p>
+<ol>
+<li>Pick a two-minute stretch with a laugh, a quiet answer and some cross-talk.</li>
+<li>Process it at full strength, then at about half.</li>
+<li>Listen to both on headphones, then on a phone speaker.</li>
+<li>Check the laugh, the breaths and the ends of sentences first. They are quiet and short, so a thinned-out version is easy to miss.</li>
+</ol>
+<p>Pick the lowest setting that removes the noise you actually hear. Then use it on every episode, so the show sounds the same from week to week.</p>
+
+<h2 id="tangents-and-clarity">Can AI cut tangents and bad takes?</h2>
+<p>It can mark them. Deciding is still your job. Descript's Remove Retakes "detects where you've re-recorded a phrase and marks earlier versions for removal," and the edits "appear as ignored text, and you can restore or delete them as needed." That is a safe design: nothing is lost until you confirm it.</p>
+<p>Descript's Edit for Clarity goes further. It promises to "Automatically clean up wordiness, retakes, filler, and off-topic segments." It has an intensity slider "to control how aggressive the edits are." Treat that slider as the tool telling you it can over-cut. A tangent in one episode is the best story in another. Software that judges by the transcript cannot know which story your listeners came for.</p>
+<p>So run the structure cut yourself. Read the transcript, cut the segments that go nowhere, and put the strongest part early. Then let the AI run the cleanup on what is left. This is also where a good transcript pays off twice: the same text feeds your show notes and your clip picks. Our <a href="/blog/chatgpt-prompts-for-podcasters">ChatGPT and Claude prompts for podcasters</a> covers that next step.</p>
+
+<h2 id="ai-speech-rewording">What about fixing a misspoken line with AI speech?</h2>
+<p>This is where editing turns into generating. Descript's Edit for Clarity can "optionally apply AI speech to reword small sections for smoother delivery." The listener then hears words the speaker never said, in a voice built to sound like them.</p>
+<p>Apple Podcasts treats that differently from a noise cut. Its rule 1.11 says creators "using AI to generate audio or video content", including "synthetic voices", must "prominently disclose this to audiences in the content and metadata for each episode and show." Rule 1.12 bars using AI to "manipulate audio or video clips to present false narratives." On our reading, one reworded line falls under 1.11. Never use it to change what a guest meant.</p>
+<figure>
+<a href="/blog/ai-podcast-editing/apple-rule-1-11.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-editing/apple-rule-1-11.webp" alt="Screenshot of Apple Podcasts Content Requirements at rule 1.11, which requires creators using AI to generate audio, including synthetic voices, to disclose it in the content and metadata" width="800" height="500" loading="lazy"></a>
+<figcaption>Apple's rule 1.11 covers AI that generates audio. Apple Podcasts for Creators, captured 31 December 2026.</figcaption>
+</figure>
+<p>Two rules keep this safe. Get the speaker's consent before you regenerate their words. Then add one line to the episode and its description, for example: "One sentence in this episode was regenerated with AI to fix a misspoken word."</p>
+
+<h2 id="disclosure">Do you need to disclose AI podcast editing?</h2>
+<p>Not for cleanup. Yes for generated speech. The platform pages we read agree on the first part:</p>
+<ul>
+<li><strong>YouTube</strong> lists "Video sharpening, upscaling or repair and voice or audio repair" among the uses that need no disclosure, and also "Using effects to enhance previously recorded audio".</li>
+<li><strong>Acast</strong>, in its page updated on 3 June 2026, lists "Production or editing assistance provided by AI, such as reducing silence or enhancing audio quality" as not needing disclosure.</li>
+<li><strong>Apple</strong>'s rule 1.11 is about AI used "to generate audio or video content". It does not mention editing. On our reading, removing a filler word or a hum generates nothing, so it needs no label.</li>
+</ul>
+<figure>
+<a href="/blog/ai-podcast-editing/youtube-audio-repair-exempt.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-editing/youtube-audio-repair-exempt.webp" alt="Screenshot of YouTube Help on disclosing altered or synthetic content, at the list of minor changes that need no disclosure, including voice or audio repair" width="800" height="500" loading="lazy"></a>
+<figcaption>YouTube exempts voice and audio repair from its AI label. YouTube Help, captured 31 December 2026.</figcaption>
+</figure>
+<figure>
+<a href="/blog/ai-podcast-editing/acast-editing-exempt.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-editing/acast-editing-exempt.webp" alt="Screenshot of Acast's Use of AI in podcasting page, at the examples that need no disclosure, including AI editing assistance such as reducing silence or enhancing audio quality" width="800" height="500" loading="lazy"></a>
+<figcaption>Acast lists AI editing help as exempt from disclosure. Acast, captured 31 December 2026.</figcaption>
+</figure>
+<p>The line moves once the AI adds a voice your audience hears: AI speech, a cloned voice, or a translated dub. For the full platform table, read <a href="/blog/podcast-ai-disclosure">do you need to disclose AI in your podcast</a>.</p>
+
+<h2 id="is-it-free">Is AI podcast editing free?</h2>
+<p>Some of it, with limits, and the paid tools meter usage. Descript is the clearest example. Its help page says you use AI credits "whenever you apply or generate content using Descript's AI tools", and lists Studio Sound and Remove filler words among them. The cost "scales with the size of the job": "Longer audio, longer text-to-speech output, or more filler words removed = more credits used." Studio Sound and filler removal "have a max cost of 30 credits per file/tool application." Unused credits "don't roll over month to month."</p>
+<figure>
+<a href="/blog/ai-podcast-editing/descript-ai-credits.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-editing/descript-ai-credits.webp" alt="Screenshot of Descript Help on media minutes and AI credits, at the passage saying Studio Sound and Remove Filler Words have a max cost of 30 credits per file or tool application" width="800" height="500" loading="lazy"></a>
+<figcaption>Descript meters each AI pass in credits. Descript Help, captured 31 December 2026.</figcaption>
+</figure>
+<p>That changes how you work. On a metered plan, running a pass, undoing it and running it again can use credits each time. Settle your settings on a short test file, then run each pass once on the full episode.</p>
+<p>Other free routes exist. Auphonic's April 2026 post says "1080p video cutting is included in the free plan." Adobe Podcast's guide lists "Enhance up to 4 hours a day, files up to 1 GB" without saying which plan that applies to, and says video upload is for Premium users. Check each pricing page on the day you sign up; these numbers change.</p>
+
+<h2 id="which-software">Which AI podcast editing software fits which job?</h2>
+<p>The best podcast editing software for you depends on which job takes your editing time. The four tools quoted in this guide are built around different jobs. This table uses only what their own pages say.</p>
+<div class="bl-table">
+<table>
+<thead><tr><th>Tool</th><th>What its pages describe</th><th>What to watch for</th></tr></thead>
+<tbody>
+<tr><td>Descript</td><td>A text-based editor with Studio Sound, Remove Filler Words, Remove Retakes, Shorten Word Gaps and Edit for Clarity</td><td>AI passes use AI credits, and unused credits do not roll over</td></tr>
+<tr><td>Riverside</td><td>An editor whose transcript marks filler words and pauses, removed "one at a time or all at once"</td><td>Pick the pause length yourself before you apply it</td></tr>
+<tr><td>Adobe Podcast</td><td>Enhance Speech: "Remove noise and echo from voice recordings", with a strength slider</td><td>Full strength "can make the recording sound unnaturally perfect"</td></tr>
+<tr><td>Auphonic</td><td>Cutting of fillers, silence and coughs, for audio and, since April 2026, video</td><td>Targets the obvious fillers only, not "like" or "well"</td></tr>
+</tbody>
+</table>
+</div>
+<p>Whichever tool you pick, give it clean audio files to work with. Record each speaker on a separate track where you can, keep a WAV copy of every track, and let the editor sync them. Separate tracks let a noise or filler pass work on one voice without touching the other.</p>
+
+<h2 id="workflow">How do you edit a podcast with AI without losing the conversation?</h2>
+<p>Order matters. Cut for structure before you clean, and listen after you clean. Here is the editing process we recommend for a 30 to 60 minute interview episode:</p>
+<figure>
+<a href="/blog/ai-podcast-editing/edit-workflow.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-editing/edit-workflow.webp" alt="Seven-step AI podcast editing workflow: keep the raw files, transcribe, structure cut, fillers and gaps, clean the sound, full listen, label if needed. Steps 2, 4 and 5 are AI passes; the rest are yours" width="1600" height="820" loading="lazy"></a>
+<figcaption>Three AI passes, four of yours. The AI never gets the last word on the edit.</figcaption>
+</figure>
+<ol>
+<li><strong>Keep the raw files.</strong> Save the separate audio and video tracks before any AI pass, so every edit can be undone.</li>
+<li><strong>Transcribe.</strong> Fix speaker names and misheard terms in the transcript first. Every later step reads it.</li>
+<li><strong>Make the structure cut yourself.</strong> Remove dead segments, reorder if needed, and decide where the episode starts. This is your rough cut.</li>
+<li><strong>Remove fillers and gaps.</strong> Run filler removal in review mode. Set the pause length you keep.</li>
+<li><strong>Clean the sound.</strong> Noise and echo removal, below full strength, then balance audio levels between speakers.</li>
+<li><strong>Do a full listen.</strong> Start to end, on headphones. Check every cut join, the laughs and the cross-talk.</li>
+<li><strong>Label if needed.</strong> If any AI speech made it into the episode, add the disclosure line.</li>
+</ol>
+<p>After that, export to your host, or finish the video podcast in Premiere Pro, Final Cut Pro or DaVinci Resolve if you need b-roll, color grading or background music.</p>
+
+<h2 id="how-many-use-it">How many podcasters use AI for editing?</h2>
+<p>About one in five in one recent survey. RSS.com surveyed 195 podcasters in Q2 2026 and published the results on 12 November 2026. 22% named "Editing / production" as an AI use. Transcripts led at 35%, and show notes or descriptions came next at 33%. Overall, 28% said they use AI regularly and another 28% said they are experimenting.</p>
+<figure>
+<a href="/blog/ai-podcast-editing/podcaster-ai-uses.webp" class="bl-zoom" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="/blog/ai-podcast-editing/podcaster-ai-uses.webp" alt="Bar chart from the RSS.com Podcaster Insights Survey, Q2 2026: transcripts 35 percent, show notes 33 percent, research 32 percent, cover art 24 percent, editing and production 22 percent, social clips 21 percent" width="1600" height="820" loading="lazy"></a>
+<figcaption>Editing ranks fifth among AI uses. RSS.com, Podcaster Insights Survey, Q2 2026.</figcaption>
+</figure>
+<p>Read it with care. The article says most core questions were answered by 170 people and does not say which base the AI figures use. A survey run by a hosting company is not a representative sample of all podcasters. For the wider picture of where AI fits in a show, see <a href="/blog/ai-for-podcasters">AI for podcasters</a>.</p>
+
+<h2 id="what-humans-still-do">What does a human podcast editor still do that AI does not?</h2>
+<p>The jobs that need to know why the episode exists. From the vendor pages above, every AI feature either works on a rule (a filler sound, a gap length, a noise profile) or asks you to set a dial. None of them decides:</p>
+<ul>
+<li>which ten minutes of a 60-minute conversation are the episode's reason to exist,</li>
+<li>whether a guest's pause is hesitation or emphasis,</li>
+<li>whether a cut changes what someone meant,</li>
+<li>whether the final mix sounds like your show did last week.</li>
+</ul>
+<p>The AI podcast editing setup we recommend is a human editor working faster. The software does the transcription, the obvious fillers, the gaps and the noise. The person does the structure cut, the review and the final listen.</p>
+<p>SLK Media Agency is a done-for-you podcast growth agency. If you would rather hand the edit and the clips to a team than run these passes yourself, that is the work we do.</p>
+
+<p class="bl-note">The task scorecard, the task table and the seven-step workflow are SLK Media Agency's own. Every quote was read on the linked pages on 31 December 2026. Auphonic's filler cutter post is dated 4 October 2023 and its video cutting post 15 April 2026. Tool features and plans change; check before you rely on them.</p>

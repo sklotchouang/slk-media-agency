@@ -1,0 +1,9 @@
+[
+  { "url": "https://auphonic.com/blog/2023/10/04/new-automatic-filler-word-cutter/", "name": "auphonic-filler-cutter", "width": 1280, "height": 800, "find": "without the risk" },
+  { "url": "https://riverside.com/clean-up-speech", "name": "riverside-clean-up-speech", "width": 1280, "height": 800, "find": "one at a time" },
+  { "url": "https://podcast.adobe.com/en/guides/how-enhance-speech-can-improve-your-recording-sound-quality", "name": "adobe-enhance-speech-strength", "width": 1280, "height": 800, "find": "unnaturally perfect" },
+  { "url": "https://podcasters.apple.com/support/891-content-and-subscription-guidelines", "name": "apple-rule-1-11", "width": 1280, "height": 800, "find": "including synthetic voices" },
+  { "url": "https://support.google.com/youtube/answer/14328491", "name": "youtube-audio-repair-exempt", "width": 1280, "height": 800, "find": "voice or audio repair" },
+  { "url": "https://learn.acast.com/en/articles/9528133-use-of-ai-in-podcasting", "name": "acast-editing-exempt", "width": 1280, "height": 800, "find": "reducing silence" },
+  { "url": "https://help.descript.com/billing-payments-plans/track-and-understand-your-media-minutes-and-ai-credits", "name": "descript-ai-credits", "width": 1280, "height": 800, "find": "max cost of 30 credits" }
+]
